@@ -188,6 +188,28 @@ describe('verify', () => {
     (i.keys as unknown[]).push({ ...(i.keys as object[])[0] });
     expect(run(i).evaluations[0]!.reasons).toContain('duplicate id in keys.json');
   });
+
+  it('checks answer_text against the chosen option so reordered options are caught', () => {
+    const ok = inputs();
+    (ok.keys as Record<string, unknown>[])[0]!.answer_text = '60 km/h';
+    (ok.validators.gpt as Record<string, unknown>[])[0]!.answer_text = '60  km/h';
+    expect(run(ok).evaluations[0]!.approved).toBe(true);
+    const reordered = inputs({ questions: [{ id: 'q1', topic: 'vel', question: '¿?', options: ['40 km/h', '80 km/h', '60 km/h'], origin: 'official' }] });
+    (reordered.keys as Record<string, unknown>[])[0]!.answer_text = '60 km/h';
+    expect(run(reordered).evaluations[0]!.reasons).toEqual(['key: answer_text "60 km/h" does not match option 1 "80 km/h"']);
+  });
+
+  it('accepts the option image path as answer_text for image-only options', () => {
+    const q = { id: 'q1', topic: 'vel', question: '¿Cuál?', options: ['', '', 'Ninguna'], option_images: ['signs/a.png', 'signs/b.png', null], origin: 'official' };
+    const i = inputs({ questions: [q] });
+    (i.keys as Record<string, unknown>[])[0]!.answer_text = 'signs/b.png';
+    expect(run(i).evaluations[0]!.approved).toBe(true);
+  });
+
+  it('treats any non-false ocr flag as OCR', () => {
+    const p = { manual: indexPages([{ page: 13, text: P13, ocr: 'true' }], 'm') };
+    expect(run(inputs({ pages: p })).evaluations[0]!.extraCheck).toEqual(['OCR page cited: manual p.13 (key, claude, gpt)']);
+  });
 });
 
 describe('countStaleEntries', () => {

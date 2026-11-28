@@ -1,4 +1,5 @@
 import { DEFAULT_DAILY_GOAL, MASTERY_STREAK } from '../config';
+import type { BankQuestion } from './bank-types';
 import { dayKey } from './dates';
 
 /** Per-question memory, keyed by question id so bank updates keep working. */
@@ -11,6 +12,8 @@ export interface QState {
   lastCorrectDay: string | null;
   lastAt: number;
   lastWrongAt: number | null;
+  /** Fingerprint of the question's answer content when last answered; see reconcileProgress. */
+  fp?: string;
 }
 
 export interface DayStats {
@@ -39,10 +42,11 @@ export const isMastered = (s: QState | undefined): boolean => !!s && s.streak >=
 /** Missed at some point and not mastered since. These are the "errores" to review. */
 export const isPendingMistake = (s: QState | undefined): boolean => !!s && s.wrong > 0 && !isMastered(s);
 
-export function recordAnswer(p: Progress, id: string, correct: boolean, now: number): Progress {
+export function recordAnswer(p: Progress, id: string, correct: boolean, now: number, fp?: string): Progress {
   const day = dayKey(now);
   const prev = p.questions[id] ?? { seen: 0, correct: 0, wrong: 0, streak: 0, lastCorrectDay: null, lastAt: 0, lastWrongAt: null };
   const next: QState = { ...prev, seen: prev.seen + 1, lastAt: now };
+  if (fp) next.fp = fp;
   if (correct) {
     next.correct++;
     if (prev.lastCorrectDay !== day) {
@@ -65,6 +69,32 @@ export function recordAnswer(p: Progress, id: string, correct: boolean, now: num
 
 export function recordSimulacro(p: Progress, rec: SimRecord): Progress {
   return { ...p, sims: [...p.sims, rec].slice(-50) };
+}
+
+/** Stable hash of what makes an answer right: question, options and the correct index. */
+export function answerFingerprint(q: Pick<BankQuestion, 'question' | 'options' | 'optionImages' | 'answerIndex'>): string {
+  const text = JSON.stringify([q.question, q.options, q.optionImages, q.answerIndex]);
+  let h = 0x811c9dc5;
+  for (let i = 0; i < text.length; i++) {
+    h ^= text.charCodeAt(i);
+    h = Math.imul(h, 0x01000193);
+  }
+  return (h >>> 0).toString(16).padStart(8, '0');
+}
+
+/**
+ * If a bank update changed a question's answer content, what was learned may be wrong:
+ * mastery is reset and the question goes back to "Repasar errores".
+ */
+export function reconcileProgress(p: Progress, fingerprints: ReadonlyMap<string, string>): Progress {
+  let questions: Record<string, QState> | null = null;
+  for (const [id, s] of Object.entries(p.questions)) {
+    const fp = fingerprints.get(id);
+    if (!fp || !s.fp || s.fp === fp) continue;
+    questions ??= { ...p.questions };
+    questions[id] = { ...s, fp, streak: 0, lastCorrectDay: null, wrong: Math.max(s.wrong, 1) };
+  }
+  return questions ? { ...p, questions } : p;
 }
 
 const EXPORT_APP = 'caba-driving-practice';
@@ -97,6 +127,7 @@ export function sanitizeProgress(raw: unknown): Progress {
         lastCorrectDay: typeof s.lastCorrectDay === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s.lastCorrectDay) ? s.lastCorrectDay : null,
         lastAt: n('lastAt'),
         lastWrongAt: typeof s.lastWrongAt === 'number' ? s.lastWrongAt : null,
+        ...(typeof s.fp === 'string' ? { fp: s.fp } : {}),
       };
     }
   }

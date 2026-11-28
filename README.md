@@ -27,6 +27,7 @@ Gamification: countdown to the exam (Dec 9, 2026), exam-readiness meter (40% mas
 Correctness is enforced by a gate, [`scripts/verify.ts`](scripts/verify.ts). The app ships only what the gate writes to `app/public/data/bank.json`. A question is **approved** only if all of these hold:
 
 - The key's `answer_index`, Claude's and GPT's `answer_index` are equal, and `official_key_index` (when present) equals them too.
+- If the key or a validator entry includes `answer_text`, it must match the option at its `answer_index` (text, or the image path for image-only options). This catches options edited or reordered after validation, so including it is strongly recommended.
 - The key quote and both validator quotes appear verbatim on the cited page of `content/source/<doc>.pages.json`. Only whitespace and quote style (“ ” « » ‘ ’) are normalized; accents, case and punctuation must match. Page ±1 and quotes crossing into the next page are accepted and listed under "Page drift". Quotes shorter than 15 characters are rejected.
 - It has 2 or 3 non-empty, distinct options (text or image), and every referenced image exists.
 - Ids are unique across questions, keys and validator files.
@@ -41,17 +42,19 @@ Approved questions that cite an OCR page, are marked `trap`, or have any `low` v
 content/
   bank/topics.json                 [{id, name}]
   bank/questions.json              [{id, topic, question, options[2|3], image, option_images?, origin, official_id?}]
-  bank/keys.json                   [{id, answer_index, explanation, source:{doc, page, quote}, trap, official_key_index?}]
+  bank/keys.json                   [{id, answer_index, answer_text?, explanation, source:{doc, page, quote}, trap, official_key_index?}]
   bank/stale_or_unsupported.md     excluded official questions
   source/manual.pages.json         [{page, text, ocr}]
   source/guia.pages.json           [{page, text, ocr}]
   images/...                       question and option images, paths relative to content/images
-  validation/claude.json           [{id, answer_index, source:{doc, page, quote}, confidence, notes}]
+  validation/claude.json           [{id, answer_index, answer_text?, source:{doc, page, quote}, confidence, notes}]
   validation/gpt.json              same shape
   validation/report.md             written by the gate
 ```
 
-`origin` is `official`, `reported` or `manual`. `options` may be `["Verdadero", "Falso"]`. `option_images` has one entry per option (path or `null`); an option may have empty text if it has an image.
+`origin` is `official`, `reported` or `manual`. `options` may be `["Verdadero", "Falso"]`. `option_images` has one entry per option (path or `null`); an option may have empty text if it has an image. Any `ocr` value other than `false` counts as OCR.
+
+If a bank update changes a question's text, options or correct answer, the app resets that question's mastery and puts it back in "Repasar errores".
 
 ## Development
 

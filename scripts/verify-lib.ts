@@ -8,8 +8,8 @@ export const VALIDATORS = ['claude', 'gpt'] as const;
 export type ValidatorName = (typeof VALIDATORS)[number];
 
 const ZERO_WIDTH = /[\u200B-\u200D\u2060\uFEFF]/g;
-const SINGLE_QUOTES = /[\u2018\u2019\u201A\u201B\u2032\u2039\u203A\u0060\u00B4]/g;
-const DOUBLE_QUOTES = /[\u201C\u201D\u201E\u201F\u2033\u00AB\u00BB]/g;
+const SINGLE_QUOTES = /[\u2018\u2019\u201A\u201B\u2039\u203A]/g;
+const DOUBLE_QUOTES = /[\u201C\u201D\u201E\u201F\u00AB\u00BB]/g;
 
 /** Only whitespace and quote style are normalized. Accents, case and punctuation must match. */
 export function normalizeForMatch(text: string): string {
@@ -36,7 +36,9 @@ export function indexPages(raw: unknown, label: string): Map<number, PageText> {
     const text = get(entry, 'text');
     if (page === null || typeof text !== 'string') throw new Error(`${label}: every entry needs an integer "page" and a string "text"`);
     if (pages.has(page)) throw new Error(`${label}: duplicate page ${page}`);
-    pages.set(page, { text: normalizeForMatch(text), ocr: get(entry, 'ocr') === true });
+    // Anything other than an explicit false/absent counts as OCR, so a typo can't skip the extra check.
+    const ocr = get(entry, 'ocr');
+    pages.set(page, { text: normalizeForMatch(text), ocr: ocr !== undefined && ocr !== null && ocr !== false });
   }
   return pages;
 }
@@ -264,6 +266,19 @@ function evaluateQuestion(
   }
 
   const inRange = (n: number | null) => n !== null && n >= 0 && n < options.length;
+  // Optional answer_text binds a verdict to the option it judged, so reordered options can't ship a wrong answer.
+  const checkAnswerText = (entry: unknown, who: string, answer: number | null) => {
+    const raw = get(entry, 'answer_text');
+    if (raw === undefined || raw === null || answer === null || !inRange(answer)) return;
+    if (typeof raw !== 'string') {
+      reasons.push(`${who}: answer_text must be a string`);
+      return;
+    }
+    const img = optionImages?.[answer] ?? null;
+    const matchesText = normalizeForMatch(raw) === normalizeForMatch(options[answer] ?? '');
+    const matchesImage = img !== null && normalizeImagePath(raw) === img;
+    if (!matchesText && !matchesImage) reasons.push(`${who}: answer_text "${raw}" does not match option ${answer} "${options[answer]}"`);
+  };
 
   let keyMatch: QuoteMatch | null = null;
   const keyAnswer = toInt(get(key, 'answer_index'));
@@ -275,6 +290,7 @@ function evaluateQuestion(
     if (!inRange(keyAnswer)) reasons.push('key answer_index is not a valid option index');
     if (!explanation) reasons.push('key explanation is missing');
     if (trapRaw !== undefined && typeof trapRaw !== 'boolean') reasons.push('key trap must be a boolean');
+    checkAnswerText(key, 'key', keyAnswer);
     keyMatch = matchQuote(inputs.pages, get(key, 'source'), 'key');
     const officialKey = get(key, 'official_key_index');
     if (officialKey !== undefined && officialKey !== null && toInt(officialKey) !== keyAnswer) {
@@ -297,6 +313,7 @@ function evaluateQuestion(
     const answer = toInt(get(entry, 'answer_index'));
     answers.push(`${name}=${answer ?? '?'}`);
     if (answer === null || answer !== keyAnswer) agree = false;
+    checkAnswerText(entry, name, answer);
     matches.push([name, matchQuote(inputs.pages, get(entry, 'source'), name)]);
     if (get(entry, 'confidence') !== 'high') {
       const notes = str(get(entry, 'notes'));
@@ -353,10 +370,7 @@ export interface ReportInput {
 export function renderReport({ version, result, staleCount, fatal }: ReportInput): string {
   const cell = (s: string) => s.replace(/\|/g, '&#124;').replace(/\r?\n/g, ' ');
   const out: string[] = ['# Verification report', '', `Content version: \`${version}\``, ''];
-  if (fatal) {
-    out.push(`**FAILED:** ${fatal}`, '');
-    return out.join('\n');
-  }
+  if (fatal) out.push(`**FAILED:** ${fatal}. Nothing can ship.`, '');
   if (!result) return out.join('\n');
   const approved = result.evaluations.filter((e) => e.approved);
   const disputed = result.evaluations.filter((e) => !e.approved);
@@ -364,9 +378,10 @@ export function renderReport({ version, result, staleCount, fatal }: ReportInput
   const driftList = result.evaluations.filter((e) => e.drift.length > 0);
   const byOrigin = new Map<string, number>();
   for (const q of result.bank.questions) byOrigin.set(q.origin, (byOrigin.get(q.origin) ?? 0) + 1);
+  if (!fatal) {
+    out.push(approved.length === 0 ? '**FAILED:** zero questions approved. Nothing can ship.' : `**PASSED:** ${approved.length} questions approved.`, '');
+  }
   out.push(
-    approved.length === 0 ? '**FAILED:** zero questions approved, nothing can ship.' : `**PASSED:** ${approved.length} questions approved.`,
-    '',
     '| Metric | Count |',
     '|---|---|',
     `| Questions in bank | ${result.total} |`,

@@ -34,6 +34,8 @@ export function saveProgress(p: Progress): void {
 export interface ActiveSim {
   ids: string[];
   answers: (number | null)[];
+  /** When each answer was last chosen, so it is credited to the right day. */
+  answeredAt?: (number | null)[];
   index: number;
   startedAt: number;
   durationMs: number;

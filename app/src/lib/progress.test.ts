@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { emptyProgress, exportProgress, importProgress, isMastered, isPendingMistake, recordAnswer, type Progress } from './progress';
+import { answerFingerprint, emptyProgress, exportProgress, importProgress, isMastered, isPendingMistake, reconcileProgress, recordAnswer, type Progress } from './progress';
 import { buildPracticeRound, buildReviewRound, passMark, pendingMistakes, requeueAfterMiss } from './selection';
 import { dayStreak, masteryScore, readiness } from './stats';
 
@@ -109,6 +109,21 @@ describe('stats', () => {
   it('scales the pass mark only for banks smaller than a simulacro', () => {
     expect(passMark(40)).toBe(34);
     expect(passMark(12)).toBe(11);
+  });
+});
+
+describe('bank updates', () => {
+  const q = { question: '¿Velocidad máxima en avenidas?', options: ['40', '60', '80'], optionImages: null, answerIndex: 1 };
+
+  it('resets mastery and flags for review when the answer content changed', () => {
+    const fp = answerFingerprint(q);
+    let p = emptyProgress();
+    for (const d of [1, 2, 3]) p = recordAnswer(p, 'q', true, day(d), fp);
+    expect(isMastered(p.questions.q)).toBe(true);
+    expect(reconcileProgress(p, new Map([['q', fp]]))).toBe(p);
+    const changed = reconcileProgress(p, new Map([['q', answerFingerprint({ ...q, options: ['40', '80', '60'] })]]));
+    expect(isMastered(changed.questions.q)).toBe(false);
+    expect(isPendingMistake(changed.questions.q)).toBe(true);
   });
 });
 

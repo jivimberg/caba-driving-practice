@@ -39,7 +39,12 @@ export function SimulacroExam({ sim, byId, onChange, onFinish, onExit }: ExamPro
     onChange({ ...sim, index });
     window.scrollTo(0, 0);
   };
-  const select = (i: number) => onChange({ ...sim, answers: sim.answers.map((a, j) => (j === sim.index ? i : a)) });
+  const select = (i: number) =>
+    onChange({
+      ...sim,
+      answers: sim.answers.map((a, j) => (j === sim.index ? i : a)),
+      answeredAt: sim.ids.map((_, j) => (j === sim.index ? Date.now() : (sim.answeredAt?.[j] ?? null))),
+    });
 
   return (
     <main class="screen">

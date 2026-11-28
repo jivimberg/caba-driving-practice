@@ -1,7 +1,7 @@
 // Verify gate CLI. Writes the app's bank (approved questions only) and the report.
 // Usage: node scripts/verify.ts --content <dir> [--out app/public/data] [--report <file>] [--fixture]
 import { createHash } from 'node:crypto';
-import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import {
@@ -77,7 +77,7 @@ try {
   staleCount = stale === null ? null : countStaleEntries(stale);
   const imagesDir = join(contentDir, 'images');
   result = verify(
-    { questions, keys, validators, topics, pages, imageExists: (p) => existsSync(join(imagesDir, p)) },
+    { questions, keys, validators, topics, pages, imageExists: (p) => statSync(join(imagesDir, p), { throwIfNoEntry: false })?.isFile() === true },
     { version: hash.digest('hex').slice(0, 12), fixture: values.fixture },
   );
   if (result.bank.questions.length === 0) fatal = 'zero questions approved';
@@ -97,13 +97,14 @@ try {
 
 const version = result?.bank.version ?? 'n/a';
 mkdirSync(dirname(reportPath), { recursive: true });
-writeFileSync(reportPath, renderReport({ version, result, staleCount, fatal: result ? null : fatal }));
+writeFileSync(reportPath, renderReport({ version, result, staleCount, fatal }));
 
 if (result) {
   const approved = result.bank.questions.length;
   console.log(`verify: ${approved}/${result.total} approved, ${result.total - approved} disputed. Report: ${reportPath}`);
 }
 if (fatal) {
+  rmSync(outDir, { recursive: true, force: true });
   console.error(`verify FAILED: ${fatal}`);
   process.exit(1);
 }

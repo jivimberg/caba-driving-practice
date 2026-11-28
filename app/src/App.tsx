@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { useRegisterSW } from 'virtual:pwa-register/preact';
 import { SIMULACRO } from './config';
 import type { BankFile, BankQuestion } from './lib/bank-types';
-import { recordAnswer, recordSimulacro, type Progress } from './lib/progress';
+import { answerFingerprint, reconcileProgress, recordAnswer, recordSimulacro, type Progress } from './lib/progress';
 import { buildSimulacro, passMark } from './lib/selection';
 import { loadBank, loadProgress, loadSim, saveProgress, saveSim, type ActiveSim } from './lib/storage';
 import { Home } from './screens/Home';
@@ -48,22 +48,40 @@ export function App() {
 
   const byId = useMemo(() => new Map<string, BankQuestion>(bank?.questions.map((q) => [q.id, q]) ?? []), [bank]);
   const ids = useMemo(() => bank?.questions.map((q) => q.id) ?? [], [bank]);
+  const fingerprints = useMemo(() => new Map(bank?.questions.map((q) => [q.id, answerFingerprint(q)]) ?? []), [bank]);
 
-  // Drop questions that left the bank, and close a simulacro whose time ran out while the app was closed.
   useEffect(() => {
-    if (!bank || !sim) return;
-    const keep = sim.ids.map((id, i) => [id, sim.answers[i] ?? null] as const).filter(([id]) => byId.has(id));
+    if (!bank) return;
+    const reconciled = reconcileProgress(progressRef.current, fingerprints);
+    if (reconciled !== progressRef.current) setProgress(reconciled);
+    // Drop questions that left the bank, and close a simulacro whose time ran out while the app was closed.
+    if (!sim) return;
+    const keep = sim.ids.map((_, i) => i).filter((i) => byId.has(sim.ids[i]!));
     if (keep.length === 0) setSim(null);
-    else if (keep.length !== sim.ids.length) setSim({ ...sim, ids: keep.map(([id]) => id), answers: keep.map(([, a]) => a), index: 0 });
-    else if (Date.now() >= sim.startedAt + sim.durationMs) finishSim(true);
+    else if (keep.length !== sim.ids.length) {
+      setSim({
+        ...sim,
+        ids: keep.map((i) => sim.ids[i]!),
+        answers: keep.map((i) => sim.answers[i] ?? null),
+        answeredAt: keep.map((i) => sim.answeredAt?.[i] ?? null),
+        index: 0,
+      });
+    } else if (Date.now() >= sim.startedAt + sim.durationMs) finishSim(true);
   }, [bank]);
 
-  const answer = (id: string, correct: boolean) => setProgress(recordAnswer(progressRef.current, id, correct, Date.now()));
+  const answer = (id: string, correct: boolean) => setProgress(recordAnswer(progressRef.current, id, correct, Date.now(), fingerprints.get(id)));
 
   function startSim() {
     if (!sim) {
       const picked = buildSimulacro(ids, Math.random);
-      setSim({ ids: picked, answers: picked.map(() => null), index: 0, startedAt: Date.now(), durationMs: SIMULACRO.minutes * 60_000 });
+      setSim({
+        ids: picked,
+        answers: picked.map(() => null),
+        answeredAt: picked.map(() => null),
+        index: 0,
+        startedAt: Date.now(),
+        durationMs: SIMULACRO.minutes * 60_000,
+      });
     }
     setScreen({ name: 'sim' });
   }
@@ -71,20 +89,23 @@ export function App() {
   function finishSim(timedOut: boolean) {
     if (!sim) return;
     const now = Date.now();
+    const end = sim.startedAt + sim.durationMs;
     let correct = 0;
     let p = progressRef.current;
-    sim.ids.forEach((id, i) => {
-      const q = byId.get(id);
-      const a = sim.answers[i];
-      if (!q || a === null || a === undefined) return;
-      const ok = a === q.answerIndex;
+    // Credit each answer on the day it was given, in the order it was given.
+    const answered = sim.ids
+      .map((id, i) => ({ id, q: byId.get(id), a: sim.answers[i], at: Math.min(sim.answeredAt?.[i] ?? Math.min(now, end), end) }))
+      .filter((x) => x.q && x.a !== null && x.a !== undefined)
+      .sort((x, y) => x.at - y.at);
+    for (const { id, q, a, at } of answered) {
+      const ok = a === q!.answerIndex;
       if (ok) correct++;
-      p = recordAnswer(p, id, ok, now);
-    });
+      p = recordAnswer(p, id, ok, at, fingerprints.get(id));
+    }
     const total = sim.ids.length;
     const mark = passMark(total);
     const passed = correct >= mark;
-    setProgress(recordSimulacro(p, { at: now, correct, total, passed }));
+    setProgress(recordSimulacro(p, { at: Math.min(now, end), correct, total, passed }));
     setSim(null);
     setScreen({
       name: 'simResult',
