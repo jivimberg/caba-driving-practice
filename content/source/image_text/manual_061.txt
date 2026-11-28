@@ -1,0 +1,22 @@
+Señales preventivas:
+Función: Advierten la proximidad de una circunstancia o variación de la normalidad de la vía que puede resultar sorpresiva o peligrosa para la circulación. No imparten directivas, pero ante una advertencia se debe adoptar una actitud o conducta adecuada.
+Características generales: Suelen ser cuadradas, colocadas con una diagonal en vertical, de color amarillo y con borde y símbolo en negro. Las señales de máximo peligro tienen forma de triángulo con la base hacia abajo, de color blanco y borde rojo. Las señales especiales tienen formas variadas.
+Tipos: Sobre características físicas de la vía; Posibilidad de riesgo eventuales; Dispositivos de control de tránsito; Advertencia de máximo peligro.
+
+Señales reglamentarias:
+Función: Transmiten órdenes específicas de cumplimiento obligatorio en el lugar para el cual están destinadas.
+Características generales: Suelen ser circulares con fondo blanco, borde rojo y símbolo de color negro. Si el fondo es de color azul, se trata de una señal de restricción. Algunas excepciones son las señales de Pare, Ceda el paso y Contramano.
+Tipos: De prohibición; De restricción; De prioridad; Fin de prescripción.
+[20]
+
+Señales transitorias:
+[PERSONAS TRABAJANDO]
+Función: Señalizan la ejecución de trabajos de construcción y mantenimiento en la vía, o en zonas próximas a ella, buscando evitar riesgos y demoras innecesarias.
+Características generales: Suelen ser un rombo o rectángulo de color naranja con símbolo o leyenda en negro.
+Tipos: Carteles de prevención; Carteles de información; Vallas; Otros dispositivos.
+
+Señales informativas:
+[HOSPITAL]
+Función: Identifican, orientan y hacen referencia a los servicios, lugares o brindan información útil.
+Características generales: Suelen ser rectangulares. El color de fondo varía de acuerdo a la información brindada: verde, azul, blanco, o negro.
+Tipos: Nomenclatura vial y urbana. Destinos y distancias; Características de la vía; Informaciones Institucionales, Turísticas y de Servicios; Educativas y anuncios especiales.

@@ -1,0 +1,17 @@
+PERCIBE UN OBSTÁCULO
+FRENA
+SE DETIENE TOTALMENTE
+DISTANCIA DE REACCIÓN
+DISTANCIA DE FRENADO
+DISTANCIA DE DETENCIÓN
+
+Distancia de Detención
+DISTANCIA DE DETENCIÓN = D. de reacción + D. de frenado
+ASFALTO: Seco / Mojado
+50 km/h, asfalto seco: 14 + 10 = 24 m
+50 km/h, asfalto mojado: 14 + 20 = 34 m
+90 km/h, asfalto seco: 25 + 32 = 57 m
+90 km/h, asfalto mojado: 25 + 64 = 89 m
+120 km/h, asfalto seco: 33 + 57 = 90 m
+120 km/h, asfalto mojado: 33 + 113 = 146 m
+NOTE: chart rows read as km/h, distancia de reacción (m), distancia de frenado (m), total; seco/mojado from the yellow/blue car legend. The "+" and "=" are added for readability; the chart prints the numbers in bars.

@@ -1,0 +1,4 @@
+CONTACTO: el paragolpes golpea las extremidades inferiores.
+VOLTEO: gira y cae sobre el capó. Luego golpea sobre el parabrisas.
+PROYECCIÓN: es impulsado por encima del vehículo.
+ARRASTRE: se desliza sobre la calzada.

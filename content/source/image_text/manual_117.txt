@@ -1,0 +1,23 @@
+Ordenador portátil
+Peso original: 2,2 kg
+Fuerza de impacto: 85 kg
+
+Bolso
+Peso original: 4 kg
+Fuerza de impacto: 158 kg
+
+Consola infantil
+Peso original: 218 grs
+Fuerza de impacto: 7,8 kg
+
+Teléfono móvil
+Peso original: 110 grs
+Fuerza de impacto: 3,9 kg
+
+Tablet
+Peso original: 560 grs
+Fuerza de impacto: 23 kg
+
+Biberon lleno
+Peso original: 405 grs
+Fuerza de impacto: 15,5 kg

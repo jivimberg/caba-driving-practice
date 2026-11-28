@@ -1,0 +1,21 @@
+Velocidades máximas en CABA - Vehículos hasta 3500 kg. de peso
+Pasajes y calles de convivencia: 20
+Calles y colectoras de vías rápidas: 40
+Avenidas: 60
+Autopistas CABA: 100
+
+EXCEPCIONES EN ALGUNAS AVENIDAS
+40: Av. Corrientes Entre las calles Junín y Libertad
+60: Av. Gral. Paz En las calzadas para tránsito pesado entre la Au Ingeniero Pascual Palazzo (Acceso Norte) y Av. del Libertador
+70: Av. Figuero Alcorta Av. Del Libertador Av. 27 de Febrero Av. Brig. Gral Juan Facundo Quiroga Av. Costanera Rafael Obligado
+80: Av. Gral Paz Entre Au Ingeniero Pascual Palazzo (Acceso Norte) y Av. 27 de Febrero41
+100: Av. Intendente Cantilo Av. Leopoldo Lugones Av. Tte. Gral. Luis J. Dellepiane41 Av. Gral Paz Entre Av. Leopoldo Lugones y Au Ingeniero Pascual Palazzo (Acceso Norte)41
+
+Velocidades máximas especiales en CABA para transporte de pasajeros/as y de carga de más de 3500 kg.
+Avenidas: 45 - • Movilidad reducida • Escolares
+Calles: 40 - • Camiones • Escolares •Transporte colectivo de pasajeros/as • Movilidad reducida
+Avenidas: 50 - • Camiones •Transporte colectivo de pasajeros/as
+Calles y Avenidas: 30 - • Maquinaria especial
+Autopistas y otras vías rápidas en CABA: 60 - • Camiones • Escolares •Transporte colectivo de pasajeros/as • Movilidad reducida
+Paseo del Bajo: 60 - • Tránsito pesado • Omnibus de larga distancia.
+NOTE: values paired with their labels as connected in the gauge graphics; "41" is the footnote mark (41/ En su calzada central.).

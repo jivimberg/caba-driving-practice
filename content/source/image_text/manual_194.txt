@@ -1,0 +1,31 @@
+Peatonales
+[OBRA a 50 m Camine con precaución] ANUNCIO DE OBRA
+[OBRA Camine con precaución] COMIENZO DE OBRA
+[Desvio [?]] DESVÍO
+[Anulación temporal de paradas] ANULACIÓN TEMPORAL DE PARADAS
+[Acérquese a la parada más próxima] ACÉRQUESE A LA PARADA MÁS CERCANA
+[Anulación de parada, se traslada a la siguiente] ANULACIÓN DE PARADA
+[PELIGRO Prohibido el paso] PROHIBIDO EL PASO
+[PELIGRO Prohibido cruzar] SENDA DESHABILITADA
+
+De ciclovías
+[Interrupción ciclovía a 50 m] INTERRUPCIÓN DE CICLOVÍA (Anticipación)
+[Interrupción ciclovía] INTERRUPCIÓN DE CICLOVÍA
+[Descienda de la bicicleta] DESCENSO DE LA BICICLETA
+
+Otros dispositivos
+VALLA BARRICADA
+VALLA PEATONAL
+[ilegible] VALLA DE OBRA
+[ATENCIÓN OBRA EN CONSTRUCCIÓN] ANUNCIO DE OBRA
+CONOS
+TAMBORES
+DELINEADORES
+BARANDAS CANALIZADORAS DE TRÁNSITO
+BARANDAS CANALIZADORAS DE TRÁNSITO (Hormigón)
+REFLECTOR
+BALIZA DELINEADORA
+BALIZA INTERMITENTE
+FLECHA VIAL INTERMITENTE
+SEMÁFORO
+PANELES

@@ -1,0 +1,29 @@
+Reglamentarias
+De prohibición
+NO AVANZAR
+CONTRAMANO
+NO CIRCULAR (Automóvil)
+NO CIRCULAR (Moto)
+NO CIRCULAR (Bicicleta)
+NO CIRCULAR (Camión)
+NO CIRCULAR (Acoplado)
+NO CIRCULAR (Peatón)
+NO CIRCULAR (Carro de tracción animal)
+NO CIRCULAR (Jinetes)
+NO CIRCULAR (Carro a mano)
+NO CIRCULAR (Tractor agrícola)
+NO GIRAR (Izquierda)
+NO GIRAR (Derecha)
+NO GIRAR EN U
+NO ADELANTAR
+NO RUIDOS MOLESTOS
+[E] NO ESTACIONAR
+[E / Todos los días [?] 24hs / [ilegible]] NO ESTACIONAR (Acarreo de infractores)
+[E / Días [?] Hábiles 7 a 21hs / [ilegible]] NO ESTACIONAR (Acarreo de infractores)
+[E] NO ESTACIONAR (Entre discos)
+[E] NO ESTACIONAR (Entre discos)
+[E / Zona de caudales] NO ESTACIONAR (Zona de caudales)
+[E / Zona de caudales] NO ESTACIONAR (Zona de caudales)
+NO ESTACIONAR NI DETENERSE
+[NO ESTACIONAR NI DETENERSE / Sobre la ciclovia] NO ESTACIONAR NI DETENERSE (Sobre la ciclovía)
+NO CAMBIAR DE CARRIL

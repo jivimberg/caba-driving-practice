@@ -1,0 +1,12 @@
+1: Tomar un punto de referencia externo fijo como un semáforo, poste, etc.
+2: En el momento en que el vehículo que circula delante pase por ese punto, se debe comenzar a contar desde 0.
+PUNTO DE REFERENCIA
+0 SEGUNDOS
+
+1 SEGUNDO
+
+3: Recién al llegar al segundo 2, el vehículo que circula detrás debería estar pasando por ese mismo punto.
+Si el paragolpe delantero llegase a
+pasar antes, se deberá disminuir la
+velocidad y tomar más distancia.
+2 SEGUNDOS

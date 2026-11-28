@@ -1,0 +1,21 @@
+IMPACTO A
+SOBREVIVIENTES
+VÍCTIMAS FATALES
+
+30 KM/H
+90%
+10%
+
+45 KM/H
+60%
+40%
+
+60 KM/H
+20%
+80%
+
+35 km/h: 104°
+65 km/h: 70°
+100 km/h: 42°
+130 km/h: 30°
+150 km/h: 18°

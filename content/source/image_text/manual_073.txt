@@ -1,0 +1,11 @@
+90: Ruta y Semiautopista - • Omnibús • Casa rodante motorizada • Microbús
+80: Ruta, Semiautopista y Autopistas Nacionales - • Camiones •Transporte de sustancias peligrosas • Automotores con casa rodante acoplada
+60: Ruta que atraviesa el área urbana - • Todos los vehículos
+100: Autopistas Nacionales - • Omnibús • Casa rodante motorizada • Microbús
+110: Ruta - • Motocicletas • Automóviles
+110: Ruta, Semiautopistas y Autopistas Nacionales - • Camionetas
+120: Semiautopistas - • Motocicletas • Automóviles
+130: Autopistas Nacionales - • Motocicletas • Automóviles
+
+40: Semiautopistas y Rutas
+60: Autopistas

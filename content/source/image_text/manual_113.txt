@@ -1,0 +1,13 @@
+Altura apoyacabeza
+Bueno
+Aceptable
+Regular
+Malo
+
+Distancia del apoyacabeza
+Bueno
+Aceptable
+Regular
+Malo
+
+Botón de desbloqueo

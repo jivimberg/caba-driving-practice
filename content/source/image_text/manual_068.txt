@@ -1,0 +1,47 @@
+Intermitentes: Giro/ balizas
+Función: se deben anticipar sus maniobras a través del uso de las luces. Existe un orden lógico
+y cronológico para ello (RSM): primero, observar el contexto (Retrovisión); segundo, avisar lo
+que se desea hacer (Señal) y por último, realizar la acción (Maniobra).
+* Giro
+Uso: debe accionarse la luz del lado correspondiente al menos 5 segundos para advertir que se
+desea cambiar de carril o 30 metros antes de incorporarse a otra vía.
+* Balizas
+Uso: deben utilizarse para indicar que el vehículo se encuentra detenido o próximo a una maniobra
+de detención, estacionamiento, ingreso a garajes, estaciones de servicio o en emergencia.
+
+Luces de posición
+
+Luces de retroceso
+Función: por su color,
+indica el sentido de la
+marcha y alerta que el
+vehículo está retrocediendo.
+Uso: una o dos luces blancas
+se encienden automática-
+mente alengranar la marcha
+atrás.
+
+Tercer luz de freno
+
+Luz de freno
+Función: advierten al resto
+de los conductores que se
+accionó el freno.
+Uso: se encienden
+automáticamente al frenar,
+pero antes de que el freno
+actúe.
+Nota: están ubicadas en la
+parte trasera, son de color
+rojo (de mayor intensidad
+que las de posición) y no
+deben estar combinadas
+con otras luces ni
+parpadear.
+
+Luz para la placa de identificación
+de dominio trasera
+Función: permite identificar el número
+de la patente del vehículo.
+Uso: en condiciones de poca visibilidad,
+se acciona con la luz de posición.
