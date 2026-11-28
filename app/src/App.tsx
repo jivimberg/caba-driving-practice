@@ -4,6 +4,7 @@ import { SIMULACRO } from './config';
 import type { BankFile, BankQuestion } from './lib/bank-types';
 import { answerFingerprint, reconcileProgress, recordAnswer, recordSimulacro, type Progress } from './lib/progress';
 import { buildSimulacro, passMark } from './lib/selection';
+import { displayOrder, resolveOrder } from './lib/shuffle';
 import { loadBank, loadProgress, loadSim, saveProgress, saveSim, type ActiveSim } from './lib/storage';
 import { Home } from './screens/Home';
 import { Quiz } from './screens/Quiz';
@@ -64,6 +65,7 @@ export function App() {
         ids: keep.map((i) => sim.ids[i]!),
         answers: keep.map((i) => sim.answers[i] ?? null),
         answeredAt: keep.map((i) => sim.answeredAt?.[i] ?? null),
+        orders: keep.map((i) => resolveOrder(byId.get(sim.ids[i]!)!, sim.orders?.[i])),
         index: 0,
       });
     } else if (Date.now() >= sim.startedAt + sim.durationMs) finishSim(true);
@@ -78,6 +80,7 @@ export function App() {
         ids: picked,
         answers: picked.map(() => null),
         answeredAt: picked.map(() => null),
+        orders: picked.map((id) => displayOrder(byId.get(id)!, Math.random)),
         index: 0,
         startedAt: Date.now(),
         durationMs: SIMULACRO.minutes * 60_000,
@@ -109,7 +112,17 @@ export function App() {
     setSim(null);
     setScreen({
       name: 'simResult',
-      result: { ids: sim.ids, answers: sim.answers, correct, total, mark, passed, timedOut, usedMs: Math.min(now - sim.startedAt, sim.durationMs) },
+      result: {
+        ids: sim.ids,
+        answers: sim.answers,
+        orders: sim.orders,
+        correct,
+        total,
+        mark,
+        passed,
+        timedOut,
+        usedMs: Math.min(now - sim.startedAt, sim.durationMs),
+      },
     });
   }
 

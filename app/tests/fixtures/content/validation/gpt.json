@@ -152,5 +152,17 @@
     },
     "confidence": "high",
     "notes": "fixture"
+  },
+  {
+    "id": "fx-15",
+    "answer_index": 2,
+    "answer_text": "Ambas respuestas, A y B, son correctas.",
+    "source": {
+      "doc": "manual",
+      "page": 4,
+      "quote": "es obligatorio portar la licencia de conducir vigente, la cédula de identificación del vehículo"
+    },
+    "confidence": "high",
+    "notes": "fixture"
   }
 ]

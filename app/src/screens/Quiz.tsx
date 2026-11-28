@@ -4,6 +4,7 @@ import type { BankQuestion } from '../lib/bank-types';
 import { dayKey } from '../lib/dates';
 import { isMastered, recordAnswer, type Progress } from '../lib/progress';
 import { buildPracticeRound, buildReviewRound, requeueAfterMiss } from '../lib/selection';
+import { displayOrder, resolveOrder, type OptionOrder } from '../lib/shuffle';
 import { dayStreak } from '../lib/stats';
 import { Bar, Explanation, MasteryDots, QuestionCard } from '../components/ui';
 
@@ -32,6 +33,12 @@ export function Quiz({ mode, topic, questions, byId, progress, onAnswer, onExit 
       ? buildReviewRound(ids, progress, Date.now(), REVIEW_ROUND_SIZE)
       : buildPracticeRound(ids, progress, Date.now(), PRACTICE_ROUND_SIZE, Math.random);
   const [queue, setQueue] = useState<string[]>(makeRound);
+  // A fresh option order for each presentation, so answers can't be learned by position.
+  const orderFor = (id: string | undefined): OptionOrder => {
+    const nq = id ? byId.get(id) : undefined;
+    return nq ? displayOrder(nq, Math.random) : [];
+  };
+  const [order, setOrder] = useState<OptionOrder>(() => orderFor(queue[0]));
   const [idx, setIdx] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
   const [counts, setCounts] = useState<Record<string, number>>({});
@@ -64,12 +71,15 @@ export function Quiz({ mode, topic, questions, byId, progress, onAnswer, onExit 
 
   function next() {
     setSelected(null);
+    setOrder(orderFor(queue[idx + 1]));
     setIdx(idx + 1);
     window.scrollTo(0, 0);
   }
 
   function again() {
-    setQueue(makeRound());
+    const round = makeRound();
+    setQueue(round);
+    setOrder(orderFor(round[0]));
     setIdx(0);
     setSelected(null);
     setCounts({});
@@ -148,11 +158,12 @@ export function Quiz({ mode, topic, questions, byId, progress, onAnswer, onExit 
   const last = log[log.length - 1];
   const correct = selected !== null && selected === q.answerIndex;
   const streakNow = progress.questions[q.id]?.streak ?? 0;
+  const shown = resolveOrder(q, order);
   return (
     <main class="screen">
       {header}
       {combo >= 3 && selected === null && <div class="combo">🔥 {combo} seguidas</div>}
-      <QuestionCard q={q} selected={selected} reveal={selected !== null} onSelect={choose} />
+      <QuestionCard q={q} order={shown} selected={selected} reveal={selected !== null} onSelect={choose} />
       {selected !== null && (
         <section class={`card feedback ${correct ? 'ok' : 'ko'}`} data-testid="feedback">
           <div class="feedback-head">
@@ -163,7 +174,7 @@ export function Quiz({ mode, topic, questions, byId, progress, onAnswer, onExit 
           </div>
           {last?.newlyMastered && <p class="highlight">🏆 ¡Pregunta dominada!</p>}
           {!correct && <p class="muted small">La vas a volver a ver en esta ronda y en los próximos días hasta dominarla.</p>}
-          <Explanation q={q} showAnswer={!correct} />
+          <Explanation q={q} order={shown} showAnswer={!correct} />
         </section>
       )}
       {selected !== null && (

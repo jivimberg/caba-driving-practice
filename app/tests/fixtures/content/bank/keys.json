@@ -155,5 +155,18 @@
       "quote": "Las luces bajas deben llevarse encendidas en rutas durante el día"
     },
     "trap": false
+  },
+  {
+    "id": "fx-15",
+    "answer_index": 2,
+    "answer_text": "Ambas respuestas, A y B, son correctas.",
+    "explanation": "Hay que llevar la licencia y la cédula (y el seguro).",
+    "source": {
+      "doc": "manual",
+      "page": 4,
+      "quote": "es obligatorio portar la licencia de conducir vigente, la cédula de identificación del vehículo"
+    },
+    "trap": false,
+    "official_key_index": 2
   }
 ]
