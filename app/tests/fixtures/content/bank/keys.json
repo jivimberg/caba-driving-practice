@@ -1,0 +1,159 @@
+[
+  {
+    "id": "fx-01",
+    "answer_index": 1,
+    "explanation": "La señal de PARE exige detenerse por completo y ceder el paso.",
+    "source": {
+      "doc": "manual",
+      "page": 1,
+      "quote": "La señal de PARE obliga a detener completamente el vehículo"
+    },
+    "trap": false,
+    "official_key_index": 1
+  },
+  {
+    "id": "fx-02",
+    "answer_index": 0,
+    "explanation": "En avenidas el máximo general es 60 km/h.",
+    "source": {
+      "doc": "manual",
+      "page": 2,
+      "quote": "en avenidas es de 60 km/h, salvo señalización en contrario"
+    },
+    "trap": false,
+    "official_key_index": 0
+  },
+  {
+    "id": "fx-03",
+    "answer_index": 1,
+    "explanation": "En calles el máximo general es 40 km/h.",
+    "source": {
+      "doc": "manual",
+      "page": 2,
+      "quote": "la velocidad máxima en calles es de 40 km/h"
+    },
+    "trap": false
+  },
+  {
+    "id": "fx-04",
+    "answer_index": 1,
+    "explanation": "En autopistas de la Ciudad el máximo es 100 km/h.",
+    "source": {
+      "doc": "manual",
+      "page": 2,
+      "quote": "En las autopistas de la Ciudad la velocidad máxima es de 100 km/h"
+    },
+    "trap": false
+  },
+  {
+    "id": "fx-05",
+    "answer_index": 1,
+    "explanation": "Sin semáforo, tiene prioridad quien viene por la derecha.",
+    "source": {
+      "doc": "manual",
+      "page": 3,
+      "quote": "ceder siempre el paso al vehículo que circula por su derecha"
+    },
+    "trap": false
+  },
+  {
+    "id": "fx-06",
+    "answer_index": 0,
+    "explanation": "En la senda peatonal siempre pasa primero el peatón.",
+    "source": {
+      "doc": "manual",
+      "page": 3,
+      "quote": "Los peatones tienen prioridad de paso en la senda peatonal"
+    },
+    "trap": false
+  },
+  {
+    "id": "fx-07",
+    "answer_index": 1,
+    "explanation": "Hay que llevar licencia, cédula y comprobante del seguro.",
+    "source": {
+      "doc": "manual",
+      "page": 4,
+      "quote": "es obligatorio portar la licencia de conducir vigente, la cédula de identificación del vehículo y el comprobante del seguro obligatorio"
+    },
+    "trap": false
+  },
+  {
+    "id": "fx-08",
+    "answer_index": 2,
+    "explanation": "El cinturón es obligatorio para todos los ocupantes.",
+    "source": {
+      "doc": "manual",
+      "page": 4,
+      "quote": "El uso del cinturón de seguridad es obligatorio para todos los ocupantes del vehículo"
+    },
+    "trap": false
+  },
+  {
+    "id": "fx-09",
+    "answer_index": 0,
+    "explanation": "El círculo rojo con barra diagonal indica prohibición.",
+    "source": {
+      "doc": "guia",
+      "page": 1,
+      "quote": "La señal con un círculo rojo y una barra diagonal indica prohibición"
+    },
+    "trap": false
+  },
+  {
+    "id": "fx-10",
+    "answer_index": 0,
+    "explanation": "La señal octogonal roja es la de PARE.",
+    "source": {
+      "doc": "manual",
+      "page": 1,
+      "quote": "La señal de PARE obliga a detener completamente el vehículo antes de la línea de detención"
+    },
+    "trap": false
+  },
+  {
+    "id": "fx-11",
+    "answer_index": 0,
+    "explanation": "Tolerancia cero.",
+    "source": {
+      "doc": "manual",
+      "page": 5,
+      "quote": "Está prohibido conducir con una alcoholemia superior a cero gramos por litro de sangre"
+    },
+    "trap": false
+  },
+  {
+    "id": "fx-12",
+    "answer_index": 0,
+    "explanation": "Se señaliza antes de girar.",
+    "source": {
+      "doc": "guia",
+      "page": 2,
+      "quote": "hay que poner el guiño antes de doblar"
+    },
+    "trap": false
+  },
+  {
+    "id": "fx-13",
+    "answer_index": 1,
+    "explanation": "El celular está prohibido mientras se conduce, también en un semáforo.",
+    "source": {
+      "doc": "manual",
+      "page": 5,
+      "quote": "Está prohibido usar el teléfono celular mientras se conduce"
+    },
+    "trap": true,
+    "official_key_index": 1
+  },
+  {
+    "id": "fx-14",
+    "answer_index": 0,
+    "explanation": "En ruta las luces bajas van siempre encendidas.",
+    "source": {
+      "doc": "guia",
+      "page": 1,
+      "quote": "Las luces bajas deben llevarse encendidas en rutas durante el día"
+    },
+    "trap": false
+  }
+]

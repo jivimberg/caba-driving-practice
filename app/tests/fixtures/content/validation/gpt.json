@@ -1,0 +1,156 @@
+[
+  {
+    "id": "fx-01",
+    "answer_index": 1,
+    "source": {
+      "doc": "manual",
+      "page": 1,
+      "quote": "La señal de PARE obliga a detener completamente el vehículo"
+    },
+    "confidence": "high",
+    "notes": "fixture"
+  },
+  {
+    "id": "fx-02",
+    "answer_index": 0,
+    "source": {
+      "doc": "manual",
+      "page": 2,
+      "quote": "en avenidas es de 60 km/h, salvo señalización en contrario"
+    },
+    "confidence": "high",
+    "notes": "fixture"
+  },
+  {
+    "id": "fx-03",
+    "answer_index": 1,
+    "source": {
+      "doc": "manual",
+      "page": 2,
+      "quote": "la velocidad máxima en calles es de 40 km/h"
+    },
+    "confidence": "high",
+    "notes": "fixture"
+  },
+  {
+    "id": "fx-04",
+    "answer_index": 1,
+    "source": {
+      "doc": "manual",
+      "page": 2,
+      "quote": "En las autopistas de la Ciudad la velocidad máxima es de 100 km/h"
+    },
+    "confidence": "high",
+    "notes": "fixture"
+  },
+  {
+    "id": "fx-05",
+    "answer_index": 1,
+    "source": {
+      "doc": "manual",
+      "page": 3,
+      "quote": "ceder siempre el paso al vehículo que circula por su derecha"
+    },
+    "confidence": "high",
+    "notes": "fixture"
+  },
+  {
+    "id": "fx-06",
+    "answer_index": 0,
+    "source": {
+      "doc": "manual",
+      "page": 3,
+      "quote": "Los peatones tienen prioridad de paso en la senda peatonal"
+    },
+    "confidence": "high",
+    "notes": "fixture"
+  },
+  {
+    "id": "fx-07",
+    "answer_index": 1,
+    "source": {
+      "doc": "manual",
+      "page": 4,
+      "quote": "es obligatorio portar la licencia de conducir vigente, la cédula de identificación del vehículo y el comprobante del seguro obligatorio"
+    },
+    "confidence": "high",
+    "notes": "fixture"
+  },
+  {
+    "id": "fx-08",
+    "answer_index": 2,
+    "source": {
+      "doc": "manual",
+      "page": 4,
+      "quote": "El uso del cinturón de seguridad es obligatorio para todos los ocupantes del vehículo"
+    },
+    "confidence": "high",
+    "notes": "fixture"
+  },
+  {
+    "id": "fx-09",
+    "answer_index": 0,
+    "source": {
+      "doc": "guia",
+      "page": 1,
+      "quote": "La señal con un círculo rojo y una barra diagonal indica prohibición"
+    },
+    "confidence": "high",
+    "notes": "fixture"
+  },
+  {
+    "id": "fx-10",
+    "answer_index": 0,
+    "source": {
+      "doc": "manual",
+      "page": 1,
+      "quote": "La señal de PARE obliga a detener completamente el vehículo antes de la línea de detención"
+    },
+    "confidence": "high",
+    "notes": "fixture"
+  },
+  {
+    "id": "fx-11",
+    "answer_index": 1,
+    "source": {
+      "doc": "manual",
+      "page": 5,
+      "quote": "Está prohibido conducir con una alcoholemia superior a cero gramos por litro de sangre"
+    },
+    "confidence": "high",
+    "notes": "fixture"
+  },
+  {
+    "id": "fx-12",
+    "answer_index": 0,
+    "source": {
+      "doc": "guia",
+      "page": 2,
+      "quote": "hay que poner el guiño antes de doblar"
+    },
+    "confidence": "high",
+    "notes": "fixture"
+  },
+  {
+    "id": "fx-13",
+    "answer_index": 1,
+    "source": {
+      "doc": "manual",
+      "page": 5,
+      "quote": "Está prohibido usar el teléfono celular mientras se conduce"
+    },
+    "confidence": "high",
+    "notes": "fixture"
+  },
+  {
+    "id": "fx-14",
+    "answer_index": 0,
+    "source": {
+      "doc": "guia",
+      "page": 2,
+      "quote": "Las luces bajas deben llevarse encendidas en rutas durante el día"
+    },
+    "confidence": "high",
+    "notes": "fixture"
+  }
+]

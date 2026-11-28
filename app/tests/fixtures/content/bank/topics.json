@@ -1,0 +1,26 @@
+[
+  {
+    "id": "senales",
+    "name": "Señales"
+  },
+  {
+    "id": "velocidad",
+    "name": "Velocidad"
+  },
+  {
+    "id": "prioridad",
+    "name": "Prioridad de paso"
+  },
+  {
+    "id": "documentacion",
+    "name": "Documentación"
+  },
+  {
+    "id": "alcohol",
+    "name": "Alcohol y distracciones"
+  },
+  {
+    "id": "luces",
+    "name": "Luces y maniobras"
+  }
+]

@@ -1,0 +1,53 @@
+name: Deploy to GitHub Pages
+
+# Ships only questions approved by scripts/verify. If content/ is missing or verify
+# approves zero questions, the build fails and nothing is deployed.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - name: Verify content and build
+        env:
+          BASE_PATH: /${{ github.event.repository.name }}/
+        run: |
+          status=0
+          npm run build || status=$?
+          if [ -f content/validation/report.md ]; then cat content/validation/report.md >> "$GITHUB_STEP_SUMMARY"; fi
+          exit $status
+      - name: Refuse to ship fixture data
+        run: node -e "const b=require('./dist/data/bank.json'); if (b.fixture || b.producer !== 'scripts/verify' || !b.questions.length) { console.error('refusing to deploy'); process.exit(1); } console.log(b.questions.length + ' approved questions, version ' + b.version)"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
