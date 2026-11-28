@@ -1,0 +1,177 @@
+[
+  {
+    "id": "fx-01",
+    "topic": "senales",
+    "question": "¿Qué indica la señal de PARE?",
+    "options": [
+      "Que hay que reducir la velocidad",
+      "Que hay que detener completamente el vehículo y ceder el paso",
+      "Que hay que tocar bocina"
+    ],
+    "image": null,
+    "origin": "official",
+    "official_id": 101
+  },
+  {
+    "id": "fx-02",
+    "topic": "velocidad",
+    "question": "La velocidad máxima en avenidas de la Ciudad es de 60 km/h, salvo señalización en contrario.",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "image": null,
+    "origin": "official",
+    "official_id": 102
+  },
+  {
+    "id": "fx-03",
+    "topic": "velocidad",
+    "question": "¿Cuál es la velocidad máxima en calles de la Ciudad?",
+    "options": [
+      "20 km/h",
+      "40 km/h",
+      "60 km/h"
+    ],
+    "image": null,
+    "origin": "reported"
+  },
+  {
+    "id": "fx-04",
+    "topic": "velocidad",
+    "question": "¿Cuál es la velocidad máxima en las autopistas de la Ciudad?",
+    "options": [
+      "80 km/h",
+      "100 km/h",
+      "130 km/h"
+    ],
+    "image": null,
+    "origin": "manual"
+  },
+  {
+    "id": "fx-05",
+    "topic": "prioridad",
+    "question": "En una encrucijada sin semáforo, ¿a quién se debe ceder el paso?",
+    "options": [
+      "Al vehículo que viene por la izquierda",
+      "Al vehículo que circula por la derecha",
+      "Al vehículo más grande"
+    ],
+    "image": null,
+    "origin": "official",
+    "official_id": 103
+  },
+  {
+    "id": "fx-06",
+    "topic": "prioridad",
+    "question": "Los peatones tienen prioridad de paso en la senda peatonal.",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "image": null,
+    "origin": "official",
+    "official_id": 104
+  },
+  {
+    "id": "fx-07",
+    "topic": "documentacion",
+    "question": "No es obligatorio llevar el comprobante del seguro si se tiene la licencia vigente.",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "image": null,
+    "origin": "official",
+    "official_id": 105
+  },
+  {
+    "id": "fx-08",
+    "topic": "documentacion",
+    "question": "¿Quiénes deben usar el cinturón de seguridad?",
+    "options": [
+      "Solo el conductor",
+      "El conductor y el acompañante",
+      "Todos los ocupantes del vehículo"
+    ],
+    "image": null,
+    "origin": "reported"
+  },
+  {
+    "id": "fx-09",
+    "topic": "senales",
+    "question": "¿Qué indica una señal como la de la imagen?",
+    "options": [
+      "Prohibición",
+      "Advertencia de peligro",
+      "Información turística"
+    ],
+    "image": "signs/fx-prohibido.png",
+    "origin": "official",
+    "official_id": 106
+  },
+  {
+    "id": "fx-10",
+    "topic": "senales",
+    "question": "¿Cuál de estas señales es la de PARE?",
+    "options": [
+      "",
+      "",
+      "Ninguna de las anteriores"
+    ],
+    "image": null,
+    "origin": "manual",
+    "option_images": [
+      "signs/fx-pare.png",
+      "signs/fx-ceda.png",
+      null
+    ]
+  },
+  {
+    "id": "fx-11",
+    "topic": "alcohol",
+    "question": "PREGUNTA DISPUTADA: ¿Cuál es la alcoholemia permitida para conducir autos?",
+    "options": [
+      "Cero",
+      "0,5 g/l",
+      "1 g/l"
+    ],
+    "image": null,
+    "origin": "manual"
+  },
+  {
+    "id": "fx-12",
+    "topic": "luces",
+    "question": "PREGUNTA SIN CITA TEXTUAL: ¿Cuándo hay que señalizar un giro?",
+    "options": [
+      "Con anticipación",
+      "Durante el giro",
+      "No hace falta"
+    ],
+    "image": null,
+    "origin": "manual"
+  },
+  {
+    "id": "fx-13",
+    "topic": "alcohol",
+    "question": "Está permitido usar el teléfono celular mientras se conduce si se está detenido en un semáforo.",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "image": null,
+    "origin": "official",
+    "official_id": 107
+  },
+  {
+    "id": "fx-14",
+    "topic": "luces",
+    "question": "En rutas, durante el día, hay que circular con las luces bajas encendidas.",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "image": null,
+    "origin": "reported"
+  }
+]

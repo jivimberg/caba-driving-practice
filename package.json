@@ -1,0 +1,41 @@
+{
+  "name": "caba-driving-practice",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Práctica offline para el examen teórico de licencia de conducir (auto) de CABA",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "verify": "node scripts/verify.ts --content content",
+    "verify:fixture": "node scripts/verify.ts --content app/tests/fixtures/content --fixture --report tmp/fixture-report.md",
+    "dev": "npm run verify:fixture && vite",
+    "dev:content": "npm run verify && vite",
+    "build": "npm run verify && vite build",
+    "build:fixture": "npm run verify:fixture && ALLOW_FIXTURE_BUILD=1 vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . && tsc --noEmit",
+    "test": "vitest run",
+    "e2e": "npm run build:fixture && playwright test",
+    "icons": "node scripts/render-icons.ts"
+  },
+  "dependencies": {
+    "preact": "^11.2.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.1",
+    "@preact/preset-vite": "^2.10.6",
+    "@types/node": "^26.6.6",
+    "eslint": "^10.15.0",
+    "globals": "^17.14.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.73.1-alpha.11",
+    "vite": "^8.3.8",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.1",
+    "workbox-window": "^7.4.1"
+  }
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "page": 1,
+    "ocr": false,
+    "text": "Texto de prueba de la guía. Las luces bajas deben llevarse encendidas en rutas durante el día.\nLa señal con un círculo rojo y una barra diagonal indica prohibición."
+  },
+  {
+    "page": 2,
+    "ocr": false,
+    "text": "Texto de prueba de la guía. Antes de girar se debe señalizar la maniobra con la luz de giro con anticipación."
+  }
+]

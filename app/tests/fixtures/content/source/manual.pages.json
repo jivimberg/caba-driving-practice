@@ -1,0 +1,27 @@
+[
+  {
+    "page": 1,
+    "ocr": false,
+    "text": "Texto de prueba. Las señales de tránsito se clasifican en reglamentarias, preventivas e informativas.\nLa señal de PARE obliga a detener completamente el vehículo antes de la línea de detención y ceder el paso."
+  },
+  {
+    "page": 2,
+    "ocr": false,
+    "text": "Texto de prueba. En zona urbana la velocidad máxima en calles es de 40 km/h y en avenidas es de 60 km/h, salvo señalización en contrario.\nEn las autopistas de la Ciudad la velocidad máxima es de 100 km/h."
+  },
+  {
+    "page": 3,
+    "ocr": false,
+    "text": "Texto de prueba. En las encrucijadas sin semáforo, el conductor debe ceder siempre el paso al vehículo que circula por su derecha.\nLos peatones tienen prioridad de paso en la senda peatonal."
+  },
+  {
+    "page": 4,
+    "ocr": false,
+    "text": "Texto de prueba. Para conducir es obligatorio portar la licencia de conducir vigente, la cédula de identificación del vehículo y el comprobante del seguro obligatorio.\nEl uso del cinturón de seguridad es obligatorio para todos los ocupantes del vehículo."
+  },
+  {
+    "page": 5,
+    "ocr": true,
+    "text": "Texto de prueba. Está prohibido conducir con una alcoholemia superior a cero gramos por litro de sangre.\nEstá prohibido usar el teléfono celular mientras se conduce."
+  }
+]

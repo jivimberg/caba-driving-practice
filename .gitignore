@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dev-dist/
+coverage/
+test-results/
+playwright-report/
+tmp/
+app/public/data/
+*.log
+.DS_Store

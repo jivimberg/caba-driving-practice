@@ -1,0 +1,225 @@
+import { describe, expect, it } from 'vitest';
+import {
+  countStaleEntries,
+  indexPages,
+  matchQuote,
+  normalizeForMatch,
+  normalizeImagePath,
+  renderReport,
+  verify,
+  type PagesByDoc,
+  type VerifyInputs,
+} from './verify-lib.ts';
+
+const P12 = 'Ante una señal de PARE el conductor debe detenerse por completo antes de la línea de frenado.';
+const P13 = 'La velocidad máxima en avenidas es de 60 km/h salvo que se indique otra cosa.';
+const P14 = 'En calles la velocidad máxima es de 40 km/h. Los peatones tienen prioridad en la senda peatonal.';
+
+function pages(): PagesByDoc {
+  return {
+    manual: indexPages(
+      [
+        { page: 12, text: P12, ocr: false },
+        { page: 13, text: P13, ocr: false },
+        { page: 14, text: P14, ocr: true },
+      ],
+      'manual',
+    ),
+    guia: indexPages([{ page: 3, text: 'El casco es obligatorio para conductor y acompañante.', ocr: false }], 'guia'),
+  };
+}
+
+const src = (quote: string, page = 13, doc = 'manual') => ({ doc, page, quote });
+
+function inputs(overrides: Partial<VerifyInputs> = {}): VerifyInputs {
+  const question = { id: 'q1', topic: 'vel', question: '¿Velocidad máxima en avenidas?', options: ['40 km/h', '60 km/h', '80 km/h'], image: null, origin: 'official', official_id: 12 };
+  const key = { id: 'q1', answer_index: 1, explanation: 'En avenidas el máximo es 60.', source: src('velocidad máxima en avenidas es de 60 km/h'), trap: false };
+  const v = (name: string) => ({ id: 'q1', answer_index: 1, source: src('La velocidad máxima en avenidas'), confidence: 'high', notes: name });
+  return {
+    questions: [question],
+    keys: [key],
+    validators: { claude: [v('c')], gpt: [v('g')] },
+    topics: [{ id: 'vel', name: 'Velocidad' }],
+    pages: pages(),
+    imageExists: () => true,
+    ...overrides,
+  };
+}
+
+const run = (i: VerifyInputs) => verify(i, { version: 'test', fixture: true });
+
+describe('normalizeForMatch', () => {
+  it('collapses whitespace and unifies quote styles', () => {
+    expect(normalizeForMatch('  “Ceda\u00A0el\n\tpaso”  ‘ya’ ')).toBe('"Ceda el paso" \'ya\'');
+  });
+  it('preserves accents and case', () => {
+    expect(normalizeForMatch('Señal ÁREA')).toBe('Señal ÁREA');
+    expect(normalizeForMatch('senal')).not.toBe(normalizeForMatch('señal'));
+  });
+  it('treats composed and decomposed accents as the same text', () => {
+    expect(normalizeForMatch('se\u0301nal')).toBe(normalizeForMatch('sénal'));
+  });
+});
+
+describe('matchQuote', () => {
+  it('matches a verbatim quote on the cited page', () => {
+    const m = matchQuote(pages(), src('velocidad   máxima en\navenidas'), 'key');
+    expect(m).toMatchObject({ ok: true, page: 13, pageEnd: null, drift: null, ocr: false });
+  });
+  it('accepts curly quotes in the citation when the page uses straight quotes', () => {
+    const p = { manual: indexPages([{ page: 1, text: 'La señal "PARE" obliga a detenerse.', ocr: false }], 'm') };
+    expect(matchQuote(p, src('señal “PARE” obliga', 1), 'key').ok).toBe(true);
+  });
+  it('rejects a quote that differs only in accents', () => {
+    const m = matchQuote(pages(), src('velocidad maxima en avenidas'), 'key');
+    expect(m).toMatchObject({ ok: false });
+  });
+  it('rejects paraphrases', () => {
+    expect(matchQuote(pages(), src('la velocidad máxima en las avenidas'), 'key').ok).toBe(false);
+  });
+  it('allows ±1 page drift and records it', () => {
+    const m = matchQuote(pages(), src('Los peatones tienen prioridad', 13), 'gpt');
+    expect(m).toMatchObject({ ok: true, page: 14, drift: 'gpt: cited manual p.13, quote found on p.14', ocr: true });
+  });
+  it('matches a quote that crosses the page boundary', () => {
+    const m = matchQuote(pages(), src('línea de frenado. La velocidad máxima', 12), 'key');
+    expect(m).toMatchObject({ ok: true, page: 12, pageEnd: 13 });
+  });
+  it('does not look further than ±1 page', () => {
+    expect(matchQuote(pages(), src('Los peatones tienen prioridad', 12), 'key').ok).toBe(false);
+  });
+  it('rejects quotes that are too short to be meaningful', () => {
+    expect(matchQuote(pages(), src('60 km/h'), 'key')).toMatchObject({ ok: false });
+  });
+  it('rejects unknown documents and pages', () => {
+    expect(matchQuote(pages(), src('velocidad máxima en avenidas', 13, 'ley'), 'key').ok).toBe(false);
+    expect(matchQuote(pages(), src('velocidad máxima en avenidas', 99), 'key').ok).toBe(false);
+  });
+});
+
+describe('verify', () => {
+  it('approves a question when key, claude and gpt agree with verbatim quotes', () => {
+    const r = run(inputs());
+    expect(r.evaluations[0]).toMatchObject({ id: 'q1', approved: true, reasons: [], extraCheck: [] });
+    expect(r.bank.questions).toHaveLength(1);
+    expect(r.bank.questions[0]).toMatchObject({ answerIndex: 1, officialId: '12', source: { doc: 'manual', page: 13 } });
+  });
+
+  it('disputes when a validator disagrees on the answer', () => {
+    const i = inputs();
+    (i.validators.gpt as { answer_index: number }[])[0]!.answer_index = 2;
+    const r = run(i);
+    expect(r.bank.questions).toHaveLength(0);
+    expect(r.evaluations[0]!.reasons).toContain('answers disagree (key=1, claude=1, gpt=2)');
+  });
+
+  it('disputes when a validator file or entry is missing', () => {
+    expect(run(inputs({ validators: { claude: null, gpt: [] } })).evaluations[0]!.reasons).toEqual([
+      'claude validation is missing',
+      'gpt validation is missing',
+    ]);
+  });
+
+  it('disputes when the official key disagrees', () => {
+    const i = inputs();
+    (i.keys as Record<string, unknown>[])[0]!.official_key_index = 0;
+    expect(run(i).evaluations[0]!.reasons).toEqual(['official_key_index=0 disagrees with answer_index=1']);
+  });
+
+  it('approves when the official key agrees', () => {
+    const i = inputs();
+    (i.keys as Record<string, unknown>[])[0]!.official_key_index = 1;
+    expect(run(i).evaluations[0]!.approved).toBe(true);
+  });
+
+  it('disputes when any quote is not verbatim', () => {
+    const i = inputs();
+    (i.validators.claude as { source: unknown }[])[0]!.source = src('velocidad maxima en avenidas');
+    const r = run(i);
+    expect(r.evaluations[0]!.approved).toBe(false);
+    expect(r.evaluations[0]!.reasons[0]).toMatch(/^claude: quote not found verbatim/);
+  });
+
+  it('requires 2 or 3 distinct options', () => {
+    const dup = inputs({ questions: [{ id: 'q1', topic: 'vel', question: '¿?', options: ['60 km/h', '60  km/h', '80'], origin: 'manual' }] });
+    expect(run(dup).evaluations[0]!.reasons).toContain('options are not distinct');
+    const four = inputs({ questions: [{ id: 'q1', topic: 'vel', question: '¿?', options: ['a', 'b', 'c', 'd'], origin: 'manual' }] });
+    expect(run(four).evaluations[0]!.reasons).toContain('options must have 2 or 3 entries');
+  });
+
+  it('accepts true/false questions', () => {
+    const i = inputs({ questions: [{ id: 'q1', topic: 'vel', question: 'En avenidas se puede ir a 60 km/h.', options: ['Verdadero', 'Falso'], origin: 'official' }] });
+    (i.keys as Record<string, unknown>[])[0]!.answer_index = 0;
+    for (const v of ['claude', 'gpt'] as const) (i.validators[v] as Record<string, unknown>[])[0]!.answer_index = 0;
+    expect(run(i).bank.questions[0]).toMatchObject({ options: ['Verdadero', 'Falso'], answerIndex: 0 });
+  });
+
+  it('rejects an answer index outside the options', () => {
+    const i = inputs({ questions: [{ id: 'q1', topic: 'vel', question: '¿?', options: ['Verdadero', 'Falso'], origin: 'official' }] });
+    (i.keys as Record<string, unknown>[])[0]!.answer_index = 2;
+    for (const v of ['claude', 'gpt'] as const) (i.validators[v] as Record<string, unknown>[])[0]!.answer_index = 2;
+    expect(run(i).evaluations[0]!.reasons).toEqual(['key answer_index is not a valid option index']);
+  });
+
+  it('checks that referenced images exist, including option images', () => {
+    const q = { id: 'q1', topic: 'vel', question: '¿Cuál?', options: ['', '', 'Ninguna'], option_images: ['signs/a.png', 'signs/b.png', null], image: 'signs/q.png', origin: 'official' };
+    const ok = run(inputs({ questions: [q] }));
+    expect(ok.bank.questions[0]).toMatchObject({ image: 'signs/q.png', optionImages: ['signs/a.png', 'signs/b.png', null] });
+    expect(ok.images).toEqual(['signs/a.png', 'signs/b.png', 'signs/q.png']);
+    const missing = run(inputs({ questions: [q], imageExists: (p) => p !== 'signs/b.png' }));
+    expect(missing.evaluations[0]!.reasons).toContain('option_images[1] "signs/b.png" does not exist');
+    expect(missing.bank.questions).toHaveLength(0);
+  });
+
+  it('flags OCR pages, traps and low confidence for an extra check but still approves', () => {
+    const i = inputs();
+    const key = (i.keys as Record<string, unknown>[])[0]!;
+    key.trap = true;
+    key.source = src('En calles la velocidad máxima es de 40 km/h', 14);
+    (i.validators.gpt as Record<string, unknown>[])[0]!.confidence = 'low';
+    const r = run(i);
+    expect(r.evaluations[0]!.approved).toBe(true);
+    expect(r.evaluations[0]!.extraCheck).toEqual(['gpt confidence low: g', 'OCR page cited: manual p.14 (key)', 'trap question']);
+    expect(r.bank.questions[0]!.extraCheck).toBe(true);
+  });
+
+  it('disputes duplicated ids', () => {
+    const i = inputs();
+    (i.keys as unknown[]).push({ ...(i.keys as object[])[0] });
+    expect(run(i).evaluations[0]!.reasons).toContain('duplicate id in keys.json');
+  });
+});
+
+describe('countStaleEntries', () => {
+  it('counts list items and table data rows', () => {
+    const md = ['# Excluded', '', '- 12: old speed limit', '- 40: removed sign', '  - nested note', '', '| id | why |', '|---|---|', '| 7 | stale |', '| 9 | stale |'].join('\n');
+    expect(countStaleEntries(md)).toBe(4);
+  });
+});
+
+describe('normalizeImagePath', () => {
+  it('strips content prefixes and refuses traversal', () => {
+    expect(normalizeImagePath('content/images/signs/a.png')).toBe('signs/a.png');
+    expect(normalizeImagePath('../secret.png')).toBeNull();
+  });
+});
+
+describe('renderReport', () => {
+  it('reports counts, disputes, extra checks and the stale count', () => {
+    const i = inputs({
+      questions: [
+        { id: 'q1', topic: 'vel', question: '¿?', options: ['40', '60', '80'], origin: 'official' },
+        { id: 'q2', topic: 'vel', question: '¿?', options: ['a|b', 'c'], origin: 'manual' },
+      ],
+    });
+    const md = renderReport({ version: 'v1', result: run(i), staleCount: 3, fatal: null });
+    expect(md).toContain('| Approved (shipped) | 1 |');
+    expect(md).toContain('| Disputed (not shipped) | 1 |');
+    expect(md).toContain('stale_or_unsupported.md) | 3 |');
+    expect(md).toMatch(/\| q2 \| answer key is missing; claude validation is missing; gpt validation is missing \|/);
+  });
+  it('marks zero approved as failed', () => {
+    const md = renderReport({ version: 'v1', result: run(inputs({ validators: { claude: null, gpt: null } })), staleCount: null, fatal: null });
+    expect(md).toContain('**FAILED:** zero questions approved');
+  });
+});
