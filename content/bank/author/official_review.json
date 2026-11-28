@@ -3564,6 +3564,1121 @@
   "reason": ""
  },
  {
+  "official_id": 164,
+  "question": "Si al conducir un vehículo se encuentra en una intersección con esta señalización intermitente, ¿qué actitud debe tomar?",
+  "options": [
+   "Tengo la obligación de detener la marcha y cuando no haya más vehículos circulando por la arteria que cruza, puedo reiniciarla.",
+   "Al tener prioridad, debo atravesarla rápidamente para no obstaculizar la vía.",
+   "Efectuar el cruce con máxima precaución."
+  ],
+  "image": "official/o164.jpg",
+  "official_key_index": 2,
+  "topic": "senales",
+  "status": "approved",
+  "answer_index": 2,
+  "explanation": "La imagen muestra un semáforo con luz amarilla; según el manual, ante el amarillo intermitente se debe efectuar el cruce con precaución.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "Amarillo intermitente: efectuar el cruce con precaución."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 165,
+  "question": "Si al conducir un vehículo se encuentra en una intersección con esta señalización intermitente, ¿qué actitud debe tomar?",
+  "options": [
+   "Detener la marcha y realizar el cruce cuando se tenga la certeza de que no existe riesgo alguno.",
+   "Al tener prioridad, debo atravesarla rápidamente para no obstaculizar la vía.",
+   "Extremar precauciones al cruzar sin la necesidad de detenerme."
+  ],
+  "image": "official/o165.jpg",
+  "official_key_index": 0,
+  "topic": "senales",
+  "status": "approved",
+  "answer_index": 0,
+  "explanation": "Con luz roja intermitente hay que detener la marcha y sólo reiniciarla cuando se tenga la certeza de que no existe riesgo de cruzar.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "Rojo intermitente: detener la marcha antes de la encrucijada; sólo se deberá reiniciarla cuando se tenga la certeza de que no existe riesgo de efectuar el cruce."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 166,
+  "question": "Frente a esta situación, ¿qué debe hacer el conductor del vehículo señalado con el círculo rojo?",
+  "options": [
+   "Avanzar si es que el vehículo que cruza lo hace lentamente porque la prioridad de paso está dada por la luz verde.",
+   "No iniciar el cruce, hasta que el otro vehículo haya completado el suyo.",
+   "Avanzar rápidamente si el vehículo que cruza todavía no llegó a mitad del cruce, de esa manera se deja libre la intersección."
+  ],
+  "image": "official/o166.jpg",
+  "official_key_index": 1,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 1,
+  "explanation": "Aunque el semáforo esté en verde, antes de avanzar se debe permitir que termine de cruzar el vehículo que ya inició el paso.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "Antes de avanzar también se debe permitir que termine de cruzar el vehículo o peatón/a que haya iniciado el paso antes del cambio de luz."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 167,
+  "question": "Cuando un semáforo cambia de luz roja a verde, está habilitando a reiniciar la marcha; no obstante ello, ¿qué precauciones se deben adoptar?",
+  "options": [
+   "No iniciar el cruce si no hay espacio para ubicar el vehículo del otro lado sin obstruir la circulación transversal.",
+   "Permitir, antes de avanzar, que complete el cruce otro vehículo o peatón que ya lo haya iniciado.",
+   "Ambas respuestas, la A y la B, son correctas."
+  ],
+  "image": null,
+  "official_key_index": 2,
+  "topic": "senales",
+  "status": "approved",
+  "answer_index": 2,
+  "explanation": "Con luz verde no se debe iniciar el cruce si no hay espacio del otro lado y además se debe dejar terminar de cruzar a quien ya lo inició, por lo que A y B son correctas.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "Verde: avanzar. Sin embargo, se debe tener la precaución de no iniciar el cruce si no hay espacio suficiente para ubicar el vehículo al otro lado de la bocacalle, sin obstruir la circulación transversal."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 168,
+  "question": "Una indicación puede estar expresada con una señal vertical o con una demarcación horizontal, ya que ambas tienen el mismo significado y orden jerárquico.",
+  "options": [
+   "Verdadero.",
+   "Falso."
+  ],
+  "image": null,
+  "official_key_index": 0,
+  "topic": "senales",
+  "status": "approved",
+  "answer_index": 0,
+  "explanation": "La señalización vertical y la demarcación horizontal tienen el mismo orden de prioridad y deben respetarse aunque figure sólo una de ellas.",
+  "source": {
+   "doc": "manual",
+   "page": 59,
+   "quote": "Ambas indicaciones tienen el mismo orden de prioridad y por ello deben respetarse, independientemente de si figura sólo una de ellas o ambas."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 169,
+  "question": "¿Qué indica esta demarcación amarilla en la calzada?",
+  "options": [
+   "Que es un sector destinado a la detención y al estacionamiento de vehículos.",
+   "Que se debe circular lentamente por su sector central.",
+   "Que no se debe circular sobre ella."
+  ],
+  "image": "official/o169.jpg",
+  "official_key_index": 2,
+  "topic": "senales",
+  "status": "approved",
+  "answer_index": 2,
+  "explanation": "La demarcación amarilla con líneas diagonales es una isleta o marca canalizadora, sobre la que no se puede circular.",
+  "source": {
+   "doc": "manual",
+   "page": 196,
+   "quote": "MARCAS CANALIZADORAS DE TRÁNSITO E ISLETAS PARA CIRCULACIÓN BIDIRECCIONAL (No se puede circular sobre ellas)"
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 170,
+  "question": "En materia de señalamiento horizontal, ¿qué se entiende por “isleta”?",
+  "options": [
+   "Son las rotondas.",
+   "Son los espacios reservados para estacionamiento exclusivo de motovehículos.",
+   "Son las marcas canalizadoras de tránsito. No se puede traspasar o circular sobre ellas."
+  ],
+  "image": null,
+  "official_key_index": 2,
+  "topic": "senales",
+  "status": "approved",
+  "answer_index": 2,
+  "explanation": "El manual agrupa las isletas con las marcas canalizadoras de tránsito e indica que no se puede circular sobre ellas.",
+  "source": {
+   "doc": "manual",
+   "page": 196,
+   "quote": "MARCAS CANALIZADORAS DE TRÁNSITO E ISLETAS PARA CIRCULACIÓN UNIDIRECCIONAL (No se puede circular sobre ellas)"
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 171,
+  "question": "¿Qué significa esta demarcación amarilla en la calzada?",
+  "options": [
+   "Es una señalización que se utiliza únicamente para dividir los carriles de la vía.",
+   "Indica, para ambos sentidos de circulación, que no debe ser traspasada ni se puede circular sobre ella.",
+   "Significa que sólo pueden circular vehículos particulares."
+  ],
+  "image": "official/o171.jpg",
+  "official_key_index": 1,
+  "topic": "senales",
+  "status": "approved",
+  "answer_index": 1,
+  "explanation": "La doble línea amarilla continua separa sentidos opuestos y no debe ser traspasada ni se puede circular sobre ella, para ambos sentidos.",
+  "source": {
+   "doc": "manual",
+   "page": 195,
+   "quote": "LÍNEAS DE SEPARACIÓN DE SENTIDO DE CIRCULACIÓN OPUESTA (No debe ser traspasada ni circular sobre ella)"
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 172,
+  "question": "En la siguiente imagen, ¿qué indican las líneas centrales de la calzada señaladas?",
+  "options": [
+   "Que se pueden traspasar.",
+   "Que está prohibido traspasarlas.",
+   "Que es una zona de máximo peligro."
+  ],
+  "image": "official/o172.jpg",
+  "official_key_index": 0,
+  "topic": "senales",
+  "status": "approved",
+  "answer_index": 0,
+  "explanation": "Las líneas centrales señaladas son discontinuas, y la línea discontinua indica que puede ser traspasada.",
+  "source": {
+   "doc": "manual",
+   "page": 60,
+   "quote": "LÍNEA DISCONTINUA: Está permitido el sobrepaso para ambos sentidos de circulación."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 173,
+  "question": "Según la Ley Nº 2148, ¿qué indica la siguiente demarcación horizontal?",
+  "options": [
+   "Que está prohibido estacionar, pudiendo efectuarse la detención para ascenso y descenso de pasajeros.",
+   "Que es un espacio reservado al estacionamiento exclusivo de vehículos destinados al servicio de emergencia.",
+   "Que está prohibido estacionar o detenerse paralelo al cordón."
+  ],
+  "image": "official/o173.jpg",
+  "official_key_index": 2,
+  "topic": "estacionamiento",
+  "status": "unsupported",
+  "answer_index": null,
+  "explanation": "",
+  "source": {
+   "doc": "manual",
+   "page": 60,
+   "quote": "Color amarillo: indican la prohibición de estacionar durante las 24 horas."
+  },
+  "trap": false,
+  "reason": "The photo shows a red-painted curb; the 2023 manual only describes orange and yellow curbs."
+ },
+ {
+  "official_id": 174,
+  "question": "Según la Ley N° 2148, ¿qué indica un cordón pintado de este color?",
+  "options": [
+   "Área reservada de estacionamiento exclusivo de ciclorodados (bicicletas) y motovehículos.",
+   "Lugar reservado para ascenso y descenso de pasajeros.",
+   "Zona exclusiva para carga y descarga de mercaderías."
+  ],
+  "image": "official/o174.jpg",
+  "official_key_index": 0,
+  "topic": "estacionamiento",
+  "status": "approved",
+  "answer_index": 0,
+  "explanation": "El cordón pintado de anaranjado indica lugares de estacionamiento exclusivo de ciclorodados y motovehículos.",
+  "source": {
+   "doc": "manual",
+   "page": 60,
+   "quote": "Color anaranjado: indican los lugares destinados al estacionamiento exclusivo de ciclorodados y motovehículos."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 175,
+  "question": "Según la Ley Nº 2148, ¿qué indica la siguiente demarcación horizontal?",
+  "options": [
+   "Que sólo está prohibido estacionar, pudiendo efectuarse detenciones.",
+   "Que es un lugar reservado para el estacionamiento exclusivo de vehículos destinados al transporte de pasajeros.",
+   "Que está prohibido estacionar o detenerse al costado de la vereda."
+  ],
+  "image": "official/o175.jpg",
+  "official_key_index": 0,
+  "topic": "estacionamiento",
+  "status": "approved",
+  "answer_index": 0,
+  "explanation": "El cordón amarillo indica prohibición de estacionar, pero permite detenerse.",
+  "source": {
+   "doc": "manual",
+   "page": 196,
+   "quote": "CORDONES (Amarillo: prohibición de estacionar, pudiendo detenerse)"
+  },
+  "trap": true,
+  "reason": ""
+ },
+ {
+  "official_id": 176,
+  "question": "¿Cuál es la importancia del color de las señales viales?",
+  "options": [
+   "El color es para llamar la atención al conductor de categoría particular.",
+   "El color es irrelevante para el conductor particular pero sí para el conductor profesional.",
+   "El color, además de su forma, brinda información al conductor sobre el trayecto de la vía por la cual circula."
+  ],
+  "image": null,
+  "official_key_index": 2,
+  "topic": "senales",
+  "status": "approved",
+  "answer_index": 2,
+  "explanation": "El color, junto con la forma de la señal, permite entender cómo circular y qué situaciones se encontrarán en el trayecto, para cualquier conductor.",
+  "source": {
+   "doc": "manual",
+   "page": 58,
+   "quote": "A través del color y la forma (figura geométrica) de estas señales, es posible entender cómo se debe circular y con qué situación es factible encontrarse durante el trayecto por el cual se circula."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 177,
+  "question": "¿Cuáles son las señales preventivas?",
+  "options": [
+   "Aquellas que advierten la proximidad de una circunstancia o variación de la normalidad de la vía que puede resultar sorpresiva o peligrosa a la circulación.",
+   "Aquellas que no transmiten órdenes ni previenen sobre irregularidades o riesgos en la vía. Identifican, orientan y hacen referencia a servicios, lugares, etc.",
+   "Aquellas que transmiten órdenes específicas, de cumplimiento obligatorio en el lugar para el cual están destinadas."
+  ],
+  "image": null,
+  "official_key_index": 0,
+  "topic": "senales",
+  "status": "approved",
+  "answer_index": 0,
+  "explanation": "Las señales preventivas advierten la proximidad de una circunstancia o variación de la normalidad de la vía que puede ser sorpresiva o peligrosa.",
+  "source": {
+   "doc": "manual",
+   "page": 61,
+   "quote": "Señales preventivas: Función: Advierten la proximidad de una circunstancia o variación de la normalidad de la vía que puede resultar sorpresiva o peligrosa para la circulación."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 178,
+  "question": "¿Qué indican las señales reglamentarias?",
+  "options": [
+   "Advierten la proximidad de una circunstancia o variación de la normalidad de la vía que puede resultar sorpresiva o peligrosa a la circulación.",
+   "Identifican, orientan y hacen referencia a servicios, lugares, etc.",
+   "Transmiten órdenes específicas, de cumplimiento obligatorio en el lugar para el cual están destinadas."
+  ],
+  "image": null,
+  "official_key_index": 2,
+  "topic": "senales",
+  "status": "approved",
+  "answer_index": 2,
+  "explanation": "Las señales reglamentarias transmiten órdenes específicas de cumplimiento obligatorio en el lugar al que están destinadas.",
+  "source": {
+   "doc": "manual",
+   "page": 61,
+   "quote": "Señales reglamentarias: Función: Transmiten órdenes específicas de cumplimiento obligatorio en el lugar para el cual están destinadas."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 179,
+  "question": "¿Cuál de estas señales comunica “Prevención”?",
+  "options": [
+   "La señal A.",
+   "La señal B.",
+   "La señal C."
+  ],
+  "image": "official/o179.jpg",
+  "official_key_index": 1,
+  "topic": "senales",
+  "status": "approved",
+  "answer_index": 1,
+  "explanation": "La señal B es un rombo amarillo con borde y símbolo negro, características de las señales preventivas; A es informativa y C (Pare) es reglamentaria.",
+  "source": {
+   "doc": "manual",
+   "page": 61,
+   "quote": "Características generales: Suelen ser cuadradas, colocadas con una diagonal en vertical, de color amarillo y con borde y símbolo en negro."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 180,
+  "question": "¿De qué color es la cartelería de Permitido Estacionar?",
+  "options": [
+   "Azul.",
+   "Blanco.",
+   "Rojo."
+  ],
+  "image": null,
+  "official_key_index": 0,
+  "topic": "senales",
+  "status": "unsupported",
+  "answer_index": null,
+  "explanation": "",
+  "source": {
+   "doc": "manual",
+   "page": 189,
+   "quote": "[E] ESTACIONAMIENTO PERMITIDO"
+  },
+  "trap": false,
+  "reason": "No 2023 text states the sign's colour; it is only visible in the annex figure (p.189), so no quote can support the answer."
+ },
+ {
+  "official_id": 181,
+  "question": "¿Cuál de estas señales es Reglamentaria?",
+  "options": [
+   "La señal A.",
+   "La señal B.",
+   "La señal C."
+  ],
+  "image": "official/o181.jpg",
+  "official_key_index": 1,
+  "topic": "senales",
+  "status": "approved",
+  "answer_index": 1,
+  "explanation": "La señal Pare es una señal reglamentaria (excepción de forma dentro de ese grupo); A es informativa y C preventiva.",
+  "source": {
+   "doc": "manual",
+   "page": 61,
+   "quote": "Suelen ser circulares con fondo blanco, borde rojo y símbolo de color negro. Si el fondo es de color azul, se trata de una señal de restricción. Algunas excepciones son las señales de Pare, Ceda el paso y Contramano."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 182,
+  "question": "¿Cuál de estas señales es una señal reglamentaria?",
+  "options": [
+   "La señal A.",
+   "La señal B.",
+   "La señal C."
+  ],
+  "image": "official/o182.jpg",
+  "official_key_index": 2,
+  "topic": "senales",
+  "status": "ambiguous",
+  "answer_index": null,
+  "explanation": "",
+  "source": {
+   "doc": "manual",
+   "page": 61,
+   "quote": "Si el fondo es de color azul, se trata de una señal de restricción."
+  },
+  "trap": false,
+  "reason": "Sign A (blue circle, white arrow) is listed under Informativas in the 2023 annex (p.189), but p.61 says blue-background circular signs are regulatory restriction signs, so A and C are both defensible."
+ },
+ {
+  "official_id": 183,
+  "question": "¿Cuál de estas señales es Informativa?",
+  "options": [
+   "La señal A.",
+   "La señal B.",
+   "La señal C."
+  ],
+  "image": "official/o183.jpg",
+  "official_key_index": 0,
+  "topic": "senales",
+  "status": "approved",
+  "answer_index": 0,
+  "explanation": "La señal A (Fin de autopista) figura en el Anexo dentro de las señales informativas; B (Pare) es reglamentaria y C preventiva.",
+  "source": {
+   "doc": "manual",
+   "page": 189,
+   "quote": "Informativas Características de la vía COMIENZO DE AUTOPISTA FIN DE AUTOPISTA"
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 184,
+  "question": "Indique qué tipo de señal es la que a continuación se muestra:",
+  "options": [
+   "Preventiva.",
+   "Reglamentaria.",
+   "Informativa."
+  ],
+  "image": "official/o184.jpg",
+  "official_key_index": 2,
+  "topic": "senales",
+  "status": "approved",
+  "answer_index": 2,
+  "explanation": "Es un cartel rectangular verde que orienta sobre destinos y distancias, lo que corresponde a una señal informativa.",
+  "source": {
+   "doc": "manual",
+   "page": 61,
+   "quote": "Señales informativas: [HOSPITAL] Función: Identifican, orientan y hacen referencia a los servicios, lugares o brindan información útil. Características generales: Suelen ser rectangulares. El color de fondo varía de acuerdo a la información brindada: verde, azul, blanco, o negro."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 185,
+  "question": "¿Cuál de las siguientes imágenes, por forma y color, corresponde a la señal indicativa de una rotonda o pendiente pronunciada?",
+  "options": [
+   "Figura A.",
+   "Figura B.",
+   "Figura C."
+  ],
+  "image": "official/o185.jpg",
+  "official_key_index": 2,
+  "topic": "senales",
+  "status": "approved",
+  "answer_index": 2,
+  "explanation": "Rotonda y pendiente son señales preventivas, que tienen forma de cuadrado apoyado en una diagonal (rombo) amarillo con borde negro: la figura C.",
+  "source": {
+   "doc": "manual",
+   "page": 61,
+   "quote": "Características generales: Suelen ser cuadradas, colocadas con una diagonal en vertical, de color amarillo y con borde y símbolo en negro."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 186,
+  "question": "¿Cuál de las siguientes imágenes, por forma y color, corresponde a la señal indicativa de estar próximo a una zona afectada por obras?",
+  "options": [
+   "Figura A.",
+   "Figura B.",
+   "Figura C."
+  ],
+  "image": "official/o186.jpg",
+  "official_key_index": 1,
+  "topic": "senales",
+  "status": "approved",
+  "answer_index": 1,
+  "explanation": "Las zonas de obras se señalizan con señales transitorias, de color naranja; la figura B es la única naranja.",
+  "source": {
+   "doc": "manual",
+   "page": 61,
+   "quote": "Señalizan la ejecución de trabajos de construcción y mantenimiento en la vía, o en zonas próximas a ella, buscando evitar riesgos y demoras innecesarias. Características generales: Suelen ser un rombo o rectángulo de color naranja con símbolo o leyenda en negro."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 187,
+  "question": "Frente a la siguiente situación de emergencia, ¿qué deben hacer los conductores que circulen en su proximidad?",
+  "options": [
+   "Aumentar la velocidad para no ser un obstáculo a este vehículo.",
+   "Avisar a otros conductores de la presencia de este vehículo, usando repetidamente la bocina.",
+   "Dar lugar a este vehículo, despejar el carril de emergencias y si fuera necesario detenerse."
+  ],
+  "image": "official/o187.jpg",
+  "official_key_index": 2,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 2,
+  "explanation": "Ante un vehículo de emergencia en servicio, los demás conductores deben facilitarle el paso, despejar el carril de emergencias y detenerse si fuera necesario.",
+  "source": {
+   "doc": "manual",
+   "page": 62,
+   "quote": "el resto de las personas que conducen deben facilitarle el paso, despejar el carril preferencial de vehículos de emergencias y si fuera necesario deberían detenerse."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 188,
+  "question": "El siguiente símbolo indica que se trata de un carril que debe ser liberado cuando se aproxima un vehículo en emergencia.",
+  "options": [
+   "Verdadero.",
+   "Falso."
+  ],
+  "image": "official/o188.jpg",
+  "official_key_index": 0,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 0,
+  "explanation": "El símbolo de la E dentro de un rombo identifica el carril de emergencia, que debe liberarse por completo cuando se aproxima un vehículo de emergencia.",
+  "source": {
+   "doc": "manual",
+   "page": 63,
+   "quote": "Este símbolo indica que el carril debe ser liberado por completo cuando se aproxima un vehículo de emergencia."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 189,
+  "question": "Frente a la siguiente situación de emergencia, ¿hacia qué sector es recomendable que se aparten los vehículos de la imagen para facilitar el paso a la ambulancia?",
+  "options": [
+   "Ambos hacia su derecha.",
+   "El único que debería apartarse es el auto 2 hacia su derecha.",
+   "El auto 1 hacia su izquierda y el 2 hacia su derecha."
+  ],
+  "image": "official/o189.jpg",
+  "official_key_index": 2,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 2,
+  "explanation": "En una vía de dos carriles por sentido, el auto del carril izquierdo (1) se aparta a la izquierda y el del carril derecho (2) a la derecha.",
+  "source": {
+   "doc": "manual",
+   "page": 63,
+   "quote": "Los vehículos que circulan por el carril de la derecha deben apartarse hacia la derecha, mientras que los que circulan por el de la izquierda deben hacerlo hacia a la izquierda."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 190,
+  "question": "Frente a la siguiente situación de emergencia, ¿hacia qué sector es recomendable que se aparten los vehículos de la imagen para facilitar el paso a la ambulancia?",
+  "options": [
+   "El único que debería apartarse es el auto 2 hacia su derecha.",
+   "Todos hacia su derecha.",
+   "El auto 1 hacia su izquierda, mientras que el 2 y 3 hacia su derecha."
+  ],
+  "image": "official/o190.jpg",
+  "official_key_index": 2,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 2,
+  "explanation": "En vías de tres carriles por sentido, los del carril izquierdo se apartan a la izquierda y los del centro y derecho a la derecha; el auto 1 va en el carril izquierdo y el 2 y 3 en el centro y derecho.",
+  "source": {
+   "doc": "manual",
+   "page": 63,
+   "quote": "Los vehículos que circulan por el carril de la derecha y del centro deben apartarse hacia la derecha, mientras que los que circulan por el de la izquierda deben hacerlo hacia a la izquierda."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 191,
+  "question": "Frente a la siguiente situación de emergencia, ¿qué deben hacer los conductores que circulen en su proximidad?",
+  "options": [
+   "Aumentar la velocidad para no ser un obstáculo a este vehículo.",
+   "Avisar a otros conductores de la presencia de este vehículo, usando repetidamente la bocina.",
+   "Dar lugar a este vehículo, despejar el carril de emergencias y si fuera necesario detenerse."
+  ],
+  "image": "official/o191.jpg",
+  "official_key_index": 2,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 2,
+  "explanation": "Ante un vehículo de emergencia en servicio con señales lumínicas/sonoras, hay que facilitarle el paso, despejar el carril y, si hace falta, detenerse.",
+  "source": {
+   "doc": "manual",
+   "page": 62,
+   "quote": "el resto de las personas que conducen deben facilitarle el paso, despejar el carril preferencial de vehículos de emergencias y si fuera necesario deberían detenerse."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 192,
+  "question": "Ud. se encuentra frente a la siguiente situación donde el conductor toca repetidamente la bocina, ¿qué debe hacer si se encuentra conduciendo en su proximidad?",
+  "options": [
+   "Cederle el paso, ya que está indicando que se encuentra en emergencia.",
+   "Brindar mi colaboración, ya que está indicando que el vehículo tiene un desperfecto mecánico.",
+   "Alertar a otros conductores, tocando repetidamente la bocina, que ese vehículo cruzará un semáforo en rojo."
+  ],
+  "image": "official/o192.jpg",
+  "official_key_index": 0,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 0,
+  "explanation": "Balizas, bocina intermitente y pañuelo indican que un vehículo particular está en emergencia; tiene prioridad de paso, pero no se suspenden las reglas de tránsito (no puede cruzar en rojo).",
+  "source": {
+   "doc": "manual",
+   "page": 62,
+   "quote": "En caso de extrema necesidad, un vehículo puede realizar un servicio similar al que efectúan los de emergencia y la manera de comunicarlo es encendiendo las balizas, empleando la bocina en forma intermitente y agitando un pañuelo."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 193,
+  "question": "En esta intersección sin semáforos, donde el conductor del vehículo realiza un giro a la derecha, ¿quién tiene prioridad de paso?",
+  "options": [
+   "El automóvil, porque circula por la mano derecha.",
+   "El ciclista, porque el automóvil pierde la prioridad al querer girar.",
+   "El ciclista, porque al circular por la ciclovía siempre tiene prioridad."
+  ],
+  "image": "official/o193.jpg",
+  "official_key_index": 1,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 1,
+  "explanation": "El vehículo que gira para ingresar a otra arteria pierde la prioridad de paso, por lo que debe cederle el paso al ciclista; el manual no dice que el ciclista tenga prioridad 'siempre'.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "5. El que viene desde la derecha no desea cruzar, sino girar para ingresar a la arteria."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 194,
+  "question": "En un cruce de dos calles sin semáforo, frente a la siguiente situación, ¿quién tiene prioridad de paso?",
+  "options": [
+   "El vehículo A, ya que está circulando por la derecha",
+   "Los vehículos B, ya que son varios los que circulan por esa calle.",
+   "El vehículo A, ya que está saliendo del paso a nivel ferroviario."
+  ],
+  "image": "official/o194.jpg",
+  "official_key_index": 2,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 2,
+  "explanation": "En una intersección sin semáforo junto a un cruce ferroviario, siempre tiene prioridad el vehículo que sale del paso a nivel, que en la imagen es A.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "cuando se atraviesa un cruce ferroviario en una intersección sin semáforos siempre el que tiene prioridad de paso es aquel vehículo que sale del paso a nivel."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 195,
+  "question": "En un cruce de dos calles sin semáforo, frente a la siguiente situación, ¿quién tiene prioridad de paso?",
+  "options": [
+   "El vehículo A.",
+   "El vehículo B."
+  ],
+  "image": "official/o195.jpg",
+  "official_key_index": 1,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 1,
+  "explanation": "B es la camioneta que sale del paso a nivel, y quien sale del paso a nivel siempre tiene prioridad, aunque A venga por su derecha.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "cuando se atraviesa un cruce ferroviario en una intersección sin semáforos siempre el que tiene prioridad de paso es aquel vehículo que sale del paso a nivel."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 196,
+  "question": "¿Quién tiene prioridad de paso en el cruce de estas dos calles?",
+  "options": [
+   "Los vehículos que circulan por la calle A.",
+   "Los vehículos que circulan por la calle B."
+  ],
+  "image": "official/o196.jpg",
+  "official_key_index": 0,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 0,
+  "explanation": "Las dos son calles de igual jerarquía y quienes vienen por la calle A llegan desde la derecha de los que circulan por B, así que tienen prioridad.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "Cuando el cruce es entre arterias de igual jerarquía, los vehículos que tienen prioridad son los que cruzan por la derecha"
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 197,
+  "question": "¿Quién tiene prioridad de paso en el cruce de estas dos calles?",
+  "options": [
+   "El vehículo A.",
+   "El vehículo B."
+  ],
+  "image": "official/o197.jpg",
+  "official_key_index": 1,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 1,
+  "explanation": "En un cruce de calles de igual jerarquía sin señales, tiene prioridad el que viene por la derecha; B se acerca desde la derecha de A.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "Cuando el cruce es entre arterias de igual jerarquía, los vehículos que tienen prioridad son los que cruzan por la derecha"
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 198,
+  "question": "¿Qué vehículo tiene prioridad de paso en esta intersección sin semáforo?",
+  "options": [
+   "El vehículo A porque circula por una avenida.",
+   "El vehículo B porque circula por la derecha.",
+   "Es indistinto ya que es una esquina sin semáforo."
+  ],
+  "image": "official/o198.jpg",
+  "official_key_index": 0,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 0,
+  "explanation": "Entre arterias de distinta categoría tiene prioridad quien circula por la de mayor importancia (la avenida); la regla de la derecha solo vale entre arterias de igual jerarquía.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "los vehículos que circulan por la de mayor importancia son los que tienen prioridad de acuerdo a la siguiente jerarquía: AVENIDA CALLE PASAJE"
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 199,
+  "question": "Al conducir un vehículo y llegar a esta intersección, ¿cómo debe proceder frente a esta señal?",
+  "options": [
+   "Disminuir un poco la velocidad y mirar que no se acerquen vehículos por la vía a la que se va a incorporar.",
+   "Reducir la velocidad y detener el vehículo antes de la senda peatonal.",
+   "Avanzar."
+  ],
+  "image": "official/o199.jpg",
+  "official_key_index": 1,
+  "topic": "senales",
+  "status": "approved",
+  "answer_index": 1,
+  "explanation": "La señal PARE obliga a reducir la velocidad y detener el vehículo por completo antes de la senda peatonal.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "frente a la señal de PARE, se está obligado a reducir la velocidad y frenar a cero el vehículo antes de la senda peatonal."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 200,
+  "question": "Como conductor de un vehículo, ¿cómo debe proceder frente a esta señal horizontal?",
+  "options": [
+   "Disminuir un poco la velocidad y mirar que no se acerquen vehículos por la vía a la que se va a incorporar.",
+   "Reducir la velocidad y detener el vehículo antes de la senda peatonal.",
+   "Avanzar."
+  ],
+  "image": "official/o200.jpg",
+  "official_key_index": 1,
+  "topic": "senales",
+  "status": "approved",
+  "answer_index": 1,
+  "explanation": "La leyenda PARE pintada en la calzada obliga a detenerse por completo, igual que la señal vertical PARE, que exige frenar antes de la senda peatonal.",
+  "source": {
+   "doc": "manual",
+   "page": 196,
+   "quote": "PARE (Obligación de detener totalmente la marcha)"
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 201,
+  "question": "Estas señales son las únicas que indican que se pierde la prioridad de paso en una bocacalle sin semáforo.",
+  "options": [
+   "Verdadero.",
+   "Falso."
+  ],
+  "image": "official/o201.jpg",
+  "official_key_index": 0,
+  "topic": "senales",
+  "status": "ambiguous",
+  "answer_index": null,
+  "explanation": "",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "las señales “Pare” y “Ceda el Paso” indican que se pierde la prioridad de paso en una bocacalle sin semáforo."
+  },
+  "trap": false,
+  "reason": "The manual says PARE and CEDA EL PASO make you lose priority, but never that they are the only signs that do; the annex lists other priority signs."
+ },
+ {
+  "official_id": 202,
+  "question": "De acuerdo a la Ley N° 2148, en encrucijadas sin semáforos, ¿cuál es el orden de prioridad de paso según el tipo de arteria?",
+  "options": [
+   "1° Pasaje - 2° Calle - 3° Avenida.",
+   "1° Avenida - 2° Calle - 3° Pasaje.",
+   "Es indistinto, ya que el vehículo que circula por la derecha siempre tiene prioridad."
+  ],
+  "image": null,
+  "official_key_index": 1,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 1,
+  "explanation": "Entre arterias de distinta categoría el orden de prioridad es avenida, calle y pasaje; la regla de la derecha solo vale entre arterias de igual jerarquía.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "los vehículos que circulan por la de mayor importancia son los que tienen prioridad de acuerdo a la siguiente jerarquía: AVENIDA CALLE PASAJE"
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 203,
+  "question": "Como norma de carácter general, ¿quién tiene prioridad de paso en una encrucijada sin semáforos?",
+  "options": [
+   "Los vehículos de transporte de pasajero.",
+   "El vehículo de menor tamaño.",
+   "El vehículo que se presenta por el lado derecho."
+  ],
+  "image": null,
+  "official_key_index": 2,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 2,
+  "explanation": "La regla general en encrucijadas sin semáforo es que tiene prioridad el vehículo que cruza por la derecha (salvo las excepciones enumeradas).",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "Cuando el cruce es entre arterias de igual jerarquía, los vehículos que tienen prioridad son los que cruzan por la derecha"
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 204,
+  "question": "En la siguiente situación, ¿a quién le corresponde la prioridad de paso?",
+  "options": [
+   "Al automóvil.",
+   "Al colectivo.",
+   "Es indistinto."
+  ],
+  "image": "official/o204.jpg",
+  "official_key_index": 1,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 1,
+  "explanation": "El colectivo circula por la avenida (Av. De Los Incas) y el automóvil por una calle (Donado); entre arterias de distinta categoría tiene prioridad la de mayor importancia.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "los vehículos que circulan por la de mayor importancia son los que tienen prioridad de acuerdo a la siguiente jerarquía: AVENIDA CALLE PASAJE"
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 205,
+  "question": "Frente a esta situación de obstrucción de vía, ¿qué debe hacer el conductor del vehículo señalado?",
+  "options": [
+   "Debe ceder el paso al vehículo que circula en el sentido contrario.",
+   "Tiene prioridad de paso sobre el otro vehículo.",
+   "La normativa no establece prioridad de paso ante esta situación."
+  ],
+  "image": "official/o205.jpg",
+  "official_key_index": 0,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 0,
+  "explanation": "El vehículo señalado tiene su mano obstruida, así que debe ceder el paso al que circula en sentido contrario.",
+  "source": {
+   "doc": "manual",
+   "page": 66,
+   "quote": "Cuando un vehículo encuentre su mano obstruida frente a él, deberá cederle el paso a otro que esté circulando por la mano contraria."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 206,
+  "question": "En la siguiente situación, ¿a quién le corresponde la prioridad de paso?",
+  "options": [
+   "Al vehículo A, ya que circula por la derecha.",
+   "Al vehículo B, ya que circula por una avenida.",
+   "Es indistinto."
+  ],
+  "image": "official/o206.jpg",
+  "official_key_index": 1,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 1,
+  "explanation": "B (colectivo) circula por la Av. Crisólogo Larralde y A por la calle Burela; entre arterias de distinta categoría tiene prioridad la avenida, aunque A venga por la derecha.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "los vehículos que circulan por la de mayor importancia son los que tienen prioridad de acuerdo a la siguiente jerarquía: AVENIDA CALLE PASAJE"
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 207,
+  "question": "¿Quién tiene prioridad de paso en una rotonda?",
+  "options": [
+   "El vehículo que circule por la derecha.",
+   "El vehículo que pretende acceder a la rotonda.",
+   "El vehículo que se encuentra dentro de la calzada circular."
+  ],
+  "image": null,
+  "official_key_index": 2,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 2,
+  "explanation": "En una rotonda tiene prioridad el vehículo que ya está circulando dentro de la calzada circular, no el que quiere entrar.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "allí, la prioridad de paso la tiene el vehículo que está dentro de la calzada circular"
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 208,
+  "question": "En esta situación, donde hay una calzada circular, ¿quién tiene la prioridad de paso?",
+  "options": [
+   "El vehículo A.",
+   "El vehículo B.",
+   "Es indistinto."
+  ],
+  "image": "official/o208.jpg",
+  "official_key_index": 1,
+  "topic": "prioridad_paso",
+  "status": "ambiguous",
+  "answer_index": null,
+  "explanation": "",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "la prioridad será del que quiera salir por encontrarse ya circulando en ella."
+  },
+  "trap": false,
+  "reason": "The rule is clear (the vehicle already in the roundabout has priority), but neither blind check could tell reliably from the photo which car is already circulating."
+ },
+ {
+  "official_id": 209,
+  "question": "Como norma general, en una arteria de doble circulación, con pendiente pronunciada y con un ancho que no permite la circulación simultánea de dos vehículos, ¿quién tiene la prioridad de paso?",
+  "options": [
+   "El vehículo que desciende.",
+   "El vehículo que asciende.",
+   "No hay prioridad, cualquiera de ellos."
+  ],
+  "image": null,
+  "official_key_index": 1,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 1,
+  "explanation": "En una pendiente donde no pueden pasar dos vehículos a la vez, tiene prioridad el que asciende, porque hace más tracción y tiene menor campo visual.",
+  "source": {
+   "doc": "manual",
+   "page": 66,
+   "quote": "tendrá prioridad de paso el vehículo que asciende por sobre el que desciende"
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 210,
+  "question": "En esta pendiente estrecha, ¿cuál de los dos vehículos tiene prioridad de paso?",
+  "options": [
+   "El vehículo A.",
+   "El vehículo B."
+  ],
+  "image": "official/o210.jpg",
+  "official_key_index": 1,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 1,
+  "explanation": "En una pendiente estrecha tiene prioridad el que asciende; B sube (se aleja de la cámara cuesta arriba) y A baja de frente.",
+  "source": {
+   "doc": "manual",
+   "page": 66,
+   "quote": "tendrá prioridad de paso el vehículo que asciende por sobre el que desciende"
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 211,
+  "question": "¿Cuándo se debe ceder el paso a los vehículos que desean incorporarse al tránsito desde el lugar donde estaban estacionados o desde un garaje?",
+  "options": [
+   "Siempre, independientemente de cómo se encuentre el tránsito vehicular.",
+   "Cuando el tránsito se encuentra interrumpido por cualquier razón.",
+   "Nunca, independientemente de cómo se encuentre el tránsito vehicular."
+  ],
+  "image": null,
+  "official_key_index": 1,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 1,
+  "explanation": "Un vehículo estacionado o detenido que quiere incorporarse a la circulación solo tiene prioridad si el tránsito está interrumpido por alguna razón.",
+  "source": {
+   "doc": "manual",
+   "page": 66,
+   "quote": "En el caso de que un vehículo estacionado o detenido desee incorporarse a la circulación, tendrá prioridad de paso sólo si el tránsito se encuentra interrumpido por alguna razón."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 212,
+  "question": "El vehículo señalizado quiere incorporarse al tránsito, ¿tiene prioridad de paso sobre los otros vehículos que están circulando por esta arteria?",
+  "options": [
+   "No, porque los vehículos de la arteria, a la que se pretende ingresar, están circulando.",
+   "Sí, porque se encuentra a la derecha.",
+   "Sí, porque señalizó su maniobra."
+  ],
+  "image": "official/o212.jpg",
+  "official_key_index": 0,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 0,
+  "explanation": "El vehículo que sale de estar estacionado solo tiene prioridad si el tránsito está interrumpido; como los demás circulan, no la tiene.",
+  "source": {
+   "doc": "manual",
+   "page": 66,
+   "quote": "En el caso de que un vehículo estacionado o detenido desee incorporarse a la circulación, tendrá prioridad de paso sólo si el tránsito se encuentra interrumpido por alguna razón."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 213,
+  "question": "El vehículo señalizado quiere incorporarse al tránsito, ¿tiene prioridad de paso sobre los otros vehículos que están detenidos en la arteria?",
+  "options": [
+   "No. La prioridad es de los otros vehículos, independientemente si están detenidos o circulando.",
+   "Sí, porque se encuentra el tránsito detenido y deben cederle el paso.",
+   "No. La Ley no menciona nada al respecto, sólo se expresa sobre las prioridades en intersecciones no semaforizadas."
+  ],
+  "image": "official/o213.jpg",
+  "official_key_index": 1,
+  "topic": "prioridad_paso",
+  "status": "approved",
+  "answer_index": 1,
+  "explanation": "Con el tránsito detenido (interrumpido), el vehículo estacionado que quiere incorporarse tiene prioridad de paso.",
+  "source": {
+   "doc": "manual",
+   "page": 66,
+   "quote": "En el caso de que un vehículo estacionado o detenido desee incorporarse a la circulación, tendrá prioridad de paso sólo si el tránsito se encuentra interrumpido por alguna razón."
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
+  "official_id": 214,
+  "question": "En la siguiente situación, ¿el vehículo B puede sobrepasar al vehículo A?",
+  "options": [
+   "Sí, salvo que se acerque un vehículo en el sentido contrario.",
+   "No, ya que está prohibido por la demarcación horizontal.",
+   "Sí, haciendo las señales de luces correspondientes y si el vehículo que circula en sentido contrario está lejos."
+  ],
+  "image": "official/o214.jpg",
+  "official_key_index": 1,
+  "topic": "maniobras",
+  "status": "approved",
+  "answer_index": 1,
+  "explanation": "El sobrepaso está prohibido donde la línea que separa los carriles es continua; del lado de B la línea central es continua, así que no puede sobrepasar a A.",
+  "source": {
+   "doc": "manual",
+   "page": 76,
+   "quote": "No realizar la maniobra en sectores con delimitación de carriles de trazo continuo"
+  },
+  "trap": false,
+  "reason": ""
+ },
+ {
   "official_id": 215,
   "question": "¿Cuáles de los siguientes vehículos NO se encuentran en infracción?",
   "options": [
@@ -6875,7 +7990,7 @@
   "topic": "vehiculo",
   "status": "approved",
   "answer_index": 0,
-  "explanation": "El manual define punto ciego como el área del entorno a la que quien conduce no accede ni directamente ni a través de los espejos, que coincide con la opción A.",
+  "explanation": "El manual define el punto ciego como el área del entorno a la que quien conduce no tiene acceso ni de manera directa ni a través de los espejos retrovisores: no es sólo lo que no cubren los espejos.",
   "source": {
    "doc": "manual",
    "page": 109,

@@ -2015,6 +2015,604 @@
   "official_key_index": 1
  },
  {
+  "id": "q0164",
+  "answer_index": 2,
+  "answer_text": "Efectuar el cruce con máxima precaución.",
+  "explanation": "La imagen muestra un semáforo con luz amarilla; según el manual, ante el amarillo intermitente se debe efectuar el cruce con precaución.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "Amarillo intermitente: efectuar el cruce con precaución."
+  },
+  "trap": false,
+  "official_key_index": 2
+ },
+ {
+  "id": "q0165",
+  "answer_index": 0,
+  "answer_text": "Detener la marcha y realizar el cruce cuando se tenga la certeza de que no existe riesgo alguno.",
+  "explanation": "Con luz roja intermitente hay que detener la marcha y sólo reiniciarla cuando se tenga la certeza de que no existe riesgo de cruzar.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "Rojo intermitente: detener la marcha antes de la encrucijada; sólo se deberá reiniciarla cuando se tenga la certeza de que no existe riesgo de efectuar el cruce."
+  },
+  "trap": false,
+  "official_key_index": 0
+ },
+ {
+  "id": "q0166",
+  "answer_index": 1,
+  "answer_text": "No iniciar el cruce, hasta que el otro vehículo haya completado el suyo.",
+  "explanation": "Aunque el semáforo esté en verde, antes de avanzar se debe permitir que termine de cruzar el vehículo que ya inició el paso.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "Antes de avanzar también se debe permitir que termine de cruzar el vehículo o peatón/a que haya iniciado el paso antes del cambio de luz."
+  },
+  "trap": false,
+  "official_key_index": 1
+ },
+ {
+  "id": "q0167",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, la A y la B, son correctas.",
+  "explanation": "Con luz verde no se debe iniciar el cruce si no hay espacio del otro lado y además se debe dejar terminar de cruzar a quien ya lo inició, por lo que A y B son correctas.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "Verde: avanzar. Sin embargo, se debe tener la precaución de no iniciar el cruce si no hay espacio suficiente para ubicar el vehículo al otro lado de la bocacalle, sin obstruir la circulación transversal."
+  },
+  "trap": false,
+  "official_key_index": 2
+ },
+ {
+  "id": "q0168",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "explanation": "La señalización vertical y la demarcación horizontal tienen el mismo orden de prioridad y deben respetarse aunque figure sólo una de ellas.",
+  "source": {
+   "doc": "manual",
+   "page": 59,
+   "quote": "Ambas indicaciones tienen el mismo orden de prioridad y por ello deben respetarse, independientemente de si figura sólo una de ellas o ambas."
+  },
+  "trap": false,
+  "official_key_index": 0
+ },
+ {
+  "id": "q0169",
+  "answer_index": 2,
+  "answer_text": "Que no se debe circular sobre ella.",
+  "explanation": "La demarcación amarilla con líneas diagonales es una isleta o marca canalizadora, sobre la que no se puede circular.",
+  "source": {
+   "doc": "manual",
+   "page": 196,
+   "quote": "MARCAS CANALIZADORAS DE TRÁNSITO E ISLETAS PARA CIRCULACIÓN BIDIRECCIONAL (No se puede circular sobre ellas)"
+  },
+  "trap": false,
+  "official_key_index": 2
+ },
+ {
+  "id": "q0170",
+  "answer_index": 2,
+  "answer_text": "Son las marcas canalizadoras de tránsito. No se puede traspasar o circular sobre ellas.",
+  "explanation": "El manual agrupa las isletas con las marcas canalizadoras de tránsito e indica que no se puede circular sobre ellas.",
+  "source": {
+   "doc": "manual",
+   "page": 196,
+   "quote": "MARCAS CANALIZADORAS DE TRÁNSITO E ISLETAS PARA CIRCULACIÓN UNIDIRECCIONAL (No se puede circular sobre ellas)"
+  },
+  "trap": false,
+  "official_key_index": 2
+ },
+ {
+  "id": "q0171",
+  "answer_index": 1,
+  "answer_text": "Indica, para ambos sentidos de circulación, que no debe ser traspasada ni se puede circular sobre ella.",
+  "explanation": "La doble línea amarilla continua separa sentidos opuestos y no debe ser traspasada ni se puede circular sobre ella, para ambos sentidos.",
+  "source": {
+   "doc": "manual",
+   "page": 195,
+   "quote": "LÍNEAS DE SEPARACIÓN DE SENTIDO DE CIRCULACIÓN OPUESTA (No debe ser traspasada ni circular sobre ella)"
+  },
+  "trap": false,
+  "official_key_index": 1
+ },
+ {
+  "id": "q0172",
+  "answer_index": 0,
+  "answer_text": "Que se pueden traspasar.",
+  "explanation": "Las líneas centrales señaladas son discontinuas, y la línea discontinua indica que puede ser traspasada.",
+  "source": {
+   "doc": "manual",
+   "page": 60,
+   "quote": "LÍNEA DISCONTINUA: Está permitido el sobrepaso para ambos sentidos de circulación."
+  },
+  "trap": false,
+  "official_key_index": 0
+ },
+ {
+  "id": "q0174",
+  "answer_index": 0,
+  "answer_text": "Área reservada de estacionamiento exclusivo de ciclorodados (bicicletas) y motovehículos.",
+  "explanation": "El cordón pintado de anaranjado indica lugares de estacionamiento exclusivo de ciclorodados y motovehículos.",
+  "source": {
+   "doc": "manual",
+   "page": 60,
+   "quote": "Color anaranjado: indican los lugares destinados al estacionamiento exclusivo de ciclorodados y motovehículos."
+  },
+  "trap": false,
+  "official_key_index": 0
+ },
+ {
+  "id": "q0175",
+  "answer_index": 0,
+  "answer_text": "Que sólo está prohibido estacionar, pudiendo efectuarse detenciones.",
+  "explanation": "El cordón amarillo indica prohibición de estacionar, pero permite detenerse.",
+  "source": {
+   "doc": "manual",
+   "page": 196,
+   "quote": "CORDONES (Amarillo: prohibición de estacionar, pudiendo detenerse)"
+  },
+  "trap": true,
+  "official_key_index": 0
+ },
+ {
+  "id": "q0176",
+  "answer_index": 2,
+  "answer_text": "El color, además de su forma, brinda información al conductor sobre el trayecto de la vía por la cual circula.",
+  "explanation": "El color, junto con la forma de la señal, permite entender cómo circular y qué situaciones se encontrarán en el trayecto, para cualquier conductor.",
+  "source": {
+   "doc": "manual",
+   "page": 58,
+   "quote": "A través del color y la forma (figura geométrica) de estas señales, es posible entender cómo se debe circular y con qué situación es factible encontrarse durante el trayecto por el cual se circula."
+  },
+  "trap": false,
+  "official_key_index": 2
+ },
+ {
+  "id": "q0177",
+  "answer_index": 0,
+  "answer_text": "Aquellas que advierten la proximidad de una circunstancia o variación de la normalidad de la vía que puede resultar sorpresiva o peligrosa a la circulación.",
+  "explanation": "Las señales preventivas advierten la proximidad de una circunstancia o variación de la normalidad de la vía que puede ser sorpresiva o peligrosa.",
+  "source": {
+   "doc": "manual",
+   "page": 61,
+   "quote": "Señales preventivas: Función: Advierten la proximidad de una circunstancia o variación de la normalidad de la vía que puede resultar sorpresiva o peligrosa para la circulación."
+  },
+  "trap": false,
+  "official_key_index": 0
+ },
+ {
+  "id": "q0178",
+  "answer_index": 2,
+  "answer_text": "Transmiten órdenes específicas, de cumplimiento obligatorio en el lugar para el cual están destinadas.",
+  "explanation": "Las señales reglamentarias transmiten órdenes específicas de cumplimiento obligatorio en el lugar al que están destinadas.",
+  "source": {
+   "doc": "manual",
+   "page": 61,
+   "quote": "Señales reglamentarias: Función: Transmiten órdenes específicas de cumplimiento obligatorio en el lugar para el cual están destinadas."
+  },
+  "trap": false,
+  "official_key_index": 2
+ },
+ {
+  "id": "q0179",
+  "answer_index": 1,
+  "answer_text": "La señal B.",
+  "explanation": "La señal B es un rombo amarillo con borde y símbolo negro, características de las señales preventivas; A es informativa y C (Pare) es reglamentaria.",
+  "source": {
+   "doc": "manual",
+   "page": 61,
+   "quote": "Características generales: Suelen ser cuadradas, colocadas con una diagonal en vertical, de color amarillo y con borde y símbolo en negro."
+  },
+  "trap": false,
+  "official_key_index": 1
+ },
+ {
+  "id": "q0181",
+  "answer_index": 1,
+  "answer_text": "La señal B.",
+  "explanation": "La señal Pare es una señal reglamentaria (excepción de forma dentro de ese grupo); A es informativa y C preventiva.",
+  "source": {
+   "doc": "manual",
+   "page": 61,
+   "quote": "Suelen ser circulares con fondo blanco, borde rojo y símbolo de color negro. Si el fondo es de color azul, se trata de una señal de restricción. Algunas excepciones son las señales de Pare, Ceda el paso y Contramano."
+  },
+  "trap": false,
+  "official_key_index": 1
+ },
+ {
+  "id": "q0183",
+  "answer_index": 0,
+  "answer_text": "La señal A.",
+  "explanation": "La señal A (Fin de autopista) figura en el Anexo dentro de las señales informativas; B (Pare) es reglamentaria y C preventiva.",
+  "source": {
+   "doc": "manual",
+   "page": 189,
+   "quote": "Informativas Características de la vía COMIENZO DE AUTOPISTA FIN DE AUTOPISTA"
+  },
+  "trap": false,
+  "official_key_index": 0
+ },
+ {
+  "id": "q0184",
+  "answer_index": 2,
+  "answer_text": "Informativa.",
+  "explanation": "Es un cartel rectangular verde que orienta sobre destinos y distancias, lo que corresponde a una señal informativa.",
+  "source": {
+   "doc": "manual",
+   "page": 61,
+   "quote": "Señales informativas: [HOSPITAL] Función: Identifican, orientan y hacen referencia a los servicios, lugares o brindan información útil. Características generales: Suelen ser rectangulares. El color de fondo varía de acuerdo a la información brindada: verde, azul, blanco, o negro."
+  },
+  "trap": false,
+  "official_key_index": 2
+ },
+ {
+  "id": "q0185",
+  "answer_index": 2,
+  "answer_text": "Figura C.",
+  "explanation": "Rotonda y pendiente son señales preventivas, que tienen forma de cuadrado apoyado en una diagonal (rombo) amarillo con borde negro: la figura C.",
+  "source": {
+   "doc": "manual",
+   "page": 61,
+   "quote": "Características generales: Suelen ser cuadradas, colocadas con una diagonal en vertical, de color amarillo y con borde y símbolo en negro."
+  },
+  "trap": false,
+  "official_key_index": 2
+ },
+ {
+  "id": "q0186",
+  "answer_index": 1,
+  "answer_text": "Figura B.",
+  "explanation": "Las zonas de obras se señalizan con señales transitorias, de color naranja; la figura B es la única naranja.",
+  "source": {
+   "doc": "manual",
+   "page": 61,
+   "quote": "Señalizan la ejecución de trabajos de construcción y mantenimiento en la vía, o en zonas próximas a ella, buscando evitar riesgos y demoras innecesarias. Características generales: Suelen ser un rombo o rectángulo de color naranja con símbolo o leyenda en negro."
+  },
+  "trap": false,
+  "official_key_index": 1
+ },
+ {
+  "id": "q0187",
+  "answer_index": 2,
+  "answer_text": "Dar lugar a este vehículo, despejar el carril de emergencias y si fuera necesario detenerse.",
+  "explanation": "Ante un vehículo de emergencia en servicio, los demás conductores deben facilitarle el paso, despejar el carril de emergencias y detenerse si fuera necesario.",
+  "source": {
+   "doc": "manual",
+   "page": 62,
+   "quote": "el resto de las personas que conducen deben facilitarle el paso, despejar el carril preferencial de vehículos de emergencias y si fuera necesario deberían detenerse."
+  },
+  "trap": false,
+  "official_key_index": 2
+ },
+ {
+  "id": "q0188",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "explanation": "El símbolo de la E dentro de un rombo identifica el carril de emergencia, que debe liberarse por completo cuando se aproxima un vehículo de emergencia.",
+  "source": {
+   "doc": "manual",
+   "page": 63,
+   "quote": "Este símbolo indica que el carril debe ser liberado por completo cuando se aproxima un vehículo de emergencia."
+  },
+  "trap": false,
+  "official_key_index": 0
+ },
+ {
+  "id": "q0189",
+  "answer_index": 2,
+  "answer_text": "El auto 1 hacia su izquierda y el 2 hacia su derecha.",
+  "explanation": "En una vía de dos carriles por sentido, el auto del carril izquierdo (1) se aparta a la izquierda y el del carril derecho (2) a la derecha.",
+  "source": {
+   "doc": "manual",
+   "page": 63,
+   "quote": "Los vehículos que circulan por el carril de la derecha deben apartarse hacia la derecha, mientras que los que circulan por el de la izquierda deben hacerlo hacia a la izquierda."
+  },
+  "trap": false,
+  "official_key_index": 2
+ },
+ {
+  "id": "q0190",
+  "answer_index": 2,
+  "answer_text": "El auto 1 hacia su izquierda, mientras que el 2 y 3 hacia su derecha.",
+  "explanation": "En vías de tres carriles por sentido, los del carril izquierdo se apartan a la izquierda y los del centro y derecho a la derecha; el auto 1 va en el carril izquierdo y el 2 y 3 en el centro y derecho.",
+  "source": {
+   "doc": "manual",
+   "page": 63,
+   "quote": "Los vehículos que circulan por el carril de la derecha y del centro deben apartarse hacia la derecha, mientras que los que circulan por el de la izquierda deben hacerlo hacia a la izquierda."
+  },
+  "trap": false,
+  "official_key_index": 2
+ },
+ {
+  "id": "q0191",
+  "answer_index": 2,
+  "answer_text": "Dar lugar a este vehículo, despejar el carril de emergencias y si fuera necesario detenerse.",
+  "explanation": "Ante un vehículo de emergencia en servicio con señales lumínicas/sonoras, hay que facilitarle el paso, despejar el carril y, si hace falta, detenerse.",
+  "source": {
+   "doc": "manual",
+   "page": 62,
+   "quote": "el resto de las personas que conducen deben facilitarle el paso, despejar el carril preferencial de vehículos de emergencias y si fuera necesario deberían detenerse."
+  },
+  "trap": false,
+  "official_key_index": 2
+ },
+ {
+  "id": "q0192",
+  "answer_index": 0,
+  "answer_text": "Cederle el paso, ya que está indicando que se encuentra en emergencia.",
+  "explanation": "Balizas, bocina intermitente y pañuelo indican que un vehículo particular está en emergencia; tiene prioridad de paso, pero no se suspenden las reglas de tránsito (no puede cruzar en rojo).",
+  "source": {
+   "doc": "manual",
+   "page": 62,
+   "quote": "En caso de extrema necesidad, un vehículo puede realizar un servicio similar al que efectúan los de emergencia y la manera de comunicarlo es encendiendo las balizas, empleando la bocina en forma intermitente y agitando un pañuelo."
+  },
+  "trap": false,
+  "official_key_index": 0
+ },
+ {
+  "id": "q0193",
+  "answer_index": 1,
+  "answer_text": "El ciclista, porque el automóvil pierde la prioridad al querer girar.",
+  "explanation": "El vehículo que gira para ingresar a otra arteria pierde la prioridad de paso, por lo que debe cederle el paso al ciclista; el manual no dice que el ciclista tenga prioridad 'siempre'.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "5. El que viene desde la derecha no desea cruzar, sino girar para ingresar a la arteria."
+  },
+  "trap": false,
+  "official_key_index": 1
+ },
+ {
+  "id": "q0194",
+  "answer_index": 2,
+  "answer_text": "El vehículo A, ya que está saliendo del paso a nivel ferroviario.",
+  "explanation": "En una intersección sin semáforo junto a un cruce ferroviario, siempre tiene prioridad el vehículo que sale del paso a nivel, que en la imagen es A.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "cuando se atraviesa un cruce ferroviario en una intersección sin semáforos siempre el que tiene prioridad de paso es aquel vehículo que sale del paso a nivel."
+  },
+  "trap": false,
+  "official_key_index": 2
+ },
+ {
+  "id": "q0195",
+  "answer_index": 1,
+  "answer_text": "El vehículo B.",
+  "explanation": "B es la camioneta que sale del paso a nivel, y quien sale del paso a nivel siempre tiene prioridad, aunque A venga por su derecha.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "cuando se atraviesa un cruce ferroviario en una intersección sin semáforos siempre el que tiene prioridad de paso es aquel vehículo que sale del paso a nivel."
+  },
+  "trap": false,
+  "official_key_index": 1
+ },
+ {
+  "id": "q0196",
+  "answer_index": 0,
+  "answer_text": "Los vehículos que circulan por la calle A.",
+  "explanation": "Las dos son calles de igual jerarquía y quienes vienen por la calle A llegan desde la derecha de los que circulan por B, así que tienen prioridad.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "Cuando el cruce es entre arterias de igual jerarquía, los vehículos que tienen prioridad son los que cruzan por la derecha"
+  },
+  "trap": false,
+  "official_key_index": 0
+ },
+ {
+  "id": "q0197",
+  "answer_index": 1,
+  "answer_text": "El vehículo B.",
+  "explanation": "En un cruce de calles de igual jerarquía sin señales, tiene prioridad el que viene por la derecha; B se acerca desde la derecha de A.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "Cuando el cruce es entre arterias de igual jerarquía, los vehículos que tienen prioridad son los que cruzan por la derecha"
+  },
+  "trap": false,
+  "official_key_index": 1
+ },
+ {
+  "id": "q0198",
+  "answer_index": 0,
+  "answer_text": "El vehículo A porque circula por una avenida.",
+  "explanation": "Entre arterias de distinta categoría tiene prioridad quien circula por la de mayor importancia (la avenida); la regla de la derecha solo vale entre arterias de igual jerarquía.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "los vehículos que circulan por la de mayor importancia son los que tienen prioridad de acuerdo a la siguiente jerarquía: AVENIDA CALLE PASAJE"
+  },
+  "trap": false,
+  "official_key_index": 0
+ },
+ {
+  "id": "q0199",
+  "answer_index": 1,
+  "answer_text": "Reducir la velocidad y detener el vehículo antes de la senda peatonal.",
+  "explanation": "La señal PARE obliga a reducir la velocidad y detener el vehículo por completo antes de la senda peatonal.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "frente a la señal de PARE, se está obligado a reducir la velocidad y frenar a cero el vehículo antes de la senda peatonal."
+  },
+  "trap": false,
+  "official_key_index": 1
+ },
+ {
+  "id": "q0200",
+  "answer_index": 1,
+  "answer_text": "Reducir la velocidad y detener el vehículo antes de la senda peatonal.",
+  "explanation": "La leyenda PARE pintada en la calzada obliga a detenerse por completo, igual que la señal vertical PARE, que exige frenar antes de la senda peatonal.",
+  "source": {
+   "doc": "manual",
+   "page": 196,
+   "quote": "PARE (Obligación de detener totalmente la marcha)"
+  },
+  "trap": false,
+  "official_key_index": 1
+ },
+ {
+  "id": "q0202",
+  "answer_index": 1,
+  "answer_text": "1° Avenida - 2° Calle - 3° Pasaje.",
+  "explanation": "Entre arterias de distinta categoría el orden de prioridad es avenida, calle y pasaje; la regla de la derecha solo vale entre arterias de igual jerarquía.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "los vehículos que circulan por la de mayor importancia son los que tienen prioridad de acuerdo a la siguiente jerarquía: AVENIDA CALLE PASAJE"
+  },
+  "trap": false,
+  "official_key_index": 1
+ },
+ {
+  "id": "q0203",
+  "answer_index": 2,
+  "answer_text": "El vehículo que se presenta por el lado derecho.",
+  "explanation": "La regla general en encrucijadas sin semáforo es que tiene prioridad el vehículo que cruza por la derecha (salvo las excepciones enumeradas).",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "Cuando el cruce es entre arterias de igual jerarquía, los vehículos que tienen prioridad son los que cruzan por la derecha"
+  },
+  "trap": false,
+  "official_key_index": 2
+ },
+ {
+  "id": "q0204",
+  "answer_index": 1,
+  "answer_text": "Al colectivo.",
+  "explanation": "El colectivo circula por la avenida (Av. De Los Incas) y el automóvil por una calle (Donado); entre arterias de distinta categoría tiene prioridad la de mayor importancia.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "los vehículos que circulan por la de mayor importancia son los que tienen prioridad de acuerdo a la siguiente jerarquía: AVENIDA CALLE PASAJE"
+  },
+  "trap": false,
+  "official_key_index": 1
+ },
+ {
+  "id": "q0205",
+  "answer_index": 0,
+  "answer_text": "Debe ceder el paso al vehículo que circula en el sentido contrario.",
+  "explanation": "El vehículo señalado tiene su mano obstruida, así que debe ceder el paso al que circula en sentido contrario.",
+  "source": {
+   "doc": "manual",
+   "page": 66,
+   "quote": "Cuando un vehículo encuentre su mano obstruida frente a él, deberá cederle el paso a otro que esté circulando por la mano contraria."
+  },
+  "trap": false,
+  "official_key_index": 0
+ },
+ {
+  "id": "q0206",
+  "answer_index": 1,
+  "answer_text": "Al vehículo B, ya que circula por una avenida.",
+  "explanation": "B (colectivo) circula por la Av. Crisólogo Larralde y A por la calle Burela; entre arterias de distinta categoría tiene prioridad la avenida, aunque A venga por la derecha.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "los vehículos que circulan por la de mayor importancia son los que tienen prioridad de acuerdo a la siguiente jerarquía: AVENIDA CALLE PASAJE"
+  },
+  "trap": false,
+  "official_key_index": 1
+ },
+ {
+  "id": "q0207",
+  "answer_index": 2,
+  "answer_text": "El vehículo que se encuentra dentro de la calzada circular.",
+  "explanation": "En una rotonda tiene prioridad el vehículo que ya está circulando dentro de la calzada circular, no el que quiere entrar.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "allí, la prioridad de paso la tiene el vehículo que está dentro de la calzada circular"
+  },
+  "trap": false,
+  "official_key_index": 2
+ },
+ {
+  "id": "q0209",
+  "answer_index": 1,
+  "answer_text": "El vehículo que asciende.",
+  "explanation": "En una pendiente donde no pueden pasar dos vehículos a la vez, tiene prioridad el que asciende, porque hace más tracción y tiene menor campo visual.",
+  "source": {
+   "doc": "manual",
+   "page": 66,
+   "quote": "tendrá prioridad de paso el vehículo que asciende por sobre el que desciende"
+  },
+  "trap": false,
+  "official_key_index": 1
+ },
+ {
+  "id": "q0210",
+  "answer_index": 1,
+  "answer_text": "El vehículo B.",
+  "explanation": "En una pendiente estrecha tiene prioridad el que asciende; B sube (se aleja de la cámara cuesta arriba) y A baja de frente.",
+  "source": {
+   "doc": "manual",
+   "page": 66,
+   "quote": "tendrá prioridad de paso el vehículo que asciende por sobre el que desciende"
+  },
+  "trap": false,
+  "official_key_index": 1
+ },
+ {
+  "id": "q0211",
+  "answer_index": 1,
+  "answer_text": "Cuando el tránsito se encuentra interrumpido por cualquier razón.",
+  "explanation": "Un vehículo estacionado o detenido que quiere incorporarse a la circulación solo tiene prioridad si el tránsito está interrumpido por alguna razón.",
+  "source": {
+   "doc": "manual",
+   "page": 66,
+   "quote": "En el caso de que un vehículo estacionado o detenido desee incorporarse a la circulación, tendrá prioridad de paso sólo si el tránsito se encuentra interrumpido por alguna razón."
+  },
+  "trap": false,
+  "official_key_index": 1
+ },
+ {
+  "id": "q0212",
+  "answer_index": 0,
+  "answer_text": "No, porque los vehículos de la arteria, a la que se pretende ingresar, están circulando.",
+  "explanation": "El vehículo que sale de estar estacionado solo tiene prioridad si el tránsito está interrumpido; como los demás circulan, no la tiene.",
+  "source": {
+   "doc": "manual",
+   "page": 66,
+   "quote": "En el caso de que un vehículo estacionado o detenido desee incorporarse a la circulación, tendrá prioridad de paso sólo si el tránsito se encuentra interrumpido por alguna razón."
+  },
+  "trap": false,
+  "official_key_index": 0
+ },
+ {
+  "id": "q0213",
+  "answer_index": 1,
+  "answer_text": "Sí, porque se encuentra el tránsito detenido y deben cederle el paso.",
+  "explanation": "Con el tránsito detenido (interrumpido), el vehículo estacionado que quiere incorporarse tiene prioridad de paso.",
+  "source": {
+   "doc": "manual",
+   "page": 66,
+   "quote": "En el caso de que un vehículo estacionado o detenido desee incorporarse a la circulación, tendrá prioridad de paso sólo si el tránsito se encuentra interrumpido por alguna razón."
+  },
+  "trap": false,
+  "official_key_index": 1
+ },
+ {
+  "id": "q0214",
+  "answer_index": 1,
+  "answer_text": "No, ya que está prohibido por la demarcación horizontal.",
+  "explanation": "El sobrepaso está prohibido donde la línea que separa los carriles es continua; del lado de B la línea central es continua, así que no puede sobrepasar a A.",
+  "source": {
+   "doc": "manual",
+   "page": 76,
+   "quote": "No realizar la maniobra en sectores con delimitación de carriles de trazo continuo"
+  },
+  "trap": false,
+  "official_key_index": 1
+ },
+ {
   "id": "q0215",
   "answer_index": 2,
   "answer_text": "Los vehículos B y C.",
@@ -3877,7 +4475,7 @@
   "id": "q0367",
   "answer_index": 0,
   "answer_text": "Al área de visión del entorno, a la que el conductor no tiene acceso ya sea de manera directa o porque los espejos retrovisores no la reflejan.",
-  "explanation": "El manual define punto ciego como el área del entorno a la que quien conduce no accede ni directamente ni a través de los espejos, que coincide con la opción A.",
+  "explanation": "El manual define el punto ciego como el área del entorno a la que quien conduce no tiene acceso ni de manera directa ni a través de los espejos retrovisores: no es sólo lo que no cubren los espejos.",
   "source": {
    "doc": "manual",
    "page": 109,
@@ -5971,5 +6569,821 @@
   },
   "trap": true,
   "answer_text": "Con la denuncia policial y el título de propiedad, sólo durante los 15 días posteriores al hecho."
+ },
+ {
+  "id": "q1086",
+  "answer_index": 0,
+  "explanation": "Con rojo intermitente hay que detenerse antes de la encrucijada y reiniciar la marcha sólo cuando no haya riesgo.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "Rojo intermitente: detener la marcha antes de la encrucijada; sólo se deberá reiniciarla cuando se tenga la certeza de que no existe riesgo de efectuar el cruce."
+  },
+  "trap": false,
+  "answer_text": "Detener la marcha antes de la encrucijada y reiniciarla sólo cuando se tenga la certeza de que no existe riesgo."
+ },
+ {
+  "id": "q1087",
+  "answer_index": 0,
+  "explanation": "El amarillo intermitente indica efectuar el cruce con precaución.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "Amarillo intermitente: efectuar el cruce con precaución."
+  },
+  "trap": false,
+  "answer_text": "Efectuar el cruce con precaución."
+ },
+ {
+  "id": "q1088",
+  "answer_index": 0,
+  "explanation": "Al atravesar un cruce ferroviario en una intersección sin semáforos, siempre tiene prioridad el vehículo que sale del paso a nivel.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "siempre el que tiene prioridad de paso es aquel vehículo que sale del paso a nivel."
+  },
+  "trap": false,
+  "answer_text": "El que sale del paso a nivel."
+ },
+ {
+  "id": "q1089",
+  "answer_index": 1,
+  "explanation": "Quien sale de estacionar sólo tiene prioridad si el tránsito está interrumpido por alguna razón.",
+  "source": {
+   "doc": "manual",
+   "page": 66,
+   "quote": "tendrá prioridad de paso sólo si el tránsito se encuentra interrumpido por alguna razón."
+  },
+  "trap": false,
+  "answer_text": "Sólo si el tránsito se encuentra interrumpido por alguna razón."
+ },
+ {
+  "id": "q1090",
+  "answer_index": 2,
+  "explanation": "Con la mano obstruida, se debe ceder el paso a quien circula por la mano contraria.",
+  "source": {
+   "doc": "manual",
+   "page": 66,
+   "quote": "Cuando un vehículo encuentre su mano obstruida frente a él, deberá cederle el paso a otro que esté circulando por la mano contraria."
+  },
+  "trap": false,
+  "answer_text": "Cederle el paso."
+ },
+ {
+  "id": "q1091",
+  "answer_index": 1,
+  "explanation": "En vías de doble sentido los vehículos deben apartarse hacia la derecha para dar paso al vehículo de emergencia.",
+  "source": {
+   "doc": "manual",
+   "page": 63,
+   "quote": "En vías de doble sentido Los vehículos deben apartarse hacia la derecha."
+  },
+  "trap": false,
+  "answer_text": "Hacia la derecha."
+ },
+ {
+  "id": "q1092",
+  "answer_index": 2,
+  "explanation": "El símbolo [E] indica que ese carril debe liberarse por completo cuando se acerca un vehículo de emergencia.",
+  "source": {
+   "doc": "manual",
+   "page": 63,
+   "quote": "Este símbolo indica que el carril debe ser liberado por completo cuando se aproxima un vehículo de emergencia."
+  },
+  "trap": false,
+  "answer_text": "Que el carril debe ser liberado por completo cuando se aproxima un vehículo de emergencia."
+ },
+ {
+  "id": "q1093",
+  "answer_index": 2,
+  "explanation": "Para continuar recto se accede por el carril derecho y se mantiene en él, sin cruzarse de carril.",
+  "source": {
+   "doc": "manual",
+   "page": 65,
+   "quote": "A - Si se va a continuar recto: Se debe acceder por el carril derecho"
+  },
+  "trap": false,
+  "answer_text": "Por el carril derecho, manteniéndose en él."
+ },
+ {
+  "id": "q1094",
+  "answer_index": 2,
+  "explanation": "Para ingresar o salir de la rotonda se usa el carril derecho, señalizando con anticipación; no se toma la salida desde el carril interno.",
+  "source": {
+   "doc": "manual",
+   "page": 65,
+   "quote": "B - Al ingresar o salir: Se debe utilizar el carril derecho"
+  },
+  "trap": false,
+  "answer_text": "El carril derecho, señalizando la maniobra con anticipación."
+ },
+ {
+  "id": "q1095",
+  "answer_index": 1,
+  "explanation": "Visión Cero, creado en 1997 en Suecia, sostiene que nadie debería morir ni sufrir lesiones permanentes en siniestros de tránsito.",
+  "source": {
+   "doc": "manual",
+   "page": 18,
+   "quote": "El Programa Visión Cero, cuyo principio ético establece que nadie debería morir ni sufrir lesiones permanentes en siniestros de tránsito"
+  },
+  "trap": false,
+  "answer_text": "Que nadie debería morir ni sufrir lesiones permanentes en siniestros de tránsito."
+ },
+ {
+  "id": "q1096",
+  "answer_index": 0,
+  "explanation": "Llamarlos incidentes evita desligar de responsabilidad a las conductas de las personas: si se puede evitar, no es un accidente.",
+  "source": {
+   "doc": "manual",
+   "page": 17,
+   "quote": "Si se puede evitar, no es un accidente."
+  },
+  "trap": false,
+  "answer_text": "Porque la mayoría se produce por errores de las personas y son prevenibles: si se puede evitar, no es un accidente."
+ },
+ {
+  "id": "q1097",
+  "answer_index": 0,
+  "explanation": "En CABA rige la Ley 2148 (Código de Tránsito y Transporte); cada jurisdicción regula su tránsito.",
+  "source": {
+   "doc": "manual",
+   "page": 16,
+   "quote": "En CABA rige Ley2 2148 Código de Tránsito y Transporte."
+  },
+  "trap": true,
+  "answer_text": "La Ley 2148, Código de Tránsito y Transporte."
+ },
+ {
+  "id": "q1098",
+  "answer_index": 0,
+  "explanation": "Una reducción del 5% de la velocidad promedio podría bajar un 30% las víctimas fatales.",
+  "source": {
+   "doc": "manual",
+   "page": 29,
+   "quote": "una disminución del 5% en la velocidad promedio, podría reducir en un 30% la cantidad de las víctimas fatales por siniestros viales."
+  },
+  "trap": true,
+  "answer_text": "Un 30%."
+ },
+ {
+  "id": "q1099",
+  "answer_index": 2,
+  "explanation": "La actitud solidaria facilita las maniobras de los demás con las propias.",
+  "source": {
+   "doc": "manual",
+   "page": 99,
+   "quote": "Solidaria: facilita las maniobras ajenas a través de sus maniobras."
+  },
+  "trap": false,
+  "answer_text": "Solidaria."
+ },
+ {
+  "id": "q1100",
+  "answer_index": 1,
+  "explanation": "La actitud transgresora, negativa, comete infracciones por tener prisa.",
+  "source": {
+   "doc": "manual",
+   "page": 99,
+   "quote": "Transgresora: comete infracciones por tener prisa."
+  },
+  "trap": false,
+  "answer_text": "Transgresora."
+ },
+ {
+  "id": "q1101",
+  "answer_index": 1,
+  "explanation": "La actitud prepotente intenta hacer \"justicia\" frente a quienes no se mueven según su propio juicio.",
+  "source": {
+   "doc": "manual",
+   "page": 99,
+   "quote": "Prepotente: intenta hacer “justicia” al observar que las otras personas en la vía pública no se movilizan según su propio juicio."
+  },
+  "trap": false,
+  "answer_text": "Prepotente."
+ },
+ {
+  "id": "q1102",
+  "answer_index": 2,
+  "explanation": "La regulación o ralentí nunca debería superar los 5 minutos.",
+  "source": {
+   "doc": "manual",
+   "page": 102,
+   "quote": "su regulación o ralenti, nunca debería superar los 5 minutos."
+  },
+  "trap": true,
+  "answer_text": "5 minutos."
+ },
+ {
+  "id": "q1103",
+  "answer_index": 0,
+  "explanation": "A más de 80 km/h se sugiere usar el aire acondicionado manteniendo entre 19 y 24 ºC.",
+  "source": {
+   "doc": "manual",
+   "page": 101,
+   "quote": "A velocidades mayores se sugiere utilizar el aire acondicionado manteniendo la temperatura entre 19 y 24ºC."
+  },
+  "trap": true,
+  "answer_text": "Entre 19 y 24 ºC."
+ },
+ {
+  "id": "q1104",
+  "answer_index": 2,
+  "explanation": "Con marchas altas y bajas revoluciones el vehículo consume menos combustible.",
+  "source": {
+   "doc": "manual",
+   "page": 102,
+   "quote": "al conducir con marchas altas y a baja revoluciones se logra que el vehículo consuma menos combustible."
+  },
+  "trap": false,
+  "answer_text": "Con marchas altas y a bajas revoluciones."
+ },
+ {
+  "id": "q1105",
+  "answer_index": 1,
+  "explanation": "Las luces altas sólo se usan en rutas poco iluminadas o como guiñada en la Ciudad: en zonas urbanas está prohibido circular con ellas.",
+  "source": {
+   "doc": "manual",
+   "page": 67,
+   "quote": "sólo pueden utilizarse en rutas poco iluminadas o como luz de guiñada al circular por la Ciudad"
+  },
+  "trap": false,
+  "answer_text": "Sólo en rutas poco iluminadas o como luz de guiñada al circular por la Ciudad."
+ },
+ {
+  "id": "q1106",
+  "answer_index": 2,
+  "explanation": "Luces de posición blancas o amarillas de frente indican sentido contrario; las rojas, el mismo sentido.",
+  "source": {
+   "doc": "manual",
+   "page": 67,
+   "quote": "el color rojo indicará que lo hace en el mismo sentido"
+  },
+  "trap": false,
+  "answer_text": "Que circula en el mismo sentido."
+ },
+ {
+  "id": "q1107",
+  "answer_index": 1,
+  "explanation": "Las rompeniebla no son obligatorias, pero se pueden agregar en todos los vehículos.",
+  "source": {
+   "doc": "manual",
+   "page": 67,
+   "quote": "No son obligatorias pero pueden ser agregadas en todos los vehículos."
+  },
+  "trap": false,
+  "answer_text": "No, pero pueden ser agregadas en todos los vehículos."
+ },
+ {
+  "id": "q1108",
+  "answer_index": 0,
+  "explanation": "Está prohibido modificar las luces originales o agregar otras, salvo dos rompeniebla y hasta dos faros elevados con luces de freno.",
+  "source": {
+   "doc": "manual",
+   "page": 67,
+   "quote": "solo está contemplado el agregado de dos faros rompeniebla y hasta dos faros elevados con luces de freno"
+  },
+  "trap": false,
+  "answer_text": "Dos faros rompeniebla y hasta dos faros elevados con luces de freno."
+ },
+ {
+  "id": "q1109",
+  "answer_index": 1,
+  "explanation": "Las balizas indican vehículo detenido o maniobras de detención, estacionamiento, ingreso a garajes o estaciones de servicio, o emergencia.",
+  "source": {
+   "doc": "manual",
+   "page": 68,
+   "quote": "deben utilizarse para indicar que el vehículo se encuentra detenido o próximo a una maniobra de detención, estacionamiento, ingreso a garajes, estaciones de servicio o en emergencia."
+  },
+  "trap": false,
+  "answer_text": "Para indicar que el vehículo está detenido o próximo a detenerse, estacionar, ingresar a un garaje o estación de servicio, o en emergencia."
+ },
+ {
+  "id": "q1110",
+  "answer_index": 1,
+  "explanation": "Precautoria: 30 km/h en bocacalles sin semáforos por calle, 40 km/h por avenida y 20 km/h en cruces ferroviarios.",
+  "source": {
+   "doc": "manual",
+   "page": 74,
+   "quote": "30: Bocacalles sin semáforos circulando por la calle"
+  },
+  "trap": true,
+  "answer_text": "30 km/h."
+ },
+ {
+  "id": "q1111",
+  "answer_index": 0,
+  "explanation": "Precautoria: 40 km/h en bocacalles sin semáforos por avenida y 30 km/h por calle.",
+  "source": {
+   "doc": "manual",
+   "page": 74,
+   "quote": "40: Bocacalles sin semáforos circulando por avenida"
+  },
+  "trap": true,
+  "answer_text": "40 km/h."
+ },
+ {
+  "id": "q1112",
+  "answer_index": 1,
+  "explanation": "En un cruce a nivel ferroviario la velocidad precautoria máxima es 20 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 74,
+   "quote": "20: Cruce a nivel ferroviario"
+  },
+  "trap": true,
+  "answer_text": "20 km/h."
+ },
+ {
+  "id": "q1113",
+  "answer_index": 1,
+  "explanation": "Fuera de CABA: automóviles 110 km/h en rutas, 120 en semiautopistas y 130 en autopistas nacionales.",
+  "source": {
+   "doc": "manual",
+   "page": 73,
+   "quote": "110: Ruta - • Motocicletas • Automóviles"
+  },
+  "trap": true,
+  "answer_text": "110 km/h."
+ },
+ {
+  "id": "q1114",
+  "answer_index": 0,
+  "explanation": "En autopistas nacionales la máxima para automóviles y motocicletas es 130 km/h (en CABA, 100 km/h).",
+  "source": {
+   "doc": "manual",
+   "page": 73,
+   "quote": "130: Autopistas Nacionales - • Motocicletas • Automóviles"
+  },
+  "trap": true,
+  "answer_text": "130 km/h."
+ },
+ {
+  "id": "q1115",
+  "answer_index": 1,
+  "explanation": "En una ruta que atraviesa el área urbana la máxima es 60 km/h para todos los vehículos.",
+  "source": {
+   "doc": "manual",
+   "page": 73,
+   "quote": "60: Ruta que atraviesa el área urbana - • Todos los vehículos"
+  },
+  "trap": true,
+  "answer_text": "60 km/h, para todos los vehículos."
+ },
+ {
+  "id": "q1116",
+  "answer_index": 1,
+  "explanation": "Límites mínimos especiales: 40 km/h en semiautopistas y rutas, 60 km/h en autopistas.",
+  "source": {
+   "doc": "manual",
+   "page": 73,
+   "quote": "40: Semiautopistas y Rutas 60: Autopistas"
+  },
+  "trap": true,
+  "answer_text": "60 km/h."
+ },
+ {
+  "id": "q1117",
+  "answer_index": 0,
+  "explanation": "A mayor velocidad, menor campo de visión: a velocidad muy alta parece que se circula por un túnel.",
+  "source": {
+   "doc": "manual",
+   "page": 69,
+   "quote": "el campo de visión queda tan reducido que da la sensación de estar circulando por un túnel"
+  },
+  "trap": false,
+  "answer_text": "La reducción del campo de visión cuando la velocidad es muy alta."
+ },
+ {
+  "id": "q1118",
+  "answer_index": 2,
+  "explanation": "Con lluvia leve la calzada se vuelve especialmente deslizante por la mezcla de agua, suciedad y grasa.",
+  "source": {
+   "doc": "manual",
+   "page": 80,
+   "quote": "se vuelve especialmente deslizante a causa de la mezcla generada entre el agua, la suciedad y la grasa existente en el asfalto."
+  },
+  "trap": false,
+  "answer_text": "Porque se vuelve deslizante por la mezcla de agua, suciedad y grasa del asfalto."
+ },
+ {
+  "id": "q1119",
+  "answer_index": 2,
+  "explanation": "El aquaplaning impide el contacto del neumático con el pavimento y puede provocar un deslizamiento incontrolado.",
+  "source": {
+   "doc": "manual",
+   "page": 80,
+   "quote": "Ocurre cuando una capa de agua se acumula en el pavimento y es mayor a la cantidad que los neumáticos pueden expulsar a través de sus dibujos."
+  },
+  "trap": false,
+  "answer_text": "Cuando la capa de agua en el pavimento es mayor a la que los neumáticos pueden expulsar por sus dibujos."
+ },
+ {
+  "id": "q1120",
+  "answer_index": 0,
+  "explanation": "Se recomienda secar o calentar los frenos accionándolos suavemente y de forma repetida, manteniendo la aceleración.",
+  "source": {
+   "doc": "manual",
+   "page": 80,
+   "quote": "es recomendable secar o calentar los frenos accionandolos suavemente y de forma repetida mientras se mantiene la aceleración."
+  },
+  "trap": false,
+  "answer_text": "Secarlos accionándolos suavemente y de forma repetida mientras se mantiene la aceleración."
+ },
+ {
+  "id": "q1121",
+  "answer_index": 0,
+  "explanation": "Con lluvia, igual que con niebla o nieve, se aumenta la distancia de seguridad de 2 a 4 segundos.",
+  "source": {
+   "doc": "manual",
+   "page": 80,
+   "quote": "Aumentar la distancia de seguridad entre vehículos, de 2 seg. a 4 seg."
+  },
+  "trap": true,
+  "answer_text": "Aumentarla de 2 segundos a 4 segundos."
+ },
+ {
+  "id": "q1122",
+  "answer_index": 2,
+  "explanation": "Por el efecto invernadero, con 24 ºC afuera el interior puede llegar a 50 ºC en 10 minutos.",
+  "source": {
+   "doc": "manual",
+   "page": 82,
+   "quote": "si la temperatura externa es de 24 grados, el interior del vehículo puede llegar a 50 grados en apenas 10 minutos."
+  },
+  "trap": true,
+  "answer_text": "A 50 grados."
+ },
+ {
+  "id": "q1123",
+  "answer_index": 1,
+  "explanation": "En Metrobús está prohibido estacionar junto a ambas aceras todos los días, las 24 horas.",
+  "source": {
+   "doc": "manual",
+   "page": 84,
+   "quote": "En Metrobús, junto a ambas aceras, todos los días durante las 24 horas."
+  },
+  "trap": true,
+  "answer_text": "Todos los días durante las 24 horas."
+ },
+ {
+  "id": "q1124",
+  "answer_index": 0,
+  "explanation": "Está prohibido detenerse frente a comisarías, bomberos y bancos, salvo los vehículos que prestan servicios en ellos.",
+  "source": {
+   "doc": "manual",
+   "page": 83,
+   "quote": "Frente a comisarías, cuerpos de bomberos y bancos (donde sólo se admite la detención de vehículos que presten servicios en esas instituciones)."
+  },
+  "trap": false,
+  "answer_text": "No, salvo los vehículos que presten servicios en esas instituciones."
+ },
+ {
+  "id": "q1125",
+  "answer_index": 0,
+  "explanation": "La franquicia permite estacionar junto a ambas aceras de calles y avenidas, pero no viola las prohibiciones especiales.",
+  "source": {
+   "doc": "manual",
+   "page": 87,
+   "quote": "Habilita a quien la posea a estacionar junto a ambas aceras de calles y avenidas en general. Sin embargo, debe respetar las demás prohibiciones."
+  },
+  "trap": false,
+  "answer_text": "Estacionar junto a ambas aceras de calles y avenidas en general, respetando las demás prohibiciones."
+ },
+ {
+  "id": "q1126",
+  "answer_index": 1,
+  "explanation": "La marcha atrás sólo se permite para estacionar, entrar o salir de un garaje o salvar un obstáculo, y sólo la distancia mínima indispensable.",
+  "source": {
+   "doc": "manual",
+   "page": 86,
+   "quote": "La marcha atrás no está permitida en la Ciudad salvo que se realice para estacionar, entrar y salir de un garaje, o salvar algún obstáculo."
+  },
+  "trap": false,
+  "answer_text": "Sólo para estacionar, entrar y salir de un garaje o salvar algún obstáculo."
+ },
+ {
+  "id": "q1127",
+  "answer_index": 1,
+  "explanation": "Con equipo de GNC hay que llevar la cédula de identificación del equipo y la oblea vigente.",
+  "source": {
+   "doc": "manual",
+   "page": 48,
+   "quote": "Si un vehículo posee equipo de GNC, debe llevar la cédula de identificación de dicho equipo y la oblea obligatoria vigente."
+  },
+  "trap": false,
+  "answer_text": "La cédula de identificación del equipo y la oblea obligatoria vigente."
+ },
+ {
+  "id": "q1128",
+  "answer_index": 1,
+  "explanation": "La responsabilidad administrativa no involucra daños ni lesiones: son multas o faltas, medidas en unidades fijas.",
+  "source": {
+   "doc": "manual",
+   "page": 44,
+   "quote": "Es aquella en la que no hay daños ni lesiones. Se trata de multas o faltas de tránsito"
+  },
+  "trap": false,
+  "answer_text": "Aquella en la que no hay daños ni lesiones: se trata de multas o faltas de tránsito."
+ },
+ {
+  "id": "q1129",
+  "answer_index": 1,
+  "explanation": "Imprudencia es la falta de precaución o actuar en forma precipitada; impericia es falta de práctica y negligencia es descuido u omisión de una obligación.",
+  "source": {
+   "doc": "manual",
+   "page": 45,
+   "quote": "Por ejemplo: el exceso del límite de velocidad, circular a contramano o violar la señalización luminosa de un semáforo."
+  },
+  "trap": false,
+  "answer_text": "Imprudencia."
+ },
+ {
+  "id": "q1130",
+  "answer_index": 2,
+  "explanation": "Darse a la fuga es una contravención; si se deja a alguien herido, puede juzgarse por abandono de persona.",
+  "source": {
+   "doc": "manual",
+   "page": 45,
+   "quote": "si se deja a alguna persona herida puede ser juzgada por el delito de abandono de persona."
+  },
+  "trap": false,
+  "answer_text": "Abandono de persona."
+ },
+ {
+  "id": "q1131",
+  "answer_index": 2,
+  "explanation": "En un túnel: luces de posición y balizas encendidas, motor apagado, salir con precaución usando el chaleco, colocar balizas portátiles y pedir asistencia.",
+  "source": {
+   "doc": "manual",
+   "page": 51,
+   "quote": "En un túnel, se deberá mantener encendidas las luces de posición junto con las balizas, apagar el motor y abandonar el vehículo con mucha precaución, usando el chaleco reflectante."
+  },
+  "trap": false,
+  "answer_text": "Mantener encendidas las luces de posición y las balizas, apagar el motor y abandonar el vehículo con precaución, usando el chaleco reflectante."
+ },
+ {
+  "id": "q1132",
+  "answer_index": 2,
+  "explanation": "Bajarse en carriles centrales o izquierdos aumenta el riesgo de ser atropellado: se recomienda quedarse adentro con balizas y cinturón, y llamar a la autopista.",
+  "source": {
+   "doc": "guia",
+   "page": 8,
+   "quote": "te recomendamos permanecer dentro del mismo, con las balizas de emergencias encendidas, el cinturón de seguridad abrochado y llamá al número de emergencia de la Autopista."
+  },
+  "trap": false,
+  "answer_text": "Permanecer dentro, con balizas encendidas y cinturón abrochado, y llamar al número de emergencia de la autopista."
+ },
+ {
+  "id": "q1133",
+  "answer_index": 0,
+  "explanation": "La denuncia se puede realizar hasta dos años después del siniestro.",
+  "source": {
+   "doc": "guia",
+   "page": 20,
+   "quote": "Se puede realizar hasta dos años desde ocurrido el siniestro."
+  },
+  "trap": true,
+  "answer_text": "Hasta dos años desde ocurrido el siniestro."
+ },
+ {
+  "id": "q1134",
+  "answer_index": 2,
+  "explanation": "La baliza más alejada va a un metro por cada km/h de máxima de la vía (en avenida, 60 m), con un máximo de 90 m.",
+  "source": {
+   "doc": "guia",
+   "page": 8,
+   "quote": "La más alejada a una distancia que se calcula un metro por cada kilometro de máxima permitida en la vía."
+  },
+  "trap": true,
+  "answer_text": "Un metro por cada km/h de velocidad máxima permitida en la vía, con un máximo de 90 metros."
+ },
+ {
+  "id": "q1135",
+  "answer_index": 1,
+  "explanation": "El reclamo ante la propia aseguradora tiene un plazo de 1 año; ante la del tercero, 3 años.",
+  "source": {
+   "doc": "guia",
+   "page": 14,
+   "quote": "un plazo de 1 año para efectuarlo ante la propia compañía de seguros."
+  },
+  "trap": true,
+  "answer_text": "1 año desde el siniestro."
+ },
+ {
+  "id": "q1136",
+  "answer_index": 2,
+  "explanation": "Con amortiguadores en mal estado, la distancia de frenado podría aumentar un 10%.",
+  "source": {
+   "doc": "manual",
+   "page": 107,
+   "quote": "Mantener en perfecto estado los amortiguadores, de lo contrario, la distancia de frenado podría incrementarse un 10%."
+  },
+  "trap": true,
+  "answer_text": "Un 10%."
+ },
+ {
+  "id": "q1137",
+  "answer_index": 2,
+  "explanation": "Se recomienda mantener el nivel del líquido de frenos y sustituirlo cada dos años o 50.000 km.",
+  "source": {
+   "doc": "manual",
+   "page": 107,
+   "quote": "Mantener el nivel del líquido de frenos y sustituirlo cada dos años o 50.000 km."
+  },
+  "trap": true,
+  "answer_text": "Cada dos años o 50.000 km."
+ },
+ {
+  "id": "q1138",
+  "answer_index": 0,
+  "explanation": "La bocina suena a 90 dB, muy por encima de lo aceptable; su uso indebido se sanciona.",
+  "source": {
+   "doc": "manual",
+   "page": 110,
+   "quote": "Su uso corresponde sólo cuando se debe advertir de una situación potencialmente peligrosa a otras personas, siempre que no sea posible la utilización de otro tipo de señal."
+  },
+  "trap": false,
+  "answer_text": "Sólo para advertir a otras personas de una situación potencialmente peligrosa, si no es posible usar otro tipo de señal."
+ },
+ {
+  "id": "q1139",
+  "answer_index": 2,
+  "explanation": "En un auto pueden viajar tantas personas como plazas con cinturón existan, y todas deben usarlo.",
+  "source": {
+   "doc": "manual",
+   "page": 111,
+   "quote": "En un auto pueden viajar tantas personas como plazas con cinturones de seguridad existan."
+  },
+  "trap": false,
+  "answer_text": "Tantas como plazas con cinturón de seguridad existan."
+ },
+ {
+  "id": "q1140",
+  "answer_index": 0,
+  "explanation": "Por inercia, a 50 km/h un objeto suelto puede golpear con una fuerza de hasta 40 veces su peso.",
+  "source": {
+   "doc": "manual",
+   "page": 117,
+   "quote": "Por ejemplo a una velocidad de 50km/h., la fuerza se elevaría hasta por 40 veces su peso."
+  },
+  "trap": true,
+  "answer_text": "Hasta 40 veces su peso."
+ },
+ {
+  "id": "q1141",
+  "answer_index": 0,
+  "explanation": "Los espejos convexos amplían el campo visual, pero las imágenes no son reales en tamaño ni cercanía.",
+  "source": {
+   "doc": "manual",
+   "page": 110,
+   "quote": "los objetos se verán más pequeños y lejanos que los reales."
+  },
+  "trap": false,
+  "answer_text": "Más pequeños y lejanos que los reales."
+ },
+ {
+  "id": "q1142",
+  "answer_index": 1,
+  "explanation": "Las mascotas nunca deben ir sueltas: siempre atrás y con arnés de sujeción.",
+  "source": {
+   "doc": "manual",
+   "page": 118,
+   "quote": "Las mascotas nunca sueltas. Siempre atrás, con el arnés de sujeción correspondiente."
+  },
+  "trap": false,
+  "answer_text": "Nunca sueltas: siempre atrás, con el arnés de sujeción correspondiente."
+ },
+ {
+  "id": "q1143",
+  "answer_index": 2,
+  "explanation": "Tras una colisión violenta hay que cambiar todos los elementos del cinturón y revisar los anclajes.",
+  "source": {
+   "doc": "manual",
+   "page": 111,
+   "quote": "es necesario cambiar todos los elementos vinculados al cinturón de seguridad, además de comprobar el estado de los anclajes."
+  },
+  "trap": false,
+  "answer_text": "Cambiar todos los elementos vinculados al cinturón y comprobar el estado de los anclajes."
+ },
+ {
+  "id": "q1144",
+  "answer_index": 2,
+  "explanation": "El ABS no es obligatorio, aunque cumple una función muy importante en frenadas bruscas o de emergencia.",
+  "source": {
+   "doc": "manual",
+   "page": 107,
+   "quote": "El Sistema de Frenos ABS (no es obligatorio) cumple una función muy importante en caso de frenadas bruscas o de emergencia."
+  },
+  "trap": false,
+  "answer_text": "No, no es obligatorio."
+ },
+ {
+  "id": "q1145",
+  "answer_index": 2,
+  "explanation": "Los frenos son el principal elemento de seguridad activa; el airbag y el apoyacabeza son elementos de seguridad pasiva.",
+  "source": {
+   "doc": "manual",
+   "page": 107,
+   "quote": "Sistema de frenos El sistema de seguridad activa más importante del automóvil."
+  },
+  "trap": false,
+  "answer_text": "El sistema de frenos."
+ },
+ {
+  "id": "q1146",
+  "answer_index": 0,
+  "explanation": "Nunca comprar un SRI usado: pudo sufrir un incidente o golpe que impida que proteja ante un impacto.",
+  "source": {
+   "doc": "manual",
+   "page": 115,
+   "quote": "Nunca comprar un dispositivo de retención infantil usado"
+  },
+  "trap": false,
+  "answer_text": "No, nunca, porque pudo haber sufrido un golpe que afecte sus materiales."
+ },
+ {
+  "id": "q1147",
+  "answer_index": 1,
+  "explanation": "En bicisendas no hay límite de edad; en veredas sólo menores de 12 y en calzadas y ciclovías a partir de los 12.",
+  "source": {
+   "doc": "manual",
+   "page": 33,
+   "quote": "En bicisendas: no existe un límite de edad para circular por ella."
+  },
+  "trap": true,
+  "answer_text": "No, en las bicisendas no existe límite de edad."
+ },
+ {
+  "id": "q1148",
+  "answer_index": 1,
+  "explanation": "Las ciclovías suelen estar en el margen izquierdo de la calzada y son de doble sentido.",
+  "source": {
+   "doc": "manual",
+   "page": 36,
+   "quote": "Las ciclovías se ubican generalmente en el margen izquierdo de la calzada y son de doble sentido de circulación."
+  },
+  "trap": false,
+  "answer_text": "En el margen izquierdo de la calzada, con doble sentido de circulación."
+ },
+ {
+  "id": "q1149",
+  "answer_index": 2,
+  "explanation": "Por la senda verde pueden circular bicis en ambos sentidos: hay que bajar la velocidad y mirar a ambos lados.",
+  "source": {
+   "doc": "manual",
+   "page": 35,
+   "quote": "Al acercarse a una senda verde, se debe disminuir la velocidad y mirar hacia ambos lados antes de cruzar, ya que por ahí pueden circular bicis en ambos sentidos."
+  },
+  "trap": false,
+  "answer_text": "Disminuir la velocidad y mirar hacia ambos lados, porque pueden circular bicis en ambos sentidos."
+ },
+ {
+  "id": "q1150",
+  "answer_index": 2,
+  "explanation": "La senda roja en una intersección indica un cruce de Metrobus.",
+  "source": {
+   "doc": "manual",
+   "page": 40,
+   "quote": "Si al llegar a una intersección se observa una senda de color rojo, eso indica que allí hay un cruce de Metrobus."
+  },
+  "trap": false,
+  "answer_text": "Que allí hay un cruce de Metrobus."
+ },
+ {
+  "id": "q1151",
+  "answer_index": 2,
+  "explanation": "Al entrar o salir de un garaje siempre se prioriza al peatón y, si es posible, se avanza de frente para tener más campo visual.",
+  "source": {
+   "doc": "manual",
+   "page": 26,
+   "quote": "Cuando sea posible, para tener un mayor campo visual, se debe avanzar con el vehículo de frente y no marcha atrás."
+  },
+  "trap": false,
+  "answer_text": "Avanzando con el vehículo de frente y no marcha atrás, priorizando siempre al peatón."
+ },
+ {
+  "id": "q1152",
+  "answer_index": 1,
+  "explanation": "En calles sin semáforo se debe ceder siempre el paso a los peatones que deseen cruzar.",
+  "source": {
+   "doc": "manual",
+   "page": 26,
+   "quote": "En calles sin semáforo se debe ceder siempre el paso a peatones siempre que deseen cruzar."
+  },
+  "trap": false,
+  "answer_text": "Cederle siempre el paso."
+ },
+ {
+  "id": "q1153",
+  "answer_index": 1,
+  "explanation": "En CABA la Dirección General de Habilitación de Conductores expide la Licencia Nacional de Conducir, válida en todo el país.",
+  "source": {
+   "doc": "manual",
+   "page": 46,
+   "quote": "General de Habilitación de Conductores expide la Licencia Nacional de Conducir"
+  },
+  "trap": false,
+  "answer_text": "La Dirección General de Habilitación de Conductores."
  }
 ]
