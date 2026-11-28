@@ -1,0 +1,25 @@
+VTV
+AUTO
+MOTO
+
+Primera VTV: se debe hacer a partir de 4 años de antigüedad o con +60.000 km(*)
+
+Renovación: se debe hacer cada 2 años hasta los 8 años de antigüedad o los 80.000 km(*), luego es Anual.
+
+Recordá siempre circular con el certificado de la Verificación Técnica Vehicular vigente.
+
+(*) Con una tolerancia de 4.000 Km
+
+El último número de la patente es el mes del año que corresponde realizar el trámite.
+[REPUBLICA ARGENTINA AB 123 CD]
+[A12 3BCD]
+0: Octubre
+1: Noviembre
+2: Febrero
+3: Marzo
+4: Abril
+5: Mayo
+6: Junio
+7: Julio
+8: Agosto
+9: Septiembre

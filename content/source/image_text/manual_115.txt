@@ -1,0 +1,14 @@
+0: Niños/as prematuros y de 0 a 6/9 meses hasta los 10 kg.
+Asiento trasero hacia atrás.
+
++0: Niños/as de 6/9 a 12/15 meses hasta 13 kgs.
+Asiento trasero hacia atrás.
+
+1: Niños/as de 9 meses a 4 años. De 9 a 18 kg.
+Asiento trasero hacia adelante.
+
+2: Niños/as de 4 a 6 años. De 15 a 25 kilos.
+Asiento trasero hacia adelante.
+
+3: Niños/as de 6 a 12 años. De 22 a 36 kg.
+Asiento trasero hacia adelante.

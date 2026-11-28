@@ -1,0 +1,26 @@
+Semana y año de fabricación, en este caso corresponde a la tercera semana de abril 2016
+SEMANA: 17
+AÑO: 16
+
+SEGUROS
+Profundidad: Vida útil
+8mm: 100%
+7mm: 85%
+6mm: 69%
+
+ATENCIÓN
+Profundidad: Vida útil
+5mm: 53%
+4mm: 38%
+3mm: 22%
+
+PELIGRO
+Profundidad: Vida útil
+2.5mm: 14%
+2.3mm: 9%
+2.0mm: 6%
+1.6mm: 0%
+
+Falta de presión
+Presión excesiva
+Presión adecuada

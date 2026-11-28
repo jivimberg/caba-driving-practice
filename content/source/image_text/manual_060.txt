@@ -1,0 +1,9 @@
+DOBLE LÍNEA CONTINUA: Se encuentra prohibido el sobrepaso para ambos sentidos de circulación.
+
+DOBLE LÍNEA MIXTA: Del lado de la línea discontinua está permitido el sobrepaso. Del sector con línea continua está prohibido.
+
+LÍNEA DISCONTINUA: Está permitido el sobrepaso para ambos sentidos de circulación.
+
+SIMPLE LÍNEA CONTINUA: Línea de borde.
+
+BANQUINA: No se puede circular por ella.

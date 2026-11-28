@@ -1,0 +1,16 @@
+[
+ {"id": "seguridad_vial", "name": "Seguridad vial y factores de riesgo"},
+ {"id": "movilidad_sustentable", "name": "Movilidad sustentable, peatones y ciclistas"},
+ {"id": "documentacion", "name": "Documentación, licencia, seguro, VTV y scoring"},
+ {"id": "siniestros", "name": "Qué hacer ante un siniestro vial"},
+ {"id": "prioridad_paso", "name": "Prioridad de paso"},
+ {"id": "senales", "name": "Señales viales, demarcación y semáforos"},
+ {"id": "luces", "name": "Uso de luces"},
+ {"id": "velocidad", "name": "Velocidades y distancias"},
+ {"id": "maniobras", "name": "Giros, adelantamiento, carriles y autopistas"},
+ {"id": "condiciones_adversas", "name": "Conducción en situaciones adversas"},
+ {"id": "estacionamiento", "name": "Detención y estacionamiento"},
+ {"id": "capacidad_natural", "name": "Alcohol, drogas, sueño, fatiga y distracciones"},
+ {"id": "actitud", "name": "Actitud al conducir y conducción preventiva"},
+ {"id": "vehiculo", "name": "Elementos de seguridad del vehículo y ocupantes"}
+]

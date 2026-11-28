@@ -1,0 +1,4 @@
+40: Bocacalles sin semáforos circulando por avenida
+30: Bocacalles sin semáforos circulando por la calle
+20: Cruce a nivel ferroviario
+Velocidad mínima de la arteria: Proximidad de establecimientos escolares, , deportivos y de gran afluencia de público, durante los horarios de ingreso y egreso durante su funcionamiento

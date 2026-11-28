@@ -1,0 +1,7 @@
+Límites de alcohol en sangre para conducir
+PRINCIPIANTE: 0.00 g/l
+PROFESIONAL: 0.00 g/l
+MOTOCICLISTA: 0.20 g/l
+ACOMPAÑANTE: 0.50 g/l
+PARTICULAR: 0.50 g/l
+NOTE: each value is printed in the same box as its heading (principiante: "P" sign icon; profesional: bus icon; motociclista: motorcycle with one rider; acompañante: motorcycle with two riders; particular: car icon).
