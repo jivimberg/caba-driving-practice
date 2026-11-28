@@ -17,14 +17,16 @@ Usage: python3 scripts/extract_check.py
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 QUESTION_KEYS = {"id", "topic", "question", "options", "image", "origin", "official_id", "option_images"}
-KEY_KEYS = {"id", "answer_index", "explanation", "source", "trap", "official_key_index"}
+KEY_KEYS = {"id", "answer_index", "answer_text", "explanation", "source", "trap", "official_key_index"}
 ORIGINS = {"official", "reported", "manual"}
+MIN_QUOTE_CHARS = 15  # same as scripts/verify-lib.ts
 LEAKY_NAME = re.compile(r"(correct|correcta|respuesta|answer|ok|true|false|verdadero|falso|[_-][abc]\.)", re.I)
 
 errors = []
@@ -35,6 +37,11 @@ def err(msg):
 
 
 def norm(s):
+    """Same normalisation as scripts/verify-lib.ts normalizeForMatch."""
+    s = unicodedata.normalize("NFC", s)
+    s = re.sub(r"[\u200B-\u200D\u2060\uFEFF]", "", s)
+    s = re.sub(r"[\u2018\u2019\u201A\u201B\u2039\u203A]", "'", s)
+    s = re.sub(r"[\u201C\u201D\u201E\u201F\u00AB\u00BB]", '"', s)
     return re.sub(r"\s+", " ", s).strip()
 
 
@@ -58,8 +65,8 @@ def check_source(where, src, pages):
         err(f"{where}: unknown page {key}")
         return None
     quote = norm(src["quote"])
-    if len(quote) < 12:
-        err(f"{where}: quote too short")
+    if len(quote) < MIN_QUOTE_CHARS:
+        err(f"{where}: quote shorter than {MIN_QUOTE_CHARS} characters")
     elif quote not in pages[key][0]:
         err(f"{where}: quote not found verbatim on {key}: {quote[:80]!r}")
     return pages[key][1]
@@ -128,6 +135,8 @@ def main():
         n = len(q["options"])
         if not isinstance(k.get("answer_index"), int) or not 0 <= k["answer_index"] < n:
             err(f"key {kid}: answer_index out of range")
+        elif norm(k.get("answer_text", "")) != norm(q["options"][k["answer_index"]]):
+            err(f"key {kid}: answer_text does not match the chosen option")
         if not isinstance(k.get("trap"), bool):
             err(f"key {kid}: trap must be bool")
         if not k.get("explanation", "").strip():

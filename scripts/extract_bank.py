@@ -43,7 +43,9 @@ def main():
         questions.append({"id": qid, "topic": r["topic"], "question": r["question"],
                           "options": r["options"], "image": r["image"], "origin": "official",
                           "official_id": r["official_id"]})
-        keys.append({"id": qid, "answer_index": r["answer_index"], "explanation": r["explanation"],
+        keys.append({"id": qid, "answer_index": r["answer_index"],
+                     "answer_text": r["options"][r["answer_index"]],
+                     "explanation": r["explanation"],
                      "source": r["source"], "trap": r["trap"],
                      "official_key_index": r["official_key_index"]})
     for m in manual:
@@ -51,7 +53,9 @@ def main():
         if m.get("option_images"):
             q["option_images"] = m["option_images"]
         questions.append(q)
-        keys.append({k: m[k] for k in ("id", "answer_index", "explanation", "source", "trap")})
+        key = {k: m[k] for k in ("id", "answer_index", "explanation", "source", "trap")}
+        key["answer_text"] = m["options"][m["answer_index"]]
+        keys.append(key)
     questions.sort(key=lambda q: q["id"])
     keys.sort(key=lambda k: k["id"])
     (BANK / "questions.json").write_text(json.dumps(questions, ensure_ascii=False, indent=1) + "\n")

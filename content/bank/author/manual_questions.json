@@ -46,7 +46,7 @@
   "options": ["60 km/h.", "80 km/h.", "40 km/h."],
   "answer_index": 0, "trap": true,
   "explanation": "La velocidad máxima general en avenidas de CABA es 60 km/h; algunas avenidas tienen excepciones señalizadas.",
-  "source": {"doc": "manual", "page": 72, "quote": "Avenidas: 60"}},
+  "source": {"doc": "manual", "page": 72, "quote": "Calles y colectoras de vías rápidas: 40 Avenidas: 60"}},
  {"id": "q1009", "topic": "velocidad", "origin": "manual", "image": null,
   "question": "En CABA, para vehículos de hasta 3500 kg, ¿cuál es la velocidad máxima en las autopistas?",
   "options": ["100 km/h.", "120 km/h.", "80 km/h."],
