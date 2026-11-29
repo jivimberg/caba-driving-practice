@@ -1,0 +1,5594 @@
+[
+ {
+  "id": "q0003",
+  "answer_index": 1,
+  "answer_text": "Opción B.",
+  "source": {
+   "doc": "manual",
+   "page": 15,
+   "quote": "48% - MOTOCICLISTAS"
+  },
+  "confidence": "high",
+  "notes": "Image B = motorcycle. 2023 data: motociclistas 48% > peatones 34% > ocupantes de automóvil 11%; moto is highest of the options regardless of the stale \"luego de los peatones\" wording. Quote from OCR transcription."
+ },
+ {
+  "id": "q0004",
+  "answer_index": 2,
+  "answer_text": "Humano, Vehicular y Ambiental.",
+  "source": {
+   "doc": "manual",
+   "page": 17,
+   "quote": "pública surge como resultado de la interacción de estos 3 factores:"
+  },
+  "confidence": "high",
+  "notes": "Factors listed: Ambiental, Vehicular, Humano (OCR transcription). Manual does not attribute this to the OMS."
+ },
+ {
+  "id": "q0005",
+  "answer_index": 0,
+  "answer_text": "Al humano.",
+  "source": {
+   "doc": "manual",
+   "page": 17,
+   "quote": "la inmensa mayoría se produce por errores que cometen las personas"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0006",
+  "answer_index": 1,
+  "answer_text": "A las condiciones en que se encuentran: el automóvil, la infraestructura vial, las condiciones climáticas y el conductor.",
+  "source": {
+   "doc": "manual",
+   "page": 17,
+   "quote": "Al circular se deberá poner atención a las condiciones en que se encuentran el vehículo, la infraestructura vial, las condiciones climáticas y la persona que conduce."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0007",
+  "answer_index": 1,
+  "answer_text": "Falso.",
+  "source": {
+   "doc": "manual",
+   "page": 17,
+   "quote": "la inmensa mayoría se produce por errores que cometen las personas"
+  },
+  "confidence": "high",
+  "notes": "Human factor, not environmental, is the main risk factor."
+ },
+ {
+  "id": "q0009",
+  "answer_index": 0,
+  "answer_text": "Hecho que puede ser evitado, en el cual se produce daño a persona o cosa, en ocasión de circulación en la vía pública.",
+  "source": {
+   "doc": "manual",
+   "page": 17,
+   "quote": "hecho en el cual se produce daño a una persona o cosa en ocasión de la circulación en la vía pública"
+  },
+  "confidence": "high",
+  "notes": "Same page: \"Si se puede evitar, no es un accidente.\""
+ },
+ {
+  "id": "q0010",
+  "answer_index": 1,
+  "answer_text": "Principio ético que establece que nadie debería morir ni sufrir lesiones permanentes en siniestros de tránsito.",
+  "source": {
+   "doc": "manual",
+   "page": 18,
+   "quote": "cuyo principio ético establece que nadie debería morir ni sufrir lesiones permanentes en siniestros de tránsito"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0011",
+  "answer_index": 2,
+  "answer_text": "Sí, porque se está obligado a no causar peligro ni entorpecer la circulación.",
+  "source": {
+   "doc": "manual",
+   "page": 16,
+   "quote": "Cada persona que hace uso de la vía pública es responsable de una parte del tránsito"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0012",
+  "answer_index": 0,
+  "answer_text": "Sí, independientemente del tipo de movilidad elegido.",
+  "source": {
+   "doc": "manual",
+   "page": 16,
+   "quote": "Cada persona que hace uso de la vía pública es responsable de una parte del tránsito más allá del tipo de movilidad que utilice."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0013",
+  "answer_index": 0,
+  "answer_text": "Daños materiales, costos sanitarios y administrativos.",
+  "source": {
+   "doc": "manual",
+   "page": 18,
+   "quote": "costos sanitarios (servicios de salud pública) y gastos administrativos"
+  },
+  "confidence": "high",
+  "notes": "OCR transcription, clear."
+ },
+ {
+  "id": "q0014",
+  "answer_index": 0,
+  "answer_text": "Asumir la obligación de no entorpecer la circulación y no causar peligro, perjuicios o molestias innecesarias a las personas o daños a los bienes.",
+  "source": {
+   "doc": "manual",
+   "page": 16,
+   "quote": "estamos obligados a no entorpecer injustamente la circulación y a no causar peligro, perjuicios o molestias innecesarias a las personas o daños a los bienes"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0015",
+  "answer_index": 1,
+  "answer_text": "Falso.",
+  "source": {
+   "doc": "manual",
+   "page": 32,
+   "quote": "quien conduce una bicicleta debe respetar las normas de tránsito"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0016",
+  "answer_index": 2,
+  "answer_text": "Forma de trasladarnos de manera rápida, segura y ordenada; haciendo hincapié en los peatones y ciclistas y contribuyendo a una mejor calidad ambiental.",
+  "source": {
+   "doc": "manual",
+   "page": 23,
+   "quote": "Es una forma de trasladarse de manera fluida, segura y ordenada haciendo hincapié en quienes van a pie y en bici, contribuyendo a una mejor calidad ambiental."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0017",
+  "answer_index": 1,
+  "answer_text": "Fluidez y seguridad.",
+  "source": {
+   "doc": "manual",
+   "page": 22,
+   "quote": "Principios básicos del sistema de tránsito mundial: FLUIDEZ SEGURIDAD"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0018",
+  "answer_index": 2,
+  "answer_text": "A mayor cantidad de vehículos motorizados, mayor probabilidad de siniestralidad.",
+  "source": {
+   "doc": "manual",
+   "page": 22,
+   "quote": "A mayor cantidad de vehículos motorizados, mayor probabilidad de siniestralidad."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0019",
+  "answer_index": 1,
+  "answer_text": "Opción B.",
+  "source": {
+   "doc": "manual",
+   "page": 22,
+   "quote": "A mayor cantidad de vehículos motorizados, mayor probabilidad de siniestralidad."
+  },
+  "confidence": "high",
+  "notes": "Image A: cyclists on bike lane; B: congested road full of cars."
+ },
+ {
+  "id": "q0020",
+  "answer_index": 2,
+  "answer_text": "A menor cantidad de vehículos, menor probabilidad de siniestralidad.",
+  "source": {
+   "doc": "manual",
+   "page": 22,
+   "quote": "A mayor cantidad de vehículos motorizados, mayor probabilidad de siniestralidad."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0021",
+  "answer_index": 1,
+  "answer_text": "Peatón - Ciclista - Moto - Colectivo - Taxi/Automóvil - Camión.",
+  "source": {
+   "doc": "manual",
+   "page": 23,
+   "quote": "1° - PEATONES 2° - CICLISTAS 3° - MOTO 4° - COLECTIVO 5° - TAXI/AUTOMÓVIL 6° - CAMIÓN"
+  },
+  "confidence": "high",
+  "notes": "Vulnerability ranking from OCR transcription of the figure."
+ },
+ {
+  "id": "q0022",
+  "answer_index": 0,
+  "answer_text": "Opción A.",
+  "source": {
+   "doc": "manual",
+   "page": 30,
+   "quote": "Ecológica No utiliza combustible, no produce gases contaminantes o ruido."
+  },
+  "confidence": "high",
+  "notes": "Image A = bicycle. Page lists bici benefits Ecológica/Económica/Rápida/Saludable (OCR transcription)."
+ },
+ {
+  "id": "q0023",
+  "answer_index": 1,
+  "answer_text": "No, ya que utilizar auriculares es un factor de distracción que impide conectarse con lo que sucede alrededor.",
+  "source": {
+   "doc": "manual",
+   "page": 32,
+   "quote": "Utilizar auriculares y dispositivos electrónicos también interfieren con la capacidad de atención del ciclista, ya que son un factor de distracción que impide conectarse con lo que sucede alrededor."
+  },
+  "confidence": "high",
+  "notes": "Image shows cyclist wearing earphones."
+ },
+ {
+  "id": "q0024",
+  "answer_index": 0,
+  "answer_text": "La opción A, ya que al tener ropa clara es más visible.",
+  "source": {
+   "doc": "manual",
+   "page": 31,
+   "quote": "Vestimenta: Usar ropa clara (para ser más visible)"
+  },
+  "confidence": "high",
+  "notes": "Image A white shirt, B black shirt."
+ },
+ {
+  "id": "q0025",
+  "answer_index": 1,
+  "answer_text": "No, está prohibido.",
+  "source": {
+   "doc": "manual",
+   "page": 33,
+   "quote": "Prohibida su circulación en: autopistas y vías rápidas, Av. 9 de Julio y arterias peatonales."
+  },
+  "confidence": "high",
+  "notes": "Image shows an autopista."
+ },
+ {
+  "id": "q0026",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, A y B, son correctas.",
+  "source": {
+   "doc": "manual",
+   "page": 31,
+   "quote": "Vestimenta: Usar ropa clara (para ser más visible) y evitar ropa suelta"
+  },
+  "confidence": "high",
+  "notes": "Auriculares/dispositivos as distraction: p.32."
+ },
+ {
+  "id": "q0027",
+  "answer_index": 2,
+  "answer_text": "Sí, debe estar firmemente asegurada, permitiendo maniobrar y no perder la estabilidad.",
+  "source": {
+   "doc": "manual",
+   "page": 32,
+   "quote": "Se pueden transportar cargas o equipajes siempre que estén asegurados con firmeza a la bicicleta, no afecten su estabilidad ni dificulten su conducción"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0028",
+  "answer_index": 1,
+  "answer_text": "Sí, mientras que esté ubicado en un asiento adicional detrás del conductor.",
+  "source": {
+   "doc": "manual",
+   "page": 32,
+   "quote": "Se puede llevar una persona de acompañante si se dispone de asiento adicional, posapiés y agarradera. Además, debe viajar sentada en la misma posición que quien conduce, por detrás"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0029",
+  "answer_index": 2,
+  "answer_text": "Sí, los estacionamientos están obligados a destinar un espacio para bicicletas.",
+  "source": {
+   "doc": "manual",
+   "page": 37,
+   "quote": "Los estacionamientos comerciales o garajes tienen la obligación de disponer de espacios para bicicletas"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0030",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, A y B, son correctas.",
+  "source": {
+   "doc": "manual",
+   "page": 33,
+   "quote": "quienes tengan menos de esa edad sólo pueden circular acompañados por otro/a ciclista mayor de 18 años"
+  },
+  "confidence": "high",
+  "notes": "Same page: \"En veredas: sólo podrán circular quienes tengan menos de 12 años, a la menor velocidad posible\"."
+ },
+ {
+  "id": "q0031",
+  "answer_index": 1,
+  "answer_text": "25 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 33,
+   "quote": "La velocidad máxima permitida para circular es de 25 km/h."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0032",
+  "answer_index": 0,
+  "answer_text": "Al menos, un metro y medio.",
+  "source": {
+   "doc": "manual",
+   "page": 35,
+   "quote": "en el caso de querer sobrepasarla, se debe dejar una distancia lateral de 1.5 mts."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0033",
+  "answer_index": 1,
+  "answer_text": "Cerca del borde derecho de la calzada.",
+  "source": {
+   "doc": "manual",
+   "page": 33,
+   "quote": "podrán circular por la calzada, evitando hacerlo por la zona central de la misma."
+  },
+  "confidence": "low",
+  "notes": "Manual allows calzada (rules out A) and says avoid the center, but never says \"borde derecho\". Right edge only inferred from general keep-right/overtake-on-left rules (p.76-77)."
+ },
+ {
+  "id": "q0034",
+  "answer_index": 0,
+  "answer_text": "Cerca del borde derecho de la calzada.",
+  "source": {
+   "doc": "manual",
+   "page": 33,
+   "quote": "podrán circular por la calzada, evitando hacerlo por la zona central de la misma."
+  },
+  "confidence": "low",
+  "notes": "Manual says avoid the center of the calzada but does not state \"borde derecho\"; right edge inferred from overtake-by-the-left rules (p.76-77)."
+ },
+ {
+  "id": "q0035",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, la A y la B, son correctas.",
+  "source": {
+   "doc": "manual",
+   "page": 33,
+   "quote": "Las ciclovías son de uso obligatorio en aquellos tramos de arterias donde estén presentes"
+  },
+  "confidence": "low",
+  "notes": "A is supported; B's \"sector derecho\" is not stated in the manual (only \"evitando la zona central\"); autopista/vía rápida ban is supported."
+ },
+ {
+  "id": "q0036",
+  "answer_index": 0,
+  "answer_text": "Giro a la izquierda.",
+  "source": {
+   "doc": "manual",
+   "page": 35,
+   "quote": "Giro a la izquierda: Brazo izquierdo extendido"
+  },
+  "confidence": "high",
+  "notes": "Image: cyclist seen from behind, left arm extended horizontally."
+ },
+ {
+  "id": "q0037",
+  "answer_index": 1,
+  "answer_text": "Giro a la derecha.",
+  "source": {
+   "doc": "manual",
+   "page": 35,
+   "quote": "Giro a la derecha: Brazo derecho extendido"
+  },
+  "confidence": "high",
+  "notes": "Image: cyclist facing camera, his right arm extended horizontally."
+ },
+ {
+  "id": "q0038",
+  "answer_index": 2,
+  "answer_text": "Detenerse.",
+  "source": {
+   "doc": "manual",
+   "page": 35,
+   "quote": "Detenerse: Mano izquierda levantada"
+  },
+  "confidence": "high",
+  "notes": "Image: cyclist seen from behind, left hand raised."
+ },
+ {
+  "id": "q0040",
+  "answer_index": 2,
+  "answer_text": "Hacia ambos lados.",
+  "source": {
+   "doc": "manual",
+   "page": 35,
+   "quote": "Al acercarse a una senda verde, se debe disminuir la velocidad y mirar hacia ambos lados antes de cruzar, ya que por ahí pueden circular bicis en ambos sentidos."
+  },
+  "confidence": "high",
+  "notes": "Image shows a green bike crossing."
+ },
+ {
+  "id": "q0041",
+  "answer_index": 1,
+  "answer_text": "Sí, sólo si su potencia disminuye progresivamente hasta interrumpirse al alcanzar una velocidad máxima de 25 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 33,
+   "quote": "Bicicleta con asistencia eléctrica: a partir de los 16 años. La velocidad máxima permitida para circular es de 25 km/h."
+  },
+  "confidence": "high",
+  "notes": "Only option allowing e-bikes, consistent with 25 km/h cap; the motor-cutoff wording is not in the manual."
+ },
+ {
+  "id": "q0042",
+  "answer_index": 1,
+  "answer_text": "No, porque aún hay peatones cruzando de un lado al otro de la arteria.",
+  "source": {
+   "doc": "manual",
+   "page": 26,
+   "quote": "quien conduce tiene la obligación de frenar y ceder el paso, en el caso de que haya peatones cruzando."
+  },
+  "confidence": "high",
+  "notes": "Image: taxi turning while pedestrians are on the crosswalk."
+ },
+ {
+  "id": "q0043",
+  "answer_index": 0,
+  "answer_text": "Detener el vehículo para que el peatón termine de cruzar y, antes de avanzar, hacer contacto visual con los peatones que aún no comenzaron a cruzar, aun sabiendo que obstruiré por un momento la bocacalle.",
+  "source": {
+   "doc": "manual",
+   "page": 26,
+   "quote": "Se debe detener el vehículo para que las personas terminen de cruzar, y antes de avanzar, hacer contacto visual con los que aún no comenzaron a cruzar, aún sabiendo que se obstruirá por un momento la bocacalle."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0044",
+  "answer_index": 1,
+  "answer_text": "Frenar y esperar a que termine de cruzar la peatona, aun sabiendo que el vehículo pueda obstaculizar el flujo vehicular.",
+  "source": {
+   "doc": "manual",
+   "page": 26,
+   "quote": "Si una persona cruza por la mitad de la calle, aunque no esté respetando las normas, quien conduce, debe priorizar su integridad física."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0046",
+  "answer_index": 0,
+  "answer_text": "Hacer contacto visual con la peatona y en el caso de que comience a cruzar cederle el paso.",
+  "source": {
+   "doc": "manual",
+   "page": 26,
+   "quote": "En calles sin semáforo se debe ceder siempre el paso a peatones siempre que deseen cruzar."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0047",
+  "answer_index": 0,
+  "answer_text": "Priorizar la circulación del peatón, indefectiblemente.",
+  "source": {
+   "doc": "manual",
+   "page": 26,
+   "quote": "Al ingresar o salir de un garaje se debe priorizar siempre la circulación del peatón/a."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0048",
+  "answer_index": 0,
+  "answer_text": "El peatón.",
+  "source": {
+   "doc": "manual",
+   "page": 26,
+   "quote": "quien conduce tiene la obligación de frenar y ceder el paso, en el caso de que haya peatones cruzando."
+  },
+  "confidence": "high",
+  "notes": "Image: taxi turning across a crosswalk."
+ },
+ {
+  "id": "q0049",
+  "answer_index": 2,
+  "answer_text": "Por la esquina, por la prolongación longitudinal de la vereda sobre la calle.",
+  "source": {
+   "doc": "manual",
+   "page": 10,
+   "quote": "Si no está demarcada, coincide con la prolongación longitudinal de la acera sobre la calzada"
+  },
+  "confidence": "high",
+  "notes": "Also p.25: \"si no hubiese, hacerlo por las esquinas\"."
+ },
+ {
+  "id": "q0050",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, la A y la B son correctas.",
+  "source": {
+   "doc": "manual",
+   "page": 25,
+   "quote": "No iniciarlo con la luz del semáforo peatonal anaranjada titilante"
+  },
+  "confidence": "high",
+  "notes": "Same bullet: if already started, \"hay que finalizarlo con mucha precaución\"."
+ },
+ {
+  "id": "q0051",
+  "answer_index": 2,
+  "answer_text": "Colectivos autorizados y vehículos destinados al servicio de emergencia en cumplimiento de sus funciones.",
+  "source": {
+   "doc": "manual",
+   "page": 40,
+   "quote": "Por estos carriles sólo circulan determinadas líneas de colectivos y vehículos destinados al servicio de emergencia en cumplimiento de sus funciones."
+  },
+  "confidence": "high",
+  "notes": "Image: Metrobus lane/station."
+ },
+ {
+  "id": "q0052",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, la A y la B, son incorrectas.",
+  "source": {
+   "doc": "manual",
+   "page": 40,
+   "quote": "quedan excluidos todos los vehículos que no cumplen con estos requisitos (bicicletas, autos particulares, taxis, remises, combis, etc.)"
+  },
+  "confidence": "high",
+  "notes": "Image shows a Metrobus station/lane (raised platform, BUS marking); only authorized colectivos and emergency vehicles."
+ },
+ {
+  "id": "q0053",
+  "answer_index": 0,
+  "answer_text": "Sí, ya que constituye una falta de tránsito que amerita esa sanción.",
+  "source": {
+   "doc": "manual",
+   "page": 40,
+   "quote": "su circulación, de manera transitoria o permanente, es considerada infracción y motivo de retención de la licencia de conducir."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0054",
+  "answer_index": 0,
+  "answer_text": "Cruce de Metrobús.",
+  "source": {
+   "doc": "manual",
+   "page": 40,
+   "quote": "Si al llegar a una intersección se observa una senda de color rojo, eso indica que allí hay un cruce de Metrobus."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0055",
+  "answer_index": 0,
+  "answer_text": "Carril exclusivo de colectivo de pasajeros.",
+  "source": {
+   "doc": "manual",
+   "page": 40,
+   "quote": "Bandas longitudinales demarcadas en la calzada y señalizadas con un rombo y el tipo de vehículo autorizado a circular"
+  },
+  "confidence": "high",
+  "notes": "Image: rhombus + BUS marking."
+ },
+ {
+  "id": "q0056",
+  "answer_index": 0,
+  "answer_text": "No, porque está prohibido circular de manera permanente o transitoria por dicho carril.",
+  "source": {
+   "doc": "manual",
+   "page": 40,
+   "quote": "su circulación, de manera transitoria o permanente, es considerada infracción"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0057",
+  "answer_index": 1,
+  "answer_text": "Bandas longitudinales demarcadas en la calzada, destinadas a la circulación de determinados vehículos.",
+  "source": {
+   "doc": "manual",
+   "page": 40,
+   "quote": "Bandas longitudinales demarcadas en la calzada y señalizadas con un rombo y el tipo de vehículo autorizado a circular, estableciéndose una separación del resto del tránsito vehicular."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0058",
+  "answer_index": 2,
+  "answer_text": "Sólo si lo realiza fuera del horario de restricción de los carriles exclusivos.",
+  "source": {
+   "doc": "manual",
+   "page": 40,
+   "quote": "Fuera del horario de restricción, otros vehículos pueden circular libremente"
+  },
+  "confidence": "low",
+  "notes": "Sign in image: \"Sólo ómnibus y taxis ocupados días hábiles de 8 a 20 horas\". A right turn requires using the right (exclusive) lane 30 m before (p.75); manual allows other vehicles there only outside restriction hours. Option B (\"No\") would hold only during restricted hours."
+ },
+ {
+  "id": "q0059",
+  "answer_index": 2,
+  "answer_text": "Senda peatonal próxima a zona escolar.",
+  "source": {
+   "doc": "manual",
+   "page": 27,
+   "quote": "se intervienen las sendas peatonales con pintura reflectiva amarilla y blanca"
+  },
+  "confidence": "high",
+  "notes": "Senderos escolares; image shows yellow/white striped crosswalk."
+ },
+ {
+  "id": "q0060",
+  "answer_index": 1,
+  "answer_text": "Carril de detención para el ascenso y descenso de escolares.",
+  "source": {
+   "doc": "manual",
+   "page": 27,
+   "quote": "son demarcaciones horizontales con pintura amarilla reflectiva que delimitan un carril de detención de vehículos para el ascenso y descenso seguro de escolares."
+  },
+  "confidence": "high",
+  "notes": "Image: \"SUBE BAJA\" yellow marking."
+ },
+ {
+  "id": "q0061",
+  "answer_index": 0,
+  "answer_text": "Calle Prioridad Peatón.",
+  "source": {
+   "doc": "manual",
+   "page": 26,
+   "quote": "la calzada y la acera se encuentran en un mismo nivel y están separadas mediante bolardos."
+  },
+  "confidence": "high",
+  "notes": "Characteristics of \"Calle prioridad peatón\" (verified against PDF layout); image shows same-level street with bolardos and 10 km/h sign."
+ },
+ {
+  "id": "q0062",
+  "answer_index": 0,
+  "answer_text": "Incrementar la seguridad de los peatones.",
+  "source": {
+   "doc": "manual",
+   "page": 28,
+   "quote": "en donde se amplían las veredas y se crean cruces más cortos, para que las personas sean más visibles en el tránsito."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0063",
+  "answer_index": 0,
+  "answer_text": "Intervención Peatonal.",
+  "source": {
+   "doc": "manual",
+   "page": 28,
+   "quote": "Intervenciones peatonales Características: son calles demarcadas con pintura reflectiva color arena"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0064",
+  "answer_index": 1,
+  "answer_text": "Reducir la velocidad y radio de giro de los vehículos.",
+  "source": {
+   "doc": "manual",
+   "page": 28,
+   "quote": "a reducir la velocidad y el radio de giro de los vehículos."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0065",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 27,
+   "quote": "es un sistema de señalética vertical informativa que orienta al peatón/a sobre distancias, tiempos estimados, dirección de destinos posibles"
+  },
+  "confidence": "high",
+  "notes": "Image: directional sign for pedestrians (direccionador peatonal)."
+ },
+ {
+  "id": "q0066",
+  "answer_index": 1,
+  "answer_text": "Falso.",
+  "source": {
+   "doc": "manual",
+   "page": 195,
+   "quote": "SENDA PEATONAL O SENDA PARA CRUCE DE CICLISTAS"
+  },
+  "confidence": "low",
+  "notes": "Image shows two rows of square blocks; the manual labels this pattern \"senda peatonal o senda para cruce de ciclistas\" (not exclusive to cyclists). OCR transcription of figure."
+ },
+ {
+  "id": "q0067",
+  "answer_index": 0,
+  "answer_text": "Advierte a los conductores sobre la existencia de un punto de cruce de ciclovía o bicisenda.",
+  "source": {
+   "doc": "manual",
+   "page": 36,
+   "quote": "Ante una intersección con una senda verde, la persona que conduce debe saber que está por atravesar una vía donde hay una bicisenda o una ciclovía."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0068",
+  "answer_index": 0,
+  "answer_text": "Que en esa intersección hay una ciclovía o bicisenda.",
+  "source": {
+   "doc": "manual",
+   "page": 36,
+   "quote": "Ante una intersección con una senda verde, la persona que conduce debe saber que está por atravesar una vía donde hay una bicisenda o una ciclovía."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0069",
+  "answer_index": 1,
+  "answer_text": "Opción B.",
+  "source": {
+   "doc": "manual",
+   "page": 36,
+   "quote": "Sector señalizado y acondicionado especialmente en veredas y espacios verdes para la circulación de bicicletas y monopatines eléctricos."
+  },
+  "confidence": "high",
+  "notes": "Image B: bike path in a park/green space; A: cyclist on sidewalk with no path; C: lane on calzada separated by bollards (ciclovía)."
+ },
+ {
+  "id": "q0070",
+  "answer_index": 0,
+  "answer_text": "Opción A.",
+  "source": {
+   "doc": "manual",
+   "page": 36,
+   "quote": "Sector de la calzada señalizado especialmente con una separación física o demarcación horizontal para la circulación exclusiva de bicicletas y monopatines eléctricos"
+  },
+  "confidence": "high",
+  "notes": "Image A: lane on calzada with yellow physical separators (ciclovía); B: path in a park (bicisenda); C: lane only bounded by a dashed white line, at most a ciclocarril (preferential, not exclusive, p.7)."
+ },
+ {
+  "id": "q0071",
+  "answer_index": 2,
+  "answer_text": "La bicisenda se encuentra sobre la vereda y la ciclovía sobre la calzada.",
+  "source": {
+   "doc": "manual",
+   "page": 36,
+   "quote": "Cuando no existe la posibilidad de construir una ciclovía sobre la calzada, se construye una bicisenda sobre la vereda"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0072",
+  "answer_index": 1,
+  "answer_text": "Sector de la calzada señalizado especialmente con una separación física o demarcación horizontal para la circulación exclusiva de ciclorodados (bicicletas) y dispositivos de movilidad personal.",
+  "source": {
+   "doc": "manual",
+   "page": 36,
+   "quote": "Sector de la calzada señalizado especialmente con una separación física o demarcación horizontal para la circulación exclusiva de bicicletas y monopatines eléctricos"
+  },
+  "confidence": "high",
+  "notes": "Option A matches the ciclocarril definition (p.7), option C the bicisenda."
+ },
+ {
+  "id": "q0073",
+  "answer_index": 2,
+  "answer_text": "Apagar el motor, colocar las balizas portátiles, mantener encendidas las luces de posición e intermitentes y llamar al número de asistencia.",
+  "source": {
+   "doc": "manual",
+   "page": 51,
+   "quote": "En un túnel, se deberá mantener encendidas las luces de posición junto con las balizas, apagar el motor"
+  },
+  "confidence": "high",
+  "notes": "Continues: \"...colocar las balizas portátiles y llamar al número de asistencia mecánica.\""
+ },
+ {
+  "id": "q0074",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 51,
+   "quote": "encender las balizas vehiculares y señalizar la zona para que no se produzcan nuevos incidentes viales"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0075",
+  "answer_index": 2,
+  "answer_text": "Se deben encender las balizas y, en lo posible, colocar balizas portátiles del lado de donde provienen los vehículos a una distancia adecuada del vehículo.",
+  "source": {
+   "doc": "manual",
+   "page": 51,
+   "quote": "En una arteria de sentido único o en el carril derecho de una vía con doble sentido, las balizas portátiles se deberán colocar del lado de donde provienen los vehículos."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0076",
+  "answer_index": 2,
+  "answer_text": "Permanecer dentro del vehículo con el cinturón de seguridad abrochado, encender las balizas y llamar al número de emergencia de la Autopista.",
+  "source": {
+   "doc": "guia",
+   "page": 8,
+   "quote": "Si el vehículo queda detenido en los carriles centrales o izquierdos, te recomendamos no descender del vehículo"
+  },
+  "confidence": "high",
+  "notes": "Image: traffic comes toward camera; highlighted lanes are central/left lanes. Also manual p.52."
+ },
+ {
+  "id": "q0077",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, la A y la B, son correctas.",
+  "source": {
+   "doc": "guia",
+   "page": 8,
+   "quote": "descendé del vehículo usando un chaleco reflectante, colocá las balizas portátiles y ponete a resguardo detrás de una defensa si las hubiere"
+  },
+  "confidence": "high",
+  "notes": "Image: highlighted lane is the right lane (traffic toward camera). Manual p.52 \"CARRIL DERECHO\" lists both A and B actions."
+ },
+ {
+  "id": "q0078",
+  "answer_index": 1,
+  "answer_text": "Falso.",
+  "source": {
+   "doc": "manual",
+   "page": 54,
+   "quote": "es obligatorio presentarse a declarar en la fiscalía o juzgado correspondiente en caso de ser convocado como testigo"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0079",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 45,
+   "quote": "si se deja a alguna persona herida puede ser juzgada por el delito de abandono de persona"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0080",
+  "answer_index": 2,
+  "answer_text": "72 horas.",
+  "source": {
+   "doc": "guia",
+   "page": 7,
+   "quote": "Llamá a tu compañía aseguradora para informar sobre el siniestro (dentro de las 72 hs)."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0081",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "guia",
+   "page": 10,
+   "quote": "La Policía que acuda al lugar se encargará de preservar la escena del hecho"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0082",
+  "answer_index": 0,
+  "answer_text": "Detenerse inmediatamente y permanecer en el lugar del hecho.",
+  "source": {
+   "doc": "guia",
+   "page": 7,
+   "quote": "Detenete inmediatamente y permanecé en el lugar del hecho."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0083",
+  "answer_index": 1,
+  "answer_text": "Proteger - Alertar - Socorrer.",
+  "source": {
+   "doc": "manual",
+   "page": 51,
+   "quote": "Destacamos brevemente los tres pasos a seguir: Proteger-Alertar-Socorrer."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0084",
+  "answer_index": 2,
+  "answer_text": "107 y 911.",
+  "source": {
+   "doc": "manual",
+   "page": 52,
+   "quote": "llamar inmediatamente al servicio de Emergencias Médicas 107 y luego al 911"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0085",
+  "answer_index": 0,
+  "answer_text": "Lugar del hecho, características del incidente, cantidad y estado de las víctimas.",
+  "source": {
+   "doc": "manual",
+   "page": 52,
+   "quote": "Características del incidente (choque frontal, vuelco, incendio, etc.)."
+  },
+  "confidence": "high",
+  "notes": "Same list: lugar del hecho; características; cantidad y estado de las víctimas."
+ },
+ {
+  "id": "q0087",
+  "answer_index": 0,
+  "answer_text": "El que firmó la autorización para obtener la licencia.",
+  "source": {
+   "doc": "manual",
+   "page": 45,
+   "quote": "En el caso de las personas menores a 18 años, se transfiere a la persona que firma la autorización al momento de solicitar la licencia"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0088",
+  "answer_index": 1,
+  "answer_text": "La existencia de un daño real, que afecte a algún particular, provocado como consecuencia del incidente.",
+  "source": {
+   "doc": "manual",
+   "page": 45,
+   "quote": "es determinante la existencia de un daño real que afecte a un particular como consecuencia de un incidente"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0089",
+  "answer_index": 0,
+  "answer_text": "No, porque la responsabilidad penal es intransferible.",
+  "source": {
+   "doc": "manual",
+   "page": 45,
+   "quote": "por lo tanto, esta responsabilidad es intransferible"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0090",
+  "answer_index": 2,
+  "answer_text": "Que ha actuado no conforme a las exigencias de la Ley.",
+  "source": {
+   "doc": "manual",
+   "page": 45,
+   "quote": "Negligencia: actuar con descuido u omitir actuar en el cumplimiento de una obligación legal."
+  },
+  "confidence": "high",
+  "notes": "A = impericia, B = imprudencia."
+ },
+ {
+  "id": "q0091",
+  "answer_index": 1,
+  "answer_text": "Ante la oficina de la Dirección General de Administración de Infracciones que corresponda.",
+  "source": {
+   "doc": "manual",
+   "page": 44,
+   "quote": "la misma debe resolverse ante la oficina de la Dirección General de Administración de Infracciones que corresponda"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0092",
+  "answer_index": 2,
+  "answer_text": "No está permitido conducir con la licencia vencida, excepto que el vencimiento fuese un día inhábil, en cuyo caso se traslada al día hábil siguiente.",
+  "source": {
+   "doc": "manual",
+   "page": 46,
+   "quote": "No está permitido conducir sin licencia ni hacerlo con una vencida, excepto que su vencimiento fuese un día inhábil, en cuyo caso se traslada al día hábil siguiente."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0093",
+  "answer_index": 1,
+  "answer_text": "Sólo en los casos que la normativa vigente así lo indique.",
+  "source": {
+   "doc": "manual",
+   "page": 46,
+   "quote": "La normativa vigente indica que conducir con la licencia vencida es motivo de retención por parte de un/a agente de tránsito"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0094",
+  "answer_index": 2,
+  "answer_text": "No debe superar el año desde su vencimiento.",
+  "source": {
+   "doc": "manual",
+   "page": 46,
+   "quote": "se puede realizar la renovación si el vencimiento no superó el año"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0095",
+  "answer_index": 2,
+  "answer_text": "2 años, independientemente a la edad.",
+  "source": {
+   "doc": "manual",
+   "page": 47,
+   "quote": "durante los dos años en que mantienen la condición de principiante"
+  },
+  "confidence": "high",
+  "notes": "Condition applies to anyone obtaining a license for the first time; no age condition in the manual."
+ },
+ {
+  "id": "q0096",
+  "answer_index": 1,
+  "answer_text": "Sólo el titular.",
+  "source": {
+   "doc": "manual",
+   "page": 48,
+   "quote": "en el caso de que estuviese vencida, sólo su titular podrá conducir el vehículo"
+  },
+  "confidence": "high",
+  "notes": "Image: cédula del automotor dated 6 NOV 2013 (vigencia 1 año, so vencida)."
+ },
+ {
+  "id": "q0097",
+  "answer_index": 1,
+  "answer_text": "La cantidad que solicite el titular del vehículo.",
+  "source": {
+   "doc": "manual",
+   "page": 48,
+   "quote": "quien sea titular del vehículo puede tramitar la cantidad de “cédulas para autorizados a conducir” que desee"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0098",
+  "answer_index": 2,
+  "answer_text": "En ningún caso.",
+  "source": {
+   "doc": "manual",
+   "page": 48,
+   "quote": "Tampoco se puede conducir un vehículo con una “cédula para autorizados a conducir” a nombre de otra persona."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0099",
+  "answer_index": 1,
+  "answer_text": "Falso.",
+  "source": {
+   "doc": "manual",
+   "page": 48,
+   "quote": "es obligatorio circular con el certificado del seguro de responsabilidad civil, independientemente de la vía por la cual se circule"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0100",
+  "answer_index": 1,
+  "answer_text": "Eventuales daños causados a terceros transportados o no.",
+  "source": {
+   "doc": "manual",
+   "page": 48,
+   "quote": "cubra, como mínimo, eventuales daños causados a terceras personas, sean o no transportadas"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0101",
+  "answer_index": 2,
+  "answer_text": "No, ya que debe estar colocada en el lugar y de forma reglamentaria.",
+  "source": {
+   "doc": "manual",
+   "page": 50,
+   "quote": "colocadas en el lugar correspondiente y de forma reglamentaria, no pudiendo ser modificadas"
+  },
+  "confidence": "high",
+  "notes": "Image: plate placed loose inside the windshield."
+ },
+ {
+  "id": "q0102",
+  "answer_index": 1,
+  "answer_text": "Se la debe solicitar en el Registro Nacional de la Propiedad del Automotor que corresponde al vehículo.",
+  "source": {
+   "doc": "manual",
+   "page": 50,
+   "quote": "deberán ser solicitadas en el Registro Nacional de la Propiedad del Automotor que corresponde al vehículo"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0103",
+  "answer_index": 1,
+  "answer_text": "No, deben estar colocadas en el lugar y de forma reglamentaria.",
+  "source": {
+   "doc": "manual",
+   "page": 50,
+   "quote": "colocadas en el lugar correspondiente y de forma reglamentaria, no pudiendo ser modificadas"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0104",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, la A y la B, son correctas.",
+  "source": {
+   "doc": "manual",
+   "page": 48,
+   "quote": "con el objetivo de garantizar el cumplimiento de las normas de seguridad vial, reducir la contaminación y mejorar la calidad del medio ambiente"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0105",
+  "answer_index": 1,
+  "answer_text": "Opción B.",
+  "source": {
+   "doc": "manual",
+   "page": 48,
+   "quote": "está directamente vinculada con la prevención y la reducción de siniestros viales"
+  },
+  "confidence": "high",
+  "notes": "Image A = RVA \"Autopartes grabadas\" sticker (anti-theft purpose, p.50); B = VTV oblea."
+ },
+ {
+  "id": "q0107",
+  "answer_index": 2,
+  "answer_text": "Si se realiza dentro de los 60 días hábiles de efectuada la verificación.",
+  "source": {
+   "doc": "manual",
+   "page": 50,
+   "quote": "la reverificación será sin cargo dentro de los 60 días hábiles"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0108",
+  "answer_index": 2,
+  "answer_text": "El número 3.",
+  "source": {
+   "doc": "manual",
+   "page": 49,
+   "quote": "El último número de la patente es el mes del año que corresponde realizar el trámite."
+  },
+  "confidence": "high",
+  "notes": "Plate AB 123 CD: last number is 3. OCR transcription."
+ },
+ {
+  "id": "q0109",
+  "answer_index": 2,
+  "answer_text": "Marzo.",
+  "source": {
+   "doc": "manual",
+   "page": 49,
+   "quote": "El último número de la patente es el mes del año que corresponde realizar el trámite."
+  },
+  "confidence": "high",
+  "notes": "Plate AB 123 CD: last number 3 -> \"3: Marzo\" (same page, OCR)."
+ },
+ {
+  "id": "q0110",
+  "answer_index": 1,
+  "answer_text": "Julio.",
+  "source": {
+   "doc": "manual",
+   "page": 49,
+   "quote": "El último número de la patente es el mes del año que corresponde realizar el trámite."
+  },
+  "confidence": "high",
+  "notes": "Plate NHN 737: last number 7 -> \"7: Julio\" (same page, OCR)."
+ },
+ {
+  "id": "q0111",
+  "answer_index": 1,
+  "answer_text": "20 puntos.",
+  "source": {
+   "doc": "manual",
+   "page": 55,
+   "quote": "(20 puntos al obtenerla por primera vez)"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0112",
+  "answer_index": 0,
+  "answer_text": "En la asignación de un puntaje para cada conductor, al que se le irá restando puntos por infracciones cometidas.",
+  "source": {
+   "doc": "manual",
+   "page": 55,
+   "quote": "consiste en la asignación de un puntaje a cada persona con licencia"
+  },
+  "confidence": "high",
+  "notes": "\"...base sobre la cual se realice un descuento de puntos de acuerdo al tipo de infracción cometida\"."
+ },
+ {
+  "id": "q0113",
+  "answer_index": 0,
+  "answer_text": "Las drogas ilegales y algunas legales (como el alcohol y algunos medicamentos).",
+  "source": {
+   "doc": "manual",
+   "page": 90,
+   "quote": "No sólo se trata del consumo de drogas ilegales sino también de las legales, como el alcohol y algunos medicamentos."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0114",
+  "answer_index": 0,
+  "answer_text": "Se pone en grave riesgo a sí mismo y a todos los que lo rodean.",
+  "source": {
+   "doc": "manual",
+   "page": 90,
+   "quote": "se ponen en riesgo, no sólo a sí mismas sino también a las personas que las rodean"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0115",
+  "answer_index": 1,
+  "answer_text": "Todos los medicamentos con efectos sedantes.",
+  "source": {
+   "doc": "manual",
+   "page": 90,
+   "quote": "Ejemplos de ello son los fármacos de prescripción con efectos sedantes"
+  },
+  "confidence": "high",
+  "notes": "Manual names sedative drugs as the example of medications that impair driving; nothing says all OTC drugs do."
+ },
+ {
+  "id": "q0116",
+  "answer_index": 2,
+  "answer_text": "Depende del tipo de medicamento.",
+  "source": {
+   "doc": "manual",
+   "page": 90,
+   "quote": "Cierto tipo de medicamentos pueden afectar negativamente la capacidad de conducir."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0117",
+  "answer_index": 1,
+  "answer_text": "Falso.",
+  "source": {
+   "doc": "manual",
+   "page": 90,
+   "quote": "No sólo se trata del consumo de drogas ilegales sino también de las legales, como el alcohol y algunos medicamentos."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0118",
+  "answer_index": 0,
+  "answer_text": "Sí.",
+  "source": {
+   "doc": "manual",
+   "page": 91,
+   "quote": "Disminución de la visión periférica."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0119",
+  "answer_index": 1,
+  "answer_text": "Continúa subiendo durante 1 hora y luego comienza a descender paulatinamente.",
+  "source": {
+   "doc": "manual",
+   "page": 92,
+   "quote": "la concentración continúa subiendo durante la primera hora y luego comienza a descender paulatinamente"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0120",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 91,
+   "quote": "Reducción de la capacidad de reacción y aumento del tiempo necesario para responder ante un estímulo."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0121",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, la A y la B, son correctas.",
+  "source": {
+   "doc": "manual",
+   "page": 92,
+   "quote": "conducir al día siguiente de una noche de consumo excesivo de alcohol también es riesgoso, porque sus efectos no terminan con la ingesta, sino que se extienden hasta haber eliminado todo rastro del organismo"
+  },
+  "confidence": "high",
+  "notes": "B is on p.93: \"conducir con resaca es equiparable a conducir en estado de alcoholización\"."
+ },
+ {
+  "id": "q0122",
+  "answer_index": 2,
+  "answer_text": "Sí, puede afectar la coordinación, la atención y el tiempo de reacción.",
+  "source": {
+   "doc": "manual",
+   "page": 93,
+   "quote": "alteraciones en la coordinación, la atención y en el tiempo de reacción"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0123",
+  "answer_index": 0,
+  "answer_text": "Sí, es peligroso porque tiene efectos en el organismo.",
+  "source": {
+   "doc": "manual",
+   "page": 93,
+   "quote": "Conducir en este estado es peligroso porque también tiene efectos en el organismo"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0124",
+  "answer_index": 0,
+  "answer_text": "Sancionar la falta administrativa y contravencional, retener la licencia de conducir y remitir el vehículo.",
+  "source": {
+   "doc": "manual",
+   "page": 92,
+   "quote": "Alcoholemia positiva • Sancionar la falta administrativa y contraven- cional si la hubiese. • Retener la licencia de conducir. • Remitir el vehículo"
+  },
+  "confidence": "high",
+  "notes": "Image: breathalyzer shows 0.60 g/L, above the 0.5 g/l limit for particulares (p.91)."
+ },
+ {
+  "id": "q0125",
+  "answer_index": 2,
+  "answer_text": "Sí, la misma se toma como una presunción de alcoholemia positiva.",
+  "source": {
+   "doc": "manual",
+   "page": 92,
+   "quote": "ya que se presume el estado de alcoholemia positiva"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0126",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, la A y la B, son correctas.",
+  "source": {
+   "doc": "manual",
+   "page": 92,
+   "quote": "La autoridad de control deberá prohibirle continuar conduciendo y ordenará la remoción del vehículo, ya que se presume el estado de alcoholemia positiva."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0127",
+  "answer_index": 0,
+  "answer_text": "2 años.",
+  "source": {
+   "doc": "manual",
+   "page": 47,
+   "quote": "No podrán circular con más de 0,0 gramos de alcohol por litro de sangre durante los dos años en que mantienen la condición de principiante."
+  },
+  "confidence": "high",
+  "notes": "Image: \"P\" principiante sign on rear window."
+ },
+ {
+  "id": "q0128",
+  "answer_index": 1,
+  "answer_text": "0,0 gramos de alcohol por litro de sangre.",
+  "source": {
+   "doc": "manual",
+   "page": 47,
+   "quote": "No podrán circular con más de 0,0 gramos de alcohol por litro de sangre durante los dos años en que mantienen la condición de principiante."
+  },
+  "confidence": "high",
+  "notes": "Image: \"P\" principiante sign on rear window."
+ },
+ {
+  "id": "q0129",
+  "answer_index": 0,
+  "answer_text": "0,5 gramos de alcohol por litro de sangre.",
+  "source": {
+   "doc": "manual",
+   "page": 91,
+   "quote": "Está prohibido conducir cualquier tipo de vehículo con más de 0,5 gramos de alcohol por litro de sangre."
+  },
+  "confidence": "high",
+  "notes": "Image: ordinary private car, no P sign; PARTICULAR 0.50 g/l."
+ },
+ {
+  "id": "q0130",
+  "answer_index": 0,
+  "answer_text": "Cada 2 horas aproximadamente.",
+  "source": {
+   "doc": "manual",
+   "page": 94,
+   "quote": "Interrumpir el viaje cada 200 kilometros o cada dos horas"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0131",
+  "answer_index": 0,
+  "answer_text": "Aproximadamente 8 horas.",
+  "source": {
+   "doc": "manual",
+   "page": 94,
+   "quote": "Al emprender un viaje largo dormir aproximadamente 8 horas la noche anterior."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0132",
+  "answer_index": 0,
+  "answer_text": "Sí, ya que ambas condiciones aumentan el tiempo de reacción.",
+  "source": {
+   "doc": "manual",
+   "page": 94,
+   "quote": "Estar 17 horas despierto/a provoca tener el mismo nivel de reacción que una persona con un nivel de alcohol en sangre mayor al permitido por ley"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0133",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, la A y la B, son correctas.",
+  "source": {
+   "doc": "manual",
+   "page": 93,
+   "quote": "el cansancio puede verse inducido por ingerir bebidas alcohólicas y comidas abundantes"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0134",
+  "answer_index": 1,
+  "answer_text": "La visión borrosa y el aumento del número y duración de parpadeos.",
+  "source": {
+   "doc": "manual",
+   "page": 94,
+   "quote": "Sensación de ojos pesados (aumento del número y la duración de los parpadeos)."
+  },
+  "confidence": "high",
+  "notes": "Also \"Visión borrosa.\" in the same list."
+ },
+ {
+  "id": "q0135",
+  "answer_index": 0,
+  "answer_text": "Sí, por la falta de experiencia en la conducción.",
+  "source": {
+   "doc": "manual",
+   "page": 94,
+   "quote": "las principiantes (por la exigencia que demanda esta tarea, a causa de su falta de experiencia)"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0136",
+  "answer_index": 0,
+  "answer_text": "Porque reduce la capacidad de reacción y aumenta el tiempo necesario para responder ante un estímulo.",
+  "source": {
+   "doc": "manual",
+   "page": 94,
+   "quote": "se reduce la capacidad de reacción y aumenta el tiempo necesario para responder ante un estímulo"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0137",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, la A y la B, son correctas.",
+  "source": {
+   "doc": "manual",
+   "page": 93,
+   "quote": "Predispone a tomar malas decisiones a causa de las alteraciones en el estado de ánimo"
+  },
+  "confidence": "high",
+  "notes": "Same list: reduces reaction capacity and \"Reduce el estado de alerta\"."
+ },
+ {
+  "id": "q0138",
+  "answer_index": 2,
+  "answer_text": "Mantenga bien ventilado el interior del vehículo.",
+  "source": {
+   "doc": "manual",
+   "page": 94,
+   "quote": "Tener buena ventilación en el interior del vehículo."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0139",
+  "answer_index": 1,
+  "answer_text": "Sí, puede entorpecer su capacidad de atención al contexto, ya que las discusiones generan un estado de estrés.",
+  "source": {
+   "doc": "manual",
+   "page": 95,
+   "quote": "Prestar atención al contexto y dejar de lado las preocupaciones y discusiones al momento de conducir ya que provocan mayor tensión y generan un alto riesgo en la seguridad vial."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0140",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, A y B, son correctas.",
+  "source": {
+   "doc": "manual",
+   "page": 94,
+   "quote": "se haga de manera más temeraria y menos segura"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0141",
+  "answer_index": 1,
+  "answer_text": "Falso.",
+  "source": {
+   "doc": "manual",
+   "page": 94,
+   "quote": "esta actividad genera estrés por sí misma y, a su vez, ésto provocará que se haga de manera más temeraria y menos segura"
+  },
+  "confidence": "low",
+  "notes": "Stress is listed among factors that \"impiden o disminuyen el buen ejercicio de conducir\" (p.90). Awkward wording (\"no necesariamente puede\"); same page also calls stress a necessary response that only harms \"en exceso\"."
+ },
+ {
+  "id": "q0142",
+  "answer_index": 0,
+  "answer_text": "Aproximadamente 1 segundo.",
+  "source": {
+   "doc": "manual",
+   "page": 70,
+   "quote": "siendo el promedio de 1 segundo aproximadamente"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0143",
+  "answer_index": 1,
+  "answer_text": "Sí, ya que a pesar de estar detenido, está en la vía de circulación y su atención no está dirigida al contexto.",
+  "source": {
+   "doc": "manual",
+   "page": 96,
+   "quote": "Está prohibido ya que disminuye la capacidad de atención y reacción"
+  },
+  "confidence": "high",
+  "notes": "Image: car stopped in a traffic lane. Manual says to stop in a permitted place with balizas to take an urgent call."
+ },
+ {
+  "id": "q0144",
+  "answer_index": 2,
+  "answer_text": "Ambos sistemas son riesgosos.",
+  "source": {
+   "doc": "manual",
+   "page": 96,
+   "quote": "El uso de altavoz o auriculares también es considerado riesgoso"
+  },
+  "confidence": "high",
+  "notes": "Image A: earphone; B: hands-free."
+ },
+ {
+  "id": "q0145",
+  "answer_index": 2,
+  "answer_text": "Sí, porque interfiere en su atención al contexto.",
+  "source": {
+   "doc": "manual",
+   "page": 96,
+   "quote": "El uso de altavoz o auriculares también es considerado riesgoso, ya que, aunque no se usen las manos, hablar por teléfono implica un ejercicio de representación mental"
+  },
+  "confidence": "high",
+  "notes": "Image: driver with earphone."
+ },
+ {
+  "id": "q0146",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, la A y la B, son correctas.",
+  "source": {
+   "doc": "manual",
+   "page": 96,
+   "quote": "disminuye la capacidad de atención y reacción, aumentando el tiempo de respuesta ante un estímulo y limitando el sentido de audición y/o vista. Además, se debe conducir con ambas manos en el volante."
+  },
+  "confidence": "high",
+  "notes": "Image: driver holding and typing on a phone."
+ },
+ {
+  "id": "q0147",
+  "answer_index": 1,
+  "answer_text": "No, porque la prohibición del uso de telefonía celular alcanza sólo al conductor del vehículo.",
+  "source": {
+   "doc": "manual",
+   "page": 96,
+   "quote": "Dejar que la persona que acompaña atienda el llamado"
+  },
+  "confidence": "high",
+  "notes": "Image: front passenger using a phone. Manual recommends the companion handle calls; the ban targets the driver."
+ },
+ {
+  "id": "q0148",
+  "answer_index": 0,
+  "answer_text": "Colocar balizas y detenerse en un lugar donde esté permitido.",
+  "source": {
+   "doc": "manual",
+   "page": 96,
+   "quote": "se deberá colocar las balizas y detenerse en un lugar permitido para no generar riesgos"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0149",
+  "answer_index": 0,
+  "answer_text": "Sí, porque es considerado un factor de distracción.",
+  "source": {
+   "doc": "manual",
+   "page": 95,
+   "quote": "Comer, beber, tomar mate y/o fumar: Son tareas que demandan un cierto nivel de atención"
+  },
+  "confidence": "high",
+  "notes": "Image: taxi driver with hand out the window holding a cigarette."
+ },
+ {
+  "id": "q0150",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 95,
+   "quote": "Comer, beber, tomar mate y/o fumar: Son tareas que demandan un cierto nivel de atención"
+  },
+  "confidence": "high",
+  "notes": "Image: driver smoking."
+ },
+ {
+  "id": "q0151",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 95,
+   "quote": "Comer, beber, tomar mate y/o fumar: Son tareas que demandan un cierto nivel de atención"
+  },
+  "confidence": "high",
+  "notes": "Image: driver drinking mate."
+ },
+ {
+  "id": "q0152",
+  "answer_index": 0,
+  "answer_text": "Las opciones A, B y C.",
+  "source": {
+   "doc": "manual",
+   "page": 95,
+   "quote": "Comer, beber, tomar mate y/o fumar: Son tareas que demandan un cierto nivel de atención"
+  },
+  "confidence": "high",
+  "notes": "Images: A smoking, B mate, C eating."
+ },
+ {
+  "id": "q0153",
+  "answer_index": 1,
+  "answer_text": "Indicaciones de la autoridad competente; Señalización; Normas legales de carácter general.",
+  "source": {
+   "doc": "manual",
+   "page": 58,
+   "quote": "1°: SEÑALES U ÓRDENES DE LA AUTORIDAD DE CONTROL 2°: SEÑALES TRANSITORIAS 3°: SEMÁFOROS 4°: SEÑAL VERTICAL Y DEMARCACIÓN HORIZONTAL 5°: NORMAS LEGALES DE CARÁCTER GENERAL"
+  },
+  "confidence": "high",
+  "notes": "OCR transcription of the priority figure."
+ },
+ {
+  "id": "q0154",
+  "answer_index": 2,
+  "answer_text": "La opción C.",
+  "source": {
+   "doc": "manual",
+   "page": 58,
+   "quote": "Sus indicaciones u órdenes se encuentran por encima de cualquier norma o señalización."
+  },
+  "confidence": "high",
+  "notes": "Image: A semáforo, B PARE, C traffic agent."
+ },
+ {
+  "id": "q0155",
+  "answer_index": 1,
+  "answer_text": "Detenerse y esperar a la indicación del agente de tránsito para avanzar.",
+  "source": {
+   "doc": "manual",
+   "page": 58,
+   "quote": "Sus indicaciones u órdenes se encuentran por encima de cualquier norma o señalización."
+  },
+  "confidence": "high",
+  "notes": "Image: traffic agent in the intersection with raised arm."
+ },
+ {
+  "id": "q0157",
+  "answer_index": 1,
+  "answer_text": "Falso.",
+  "source": {
+   "doc": "manual",
+   "page": 58,
+   "quote": "Al circular por la vía pública, las personas que conducen deben cumplir con las indicaciones de los y las Agentes de Tránsito"
+  },
+  "confidence": "low",
+  "notes": "Indirect: agents' orders (incl. \"Detenerse\" signal) must be obeyed and rank above any rule; manual never conditions this on police presence, but does not state the rule explicitly."
+ },
+ {
+  "id": "q0158",
+  "answer_index": 0,
+  "answer_text": "Sí, porque al ser personal de obra está autorizado a regular el paso de vehículos en el tramo donde están trabajando.",
+  "source": {
+   "doc": "manual",
+   "page": 58,
+   "quote": "el personal autorizado de obra en el tramo donde estén trabajando"
+  },
+  "confidence": "high",
+  "notes": "Image: road-works worker next to a work barrier."
+ },
+ {
+  "id": "q0159",
+  "answer_index": 0,
+  "answer_text": "Avanzar porque el personal ferroviario está autorizado a regular el paso de vehículos.",
+  "source": {
+   "doc": "manual",
+   "page": 58,
+   "quote": "el personal autorizado ferroviario en la zona correspondiente"
+  },
+  "confidence": "high",
+  "notes": "Image: level crossing with barriers down; authority orders rank above any signal."
+ },
+ {
+  "id": "q0160",
+  "answer_index": 2,
+  "answer_text": "La prohibición de sobrepasar la línea imaginaria que las une.",
+  "source": {
+   "doc": "manual",
+   "page": 59,
+   "quote": "Éstos últimos les indican a quienes conducen que está prohibido sobrepasar la línea imaginaria que los une."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0161",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 59,
+   "quote": "Indican la ejecución de trabajos de construcción y mantenimiento en la vía, o en zonas próximas."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0162",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 58,
+   "quote": "2°: SEÑALES TRANSITORIAS 3°: SEMÁFOROS"
+  },
+  "confidence": "high",
+  "notes": "Also p.59: transitorias \"Tienen prioridad sobre la señalización habitual de la vía\"."
+ },
+ {
+  "id": "q0163",
+  "answer_index": 1,
+  "answer_text": "Transitoria.",
+  "source": {
+   "doc": "manual",
+   "page": 61,
+   "quote": "Suelen ser un rombo o rectángulo de color naranja con símbolo o leyenda en negro."
+  },
+  "confidence": "high",
+  "notes": "Image: orange rhombus with two workers."
+ },
+ {
+  "id": "q0215",
+  "answer_index": 2,
+  "answer_text": "Los vehículos B y C.",
+  "source": {
+   "doc": "manual",
+   "page": 60,
+   "quote": "DOBLE LÍNEA CONTINUA: Se encuentra prohibido el sobrepaso para ambos sentidos de circulación."
+  },
+  "confidence": "high",
+  "notes": "Image: A drives in our direction on the left of a double continuous yellow line (overtaking); B in its lane; C is oncoming in its own lane."
+ },
+ {
+  "id": "q0216",
+  "answer_index": 1,
+  "answer_text": "El vehículo B.",
+  "source": {
+   "doc": "manual",
+   "page": 34,
+   "quote": "Asegurarse de que la zona del carril que se va a ocupar esté libre y que no se acerque ningún vehículo por detrás."
+  },
+  "confidence": "low",
+  "notes": "Manual has no explicit lane-change priority rule; only that the lane to be occupied must be free (here stated for overtaking cyclists; similar p.76, p.110)."
+ },
+ {
+  "id": "q0217",
+  "answer_index": 0,
+  "answer_text": "El vehículo que circula por el carril que se pretende ocupar.",
+  "source": {
+   "doc": "manual",
+   "page": 34,
+   "quote": "Asegurarse de que la zona del carril que se va a ocupar esté libre y que no se acerque ningún vehículo por detrás."
+  },
+  "confidence": "low",
+  "notes": "No explicit lane-change priority rule in the manual; inferred from requirement that the target lane be free."
+ },
+ {
+  "id": "q0218",
+  "answer_index": 1,
+  "answer_text": "Incorporarse al carril derecho, si éste se encuentra libre, de forma gradual y sin obstaculizar la fluidez de tránsito.",
+  "source": {
+   "doc": "manual",
+   "page": 76,
+   "quote": "hay que incorporarse al carril derecho si estuviese libre, de forma gradual y sin obstaculizar la fluidez del tránsito."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0219",
+  "answer_index": 1,
+  "answer_text": "Sólo el carril señalado como A.",
+  "source": {
+   "doc": "manual",
+   "page": 78,
+   "quote": "Carril izquierdo o de sobrepaso: debe quedar libre para ser utilizado sólo para sobrepasos."
+  },
+  "confidence": "high",
+  "notes": "Image: traffic moving away; A is the leftmost lane next to the median."
+ },
+ {
+  "id": "q0220",
+  "answer_index": 1,
+  "answer_text": "Falso.",
+  "source": {
+   "doc": "manual",
+   "page": 78,
+   "quote": "pudiendo abandonarlos sólo para sobrepasos"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0221",
+  "answer_index": 1,
+  "answer_text": "Reducir la velocidad para facilitarle el retorno al carril.",
+  "source": {
+   "doc": "manual",
+   "page": 76,
+   "quote": "No se debe ocupar la plaza de circulación de quien está haciendo un sobrepaso hasta que complete su maniobra, ya que podría necesitar volver a su posición."
+  },
+  "confidence": "high",
+  "notes": "Also p.77: the overtaken vehicle should \"eventualmente reducir su velocidad\"."
+ },
+ {
+  "id": "q0222",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 60,
+   "quote": "DOBLE LÍNEA CONTINUA: Se encuentra prohibido el sobrepaso para ambos sentidos de circulación."
+  },
+  "confidence": "high",
+  "notes": "Image: curve with double continuous yellow line."
+ },
+ {
+  "id": "q0223",
+  "answer_index": 1,
+  "answer_text": "Circular por la derecha de la calzada y mantenerse. En el caso de ser necesario, reducir la velocidad.",
+  "source": {
+   "doc": "manual",
+   "page": 77,
+   "quote": "circular por la derecha de la calzada y mantenerse, y eventualmente reducir su velocidad"
+  },
+  "confidence": "high",
+  "notes": "Banquina cannot be used (p.60, p.78)."
+ },
+ {
+  "id": "q0224",
+  "answer_index": 1,
+  "answer_text": "No, está prohibido por normativa.",
+  "source": {
+   "doc": "manual",
+   "page": 76,
+   "quote": "ni estando próximo a una encrucijada, curva, puente, túnel, paso a nivel o lugar peligroso"
+  },
+  "confidence": "high",
+  "notes": "Image: underpass/tunnel entrance."
+ },
+ {
+  "id": "q0225",
+  "answer_index": 2,
+  "answer_text": "El que circula más próximo al vehículo que se desea sobrepasar.",
+  "source": {
+   "doc": "manual",
+   "page": 77,
+   "quote": "la prioridad para adelantarse corresponde al que circula inmediatamente detrás del primero"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0226",
+  "answer_index": 1,
+  "answer_text": "Sobrepasar la línea de otro vehículo en circulación, cambiando de carril.",
+  "source": {
+   "doc": "manual",
+   "page": 10,
+   "quote": "Maniobra consistente en sobrepasar la línea de otro vehículo en circulación cambiando de carril."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0227",
+  "answer_index": 0,
+  "answer_text": "Que los peatones, ocultos por el colectivo, puedan cruzar por delante o por detrás de éste.",
+  "source": {
+   "doc": "manual",
+   "page": 66,
+   "quote": "algunas personas pudieron haber quedado ocultas tras él y éstas podrían intentar cruzar por delante o detrás del mismo"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0228",
+  "answer_index": 2,
+  "answer_text": "El vehículo C.",
+  "source": {
+   "doc": "manual",
+   "page": 77,
+   "quote": "la prioridad para adelantarse corresponde al que circula inmediatamente detrás del primero"
+  },
+  "confidence": "high",
+  "notes": "Image: column truck <- C <- B <- A; C is immediately behind the truck."
+ },
+ {
+  "id": "q0229",
+  "answer_index": 0,
+  "answer_text": "Sobrepasarlo por la derecha de manera segura, colocando luz de giro y observando por los espejos retrovisores.",
+  "source": {
+   "doc": "manual",
+   "page": 76,
+   "quote": "Cuando el vehículo que precede indica con claridad la intención de girar o detenerse a la izquierda."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0230",
+  "answer_index": 0,
+  "answer_text": "Sí, porque ordena la circulación de carriles e indica que se puede sobrepasar a otro vehículo.",
+  "source": {
+   "doc": "manual",
+   "page": 60,
+   "quote": "LÍNEA DISCONTINUA: Está permitido el sobrepaso para ambos sentidos de circulación."
+  },
+  "confidence": "high",
+  "notes": "Image: single white dashed line."
+ },
+ {
+  "id": "q0231",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, A y B, son correctas.",
+  "source": {
+   "doc": "manual",
+   "page": 76,
+   "quote": "No realizar la maniobra en sectores con delimitación de carriles de trazo continuo , ni estando próximo a una encrucijada, curva, puente, túnel, paso a nivel o lugar peligroso."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0232",
+  "answer_index": 1,
+  "answer_text": "No, ya que está prohibido por normativa.",
+  "source": {
+   "doc": "manual",
+   "page": 76,
+   "quote": "ni estando próximo a una encrucijada, curva, puente, túnel, paso a nivel o lugar peligroso"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0233",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, A y B, son correctas.",
+  "source": {
+   "doc": "manual",
+   "page": 76,
+   "quote": "Asegurarse previamente de que ningún otro vehículo esté intentando sobrepasarlo y que el espacio a la izquierda sea amplio, esté libre"
+  },
+  "confidence": "low",
+  "notes": "B is explicit. A is partly indirect: oncoming lane must be free (same sentence); \"luces intermitentes\" of the preceding vehicle only indirectly via p.77 (left turn signal = do not overtake)."
+ },
+ {
+  "id": "q0234",
+  "answer_index": 1,
+  "answer_text": "No, está prohibido por normativa.",
+  "source": {
+   "doc": "manual",
+   "page": 76,
+   "quote": "ni estando próximo a una encrucijada, curva, puente, túnel, paso a nivel o lugar peligroso"
+  },
+  "confidence": "high",
+  "notes": "Image: curved bridge."
+ },
+ {
+  "id": "q0235",
+  "answer_index": 0,
+  "answer_text": "Se debe respetar lo que rige con respecto a la línea más próxima; si es continua no traspasarla y si es discontinua está permitido hacerlo.",
+  "source": {
+   "doc": "manual",
+   "page": 60,
+   "quote": "DOBLE LÍNEA MIXTA: Del lado de la línea discontinua está permitido el sobrepaso. Del sector con línea continua está prohibido."
+  },
+  "confidence": "high",
+  "notes": "Image: yellow continuous + white dashed line."
+ },
+ {
+  "id": "q0236",
+  "answer_index": 1,
+  "answer_text": "Divide sentidos opuestos de circulación e indica que está prohibido traspasarla.",
+  "source": {
+   "doc": "manual",
+   "page": 195,
+   "quote": "LÍNEAS DE SEPARACIÓN DE SENTIDO DE CIRCULACIÓN OPUESTA (No debe ser traspasada ni circular sobre ella)"
+  },
+  "confidence": "low",
+  "notes": "Image shows a single continuous yellow line; manual only illustrates yellow lines (double) as separating opposite directions; p.60 calls a single continuous line \"línea de borde\". OCR figure label."
+ },
+ {
+  "id": "q0237",
+  "answer_index": 2,
+  "answer_text": "Realizar maniobras de sobrepaso.",
+  "source": {
+   "doc": "manual",
+   "page": 78,
+   "quote": "Carril izquierdo o de sobrepaso: debe quedar libre para ser utilizado sólo para sobrepasos."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0238",
+  "answer_index": 0,
+  "answer_text": "Es el carril de incorporación a una autopista.",
+  "source": {
+   "doc": "manual",
+   "page": 78,
+   "quote": "Se realiza a través de los carriles de aceleración."
+  },
+  "confidence": "high",
+  "notes": "\"Ingreso a estas vías: Se realiza a través de los carriles de aceleración.\""
+ },
+ {
+  "id": "q0239",
+  "answer_index": 2,
+  "answer_text": "No, dado que está circulando por la banquina.",
+  "source": {
+   "doc": "manual",
+   "page": 78,
+   "quote": "Banquina: no puede utilizarse para circular, detenerse o estacionar en ella"
+  },
+  "confidence": "high",
+  "notes": "Image: circled car is to the right of the edge line next to the guardrail."
+ },
+ {
+  "id": "q0240",
+  "answer_index": 1,
+  "answer_text": "Falso.",
+  "source": {
+   "doc": "manual",
+   "page": 78,
+   "quote": "ni siquiera cuando el tránsito por la vía se encuentre detenido o circule lentamente"
+  },
+  "confidence": "high",
+  "notes": "Image arrow points at the banquina."
+ },
+ {
+  "id": "q0242",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, A y B, son correctas.",
+  "source": {
+   "doc": "manual",
+   "page": 75,
+   "quote": "Giro hacia la izquierda circulando por una vía de doble sentido sin semáforos."
+  },
+  "confidence": "low",
+  "notes": "Manual figure (OCR) shows left turn from a two-way road both without semáforo and with semáforo de giro; it does not mention avenidas specifically. B's \"no se acerca ningún vehículo\" not literally stated."
+ },
+ {
+  "id": "q0243",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 75,
+   "quote": "Giro hacia la izquierda circulando por una vía de doble sentido sin semáforos."
+  },
+  "confidence": "low",
+  "notes": "Supported only by the p.75 figure (OCR); the manual does not mention avenidas specifically."
+ },
+ {
+  "id": "q0244",
+  "answer_index": 1,
+  "answer_text": "Sí, ya que es una intersección no semaforizada.",
+  "source": {
+   "doc": "manual",
+   "page": 75,
+   "quote": "Giro hacia la izquierda circulando por una vía de doble sentido sin semáforos."
+  },
+  "confidence": "low",
+  "notes": "Image: car near the center line of a two-way street at an intersection with no visible semáforo; turn direction not drawn. Support from p.75 figure (OCR)."
+ },
+ {
+  "id": "q0245",
+  "answer_index": 0,
+  "answer_text": "No, porque al ser una intersección semaforizada pero sin giro, no está permitido realizar esa maniobra.",
+  "source": {
+   "doc": "manual",
+   "page": 75,
+   "quote": "Si el semáforo no tiene giro, está prohibido hacer esta maniobra."
+  },
+  "confidence": "high",
+  "notes": "Image: car at the center of a two-way road with a semáforo (no turn arrow visible) about to turn left."
+ },
+ {
+  "id": "q0246",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, A y B, son incorrectas.",
+  "source": {
+   "doc": "manual",
+   "page": 86,
+   "quote": "La marcha atrás no está permitida en la Ciudad salvo que se realice para estacionar, entrar y salir de un garaje, o salvar algún obstáculo."
+  },
+  "confidence": "low",
+  "notes": "Reverse (A) clearly wrong. U-turn (B) not addressed generally by the manual; image shows a double continuous yellow center line, which \"No debe ser traspasada\" (p.195)."
+ },
+ {
+  "id": "q0247",
+  "answer_index": 1,
+  "answer_text": "40 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 72,
+   "quote": "Calles y colectoras de vías rápidas: 40"
+  },
+  "confidence": "high",
+  "notes": "Image: ordinary street. OCR of speed figure."
+ },
+ {
+  "id": "q0248",
+  "answer_index": 2,
+  "answer_text": "20 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 73,
+   "quote": "Los límites mínimos de velocidad se establecen a la mitad de los límites máximos fijados para cada tipo de arteria."
+  },
+  "confidence": "high",
+  "notes": "Calle max 40 (p.72) -> min 20."
+ },
+ {
+  "id": "q0249",
+  "answer_index": 2,
+  "answer_text": "60 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 72,
+   "quote": "Calles y colectoras de vías rápidas: 40 Avenidas: 60"
+  },
+  "confidence": "high",
+  "notes": "Image street sign: \"Av. Alvarez Jonte\". OCR of speed figure."
+ },
+ {
+  "id": "q0250",
+  "answer_index": 2,
+  "answer_text": "40 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 72,
+   "quote": "Las velocidades son establecidas por normativa, pero por cuestiones de seguridad pueden ser modificadas en algunos tramos por la autoridad competente, que lo dará a conocer a través de las señales viales."
+  },
+  "confidence": "high",
+  "notes": "Image: 40 speed-limit sign."
+ },
+ {
+  "id": "q0251",
+  "answer_index": 1,
+  "answer_text": "70 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 72,
+   "quote": "70: Av. Figuero Alcorta Av. Del Libertador Av. 27 de Febrero Av. Brig. Gral Juan Facundo Quiroga Av. Costanera Rafael Obligado"
+  },
+  "confidence": "high",
+  "notes": "Image street sign: \"Av. Costanera Rafael Obligado\". OCR of speed figure."
+ },
+ {
+  "id": "q0252",
+  "answer_index": 0,
+  "answer_text": "60 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 72,
+   "quote": "pueden ser modificadas en algunos tramos por la autoridad competente, que lo dará a conocer a través de las señales viales"
+  },
+  "confidence": "high",
+  "notes": "Image: 60 speed-limit sign on this tramo."
+ },
+ {
+  "id": "q0253",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 73,
+   "quote": "Los límites mínimos de velocidad se establecen a la mitad de los límites máximos fijados para cada tipo de arteria."
+  },
+  "confidence": "low",
+  "notes": "Image sign \"Avenida Gral. Mosconi\": avenida max 60 (p.72), min 30. But a red institutional sign (possibly a school) is visible; near schools during entry/exit hours max becomes the arteria minimum (p.74)."
+ },
+ {
+  "id": "q0254",
+  "answer_index": 0,
+  "answer_text": "110 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 73,
+   "quote": "110: Ruta - • Motocicletas • Automóviles"
+  },
+  "confidence": "low",
+  "notes": "Question says \"ruta\" -> 110 (p.73 figure, OCR). Image shows a divided 2+2 road with a grass median; if it were an autopista nacional (130) the answer would differ, and the photo cannot settle the road category."
+ },
+ {
+  "id": "q0255",
+  "answer_index": 0,
+  "answer_text": "60 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 73,
+   "quote": "60: Ruta que atraviesa el área urbana - • Todos los vehículos"
+  },
+  "confidence": "high",
+  "notes": "OCR of speed figure."
+ },
+ {
+  "id": "q0256",
+  "answer_index": 1,
+  "answer_text": "Falso.",
+  "source": {
+   "doc": "manual",
+   "page": 76,
+   "quote": "Realizar la maniobra sin demoras y sin superar la velocidad máxima permitida"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0257",
+  "answer_index": 1,
+  "answer_text": "20 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 72,
+   "quote": "pueden ser modificadas en algunos tramos por la autoridad competente, que lo dará a conocer a través de las señales viales"
+  },
+  "confidence": "high",
+  "notes": "Image: 20 km/h sign and 20 painted on the street."
+ },
+ {
+  "id": "q0258",
+  "answer_index": 0,
+  "answer_text": "20 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 72,
+   "quote": "pueden ser modificadas en algunos tramos por la autoridad competente, que lo dará a conocer a través de las señales viales"
+  },
+  "confidence": "high",
+  "notes": "Image: 20 km/h sign next to school warning sign."
+ },
+ {
+  "id": "q0259",
+  "answer_index": 0,
+  "answer_text": "30 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 74,
+   "quote": "Velocidad mínima de la arteria: Proximidad de establecimientos escolares"
+  },
+  "confidence": "high",
+  "notes": "Avenida minimum = 30 (half of 60, p.73); image also shows a 30 sign. OCR transcription."
+ },
+ {
+  "id": "q0260",
+  "answer_index": 0,
+  "answer_text": "No, ya que el límite de la señal de tránsito rige independientemente del día y horario.",
+  "source": {
+   "doc": "manual",
+   "page": 61,
+   "quote": "Transmiten órdenes específicas de cumplimiento obligatorio en el lugar para el cual están destinadas."
+  },
+  "confidence": "low",
+  "notes": "Posted 20 sign has no schedule; manual does not explicitly address whether a posted school-zone sign applies outside school hours (general school rule p.74 is limited to ingreso/egreso hours)."
+ },
+ {
+  "id": "q0261",
+  "answer_index": 1,
+  "answer_text": "Cuando se haya entrado en el carril de desaceleración.",
+  "source": {
+   "doc": "manual",
+   "page": 78,
+   "quote": "situarse en el carril derecho para ingresar en el carril de desaceleración y una vez ubicado en él, reducir la velocidad"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0262",
+  "answer_index": 1,
+  "answer_text": "80 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 72,
+   "quote": "80: Av. Gral Paz Entre Au Ingeniero Pascual Palazzo (Acceso Norte) y Av. 27 de Febrero41"
+  },
+  "confidence": "high",
+  "notes": "OCR of speed figure; footnote 41 = \"En su calzada central\"."
+ },
+ {
+  "id": "q0263",
+  "answer_index": 2,
+  "answer_text": "100 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 72,
+   "quote": "100: Av. Intendente Cantilo"
+  },
+  "confidence": "high",
+  "notes": "OCR of speed figure."
+ },
+ {
+  "id": "q0264",
+  "answer_index": 1,
+  "answer_text": "120 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 73,
+   "quote": "120: Semiautopistas - • Motocicletas • Automóviles"
+  },
+  "confidence": "high",
+  "notes": "OCR of speed figure."
+ },
+ {
+  "id": "q0265",
+  "answer_index": 0,
+  "answer_text": "40 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 73,
+   "quote": "40: Semiautopistas y Rutas"
+  },
+  "confidence": "high",
+  "notes": "\"Límites mínimos especiales\" (OCR of figure)."
+ },
+ {
+  "id": "q0266",
+  "answer_index": 0,
+  "answer_text": "A la velocidad adecuada a las circunstancias (dentro de los límites establecidos) que permite mantener el total dominio del vehículo sin generar riesgo.",
+  "source": {
+   "doc": "manual",
+   "page": 74,
+   "quote": "Es la velocidad adecuada a las circunstancias, que permite mantener el total dominio del vehículo"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0267",
+  "answer_index": 2,
+  "answer_text": "30 kilómetros por hora.",
+  "source": {
+   "doc": "manual",
+   "page": 74,
+   "quote": "30: Bocacalles sin semáforos circulando por la calle"
+  },
+  "confidence": "high",
+  "notes": "OCR of figure."
+ },
+ {
+  "id": "q0268",
+  "answer_index": 2,
+  "answer_text": "Es igual a la mínima establecida para el tipo de arteria correspondiente.",
+  "source": {
+   "doc": "manual",
+   "page": 74,
+   "quote": "Velocidad mínima de la arteria: Proximidad de establecimientos escolares"
+  },
+  "confidence": "high",
+  "notes": "OCR of figure."
+ },
+ {
+  "id": "q0269",
+  "answer_index": 0,
+  "answer_text": "20 kilómetros por hora.",
+  "source": {
+   "doc": "manual",
+   "page": 74,
+   "quote": "20: Cruce a nivel ferroviario"
+  },
+  "confidence": "high",
+  "notes": "OCR of figure."
+ },
+ {
+  "id": "q0270",
+  "answer_index": 1,
+  "answer_text": "40 kilómetros por hora.",
+  "source": {
+   "doc": "manual",
+   "page": 74,
+   "quote": "40: Bocacalles sin semáforos circulando por avenida"
+  },
+  "confidence": "high",
+  "notes": "Image: sign \"Avenida De Los Incas\"; OCR of figure."
+ },
+ {
+  "id": "q0271",
+  "answer_index": 0,
+  "answer_text": "A la distancia mínima que se debe mantener con el vehículo que circula adelante para tener un mayor margen de reacción y en caso de frenada repentina no se colisione con él.",
+  "source": {
+   "doc": "manual",
+   "page": 71,
+   "quote": "distancia prudencial mínima que se debe dejar con el vehículo que circula adelante"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0272",
+  "answer_index": 0,
+  "answer_text": "A una diferencia de dos segundos.",
+  "source": {
+   "doc": "manual",
+   "page": 71,
+   "quote": "la distancia mínima de seguridad entre vehículos debe ser de dos segundos"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0273",
+  "answer_index": 2,
+  "answer_text": "Al tiempo que pasa desde que se advierte una situación de riesgo hasta que se toma una decisión.",
+  "source": {
+   "doc": "manual",
+   "page": 70,
+   "quote": "intervalo de tiempo que transcurre entre que se percibe un estímulo"
+  },
+  "confidence": "high",
+  "notes": "Manual ends the interval at \"se realiza una acción como respuesta\"; option C is the only one matching the concept."
+ },
+ {
+  "id": "q0274",
+  "answer_index": 2,
+  "answer_text": "A la distancia que recorre un vehículo desde que el conductor percibe un peligro hasta que toma una decisión.",
+  "source": {
+   "doc": "manual",
+   "page": 71,
+   "quote": "Distancia de reacción: distancia que recorre un vehículo durante el tiempo de reacción."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0275",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 73,
+   "quote": "circular por debajo de ese límite también puede provocar un incidente vial"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0276",
+  "answer_index": 0,
+  "answer_text": "A mayor velocidad, menor campo visual.",
+  "source": {
+   "doc": "manual",
+   "page": 69,
+   "quote": "A mayor velocidad, menor campo de visión."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0277",
+  "answer_index": 2,
+  "answer_text": "Son responsables de la mayoría de los incidentes fatales cualquiera sea la vía de circulación.",
+  "source": {
+   "doc": "manual",
+   "page": 72,
+   "quote": "Los excesos de velocidad son responsables de la mayoría de los incidentes fatales, por ello es necesario respetar siempre los límites de velocidad, independientemente de la vía por la que se circule."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0278",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 102,
+   "quote": "Circular a velocidad constante: no realizar aceleraciones ni frenadas bruscas y siempre conducir a una velocidad constante y precautoria."
+  },
+  "confidence": "high",
+  "notes": "Listed under conducción eficiente, which reduces fuel consumption and risks (p.101)."
+ },
+ {
+  "id": "q0279",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 74,
+   "quote": "circular a mayor velocidad de la precautoria implica que aumenten las posibilidades de que un eventual siniestro vial sea más grave"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0280",
+  "answer_index": 1,
+  "answer_text": "Desacelerar antes de ingresar a la curva.",
+  "source": {
+   "doc": "manual",
+   "page": 74,
+   "quote": "Al llegar a una curva, desacelerar antes de ingresar en ella"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0281",
+  "answer_index": 1,
+  "answer_text": "Desacelerar (no frenar).",
+  "source": {
+   "doc": "manual",
+   "page": 74,
+   "quote": "Si el vehículo sale involuntariamente de la ruta, desacelerar (no frenar)"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0282",
+  "answer_index": 0,
+  "answer_text": "Reducir la velocidad del vehículo",
+  "source": {
+   "doc": "manual",
+   "page": 74,
+   "quote": "Disminuir la velocidad frente a una señal que indique calzada resbaladiza"
+  },
+  "confidence": "high",
+  "notes": "Image: calzada resbaladiza sign."
+ },
+ {
+  "id": "q0283",
+  "answer_index": 0,
+  "answer_text": "Se debe disminuir la velocidad y prestar atención a la posible aproximación de trenes.",
+  "source": {
+   "doc": "manual",
+   "page": 74,
+   "quote": "Al ver una señal indicativa de cruce ferroviario, disminuir la velocidad y prestar atención a la posible aproximación de trenes."
+  },
+  "confidence": "high",
+  "notes": "Image: triangular railway crossing sign."
+ },
+ {
+  "id": "q0284",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, A y B, son incorrectas.",
+  "source": {
+   "doc": "manual",
+   "page": 86,
+   "quote": "Nunca puede estacionarse un vehículo sobre la vereda, independientemente de que sea o no el domicilio de la persona que conduce o que es titular del vehículo."
+  },
+  "confidence": "high",
+  "notes": "Image: car parked on the sidewalk in front of a house. It is in infraction, so A (exception) and B are both wrong."
+ },
+ {
+  "id": "q0285",
+  "answer_index": 2,
+  "answer_text": "No. Está prohibido ya que pone en riesgo a los ciclistas.",
+  "source": {
+   "doc": "manual",
+   "page": 35,
+   "quote": "No invadir ni estacionar sobre las ciclovías. Esos “cinco minutos” pueden poner en riesgo a ciclistas."
+  },
+  "confidence": "high",
+  "notes": "Image: car parked inside a ciclovía."
+ },
+ {
+  "id": "q0286",
+  "answer_index": 1,
+  "answer_text": "Sí. Todo vehículo tiene prohibido estacionar en este sector ya que pone en riesgo a pasajeros y peatones.",
+  "source": {
+   "doc": "manual",
+   "page": 83,
+   "quote": "Está prohibido detenerse en: (también aplica a los vehículos con emblema internacional de discapacidad): • Sectores de parada de colectivos y taxis."
+  },
+  "confidence": "high",
+  "notes": "Image: van parked at a bus-stop pole (line 75)."
+ },
+ {
+  "id": "q0287",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 87,
+   "quote": "un vehículo con emblema internacional para personas con discapacidad puede ser remitido"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0288",
+  "answer_index": 2,
+  "answer_text": "No, ya que tanto la detención como el estacionamiento en este sector se encuentra prohibido.",
+  "source": {
+   "doc": "manual",
+   "page": 83,
+   "quote": "Está prohibido detenerse en: (también aplica a los vehículos con emblema internacional de discapacidad): • Sectores de parada de colectivos y taxis."
+  },
+  "confidence": "high",
+  "notes": "Image: car stopped at a bus shelter."
+ },
+ {
+  "id": "q0290",
+  "answer_index": 1,
+  "answer_text": "10 metros de cada lado de la entrada.",
+  "source": {
+   "doc": "manual",
+   "page": 85,
+   "quote": "A menos de 10 metros a cada lado de la entrada de: • Hospitales, sanatorios, clínicas y centros que presten servicios de salud."
+  },
+  "confidence": "high",
+  "notes": "Image: hospital."
+ },
+ {
+  "id": "q0291",
+  "answer_index": 1,
+  "answer_text": "Falso.",
+  "source": {
+   "doc": "manual",
+   "page": 85,
+   "quote": "A menos de 10 metros a cada lado de la entrada de: • Hospitales, sanatorios, clínicas y centros que presten servicios de salud."
+  },
+  "confidence": "high",
+  "notes": "Image: hospital; rule is 10 m, not 5 m."
+ },
+ {
+  "id": "q0292",
+  "answer_index": 1,
+  "answer_text": "Sí. Sólo está prohibido estacionar pero no detenerse.",
+  "source": {
+   "doc": "manual",
+   "page": 185,
+   "quote": "NO ESTACIONAR NI DETENERSE"
+  },
+  "confidence": "low",
+  "notes": "Image: \"No estacionar\" (E crossed) sign. Manual lists it separately from \"No estacionar ni detenerse\"; ascenso/descenso is detención (p.83). Not stated explicitly that this sign allows stopping. OCR label."
+ },
+ {
+  "id": "q0293",
+  "answer_index": 1,
+  "answer_text": "Falso.",
+  "source": {
+   "doc": "manual",
+   "page": 85,
+   "quote": "A menos de 50 metros a cada lado de los pasos ferroviarios a nivel."
+  },
+  "confidence": "high",
+  "notes": "Image: level crossing with barrier."
+ },
+ {
+  "id": "q0294",
+  "answer_index": 0,
+  "answer_text": "Junto a ambas aceras los días hábiles entre las 7 y las 21 horas.",
+  "source": {
+   "doc": "manual",
+   "page": 84,
+   "quote": "En avenidas, junto a ambas aceras los días hábiles* entre las 7 y las 21 horas."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0297",
+  "answer_index": 1,
+  "answer_text": "Falso.",
+  "source": {
+   "doc": "manual",
+   "page": 39,
+   "quote": "se refuerza la prohibición de estacionar y detenerse dirigida a otros vehículos"
+  },
+  "confidence": "high",
+  "notes": "Image: bus shelter with yellow dashed lane marking (cajón/parada). Also p.83: detention prohibited at bus stops."
+ },
+ {
+  "id": "q0298",
+  "answer_index": 2,
+  "answer_text": "Es una detención previa a la maniobra de estacionamiento.",
+  "source": {
+   "doc": "manual",
+   "page": 83,
+   "quote": "Doble fila, excepto como detención previa a la maniobra de estacionamiento."
+  },
+  "confidence": "high",
+  "notes": "Image: circled car in double row."
+ },
+ {
+  "id": "q0299",
+  "answer_index": 1,
+  "answer_text": "Falso.",
+  "source": {
+   "doc": "manual",
+   "page": 83,
+   "quote": "Doble fila, excepto como detención previa a la maniobra de estacionamiento."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0300",
+  "answer_index": 1,
+  "answer_text": "Que se trate de una detención previa a la maniobra de estacionamiento.",
+  "source": {
+   "doc": "manual",
+   "page": 83,
+   "quote": "Doble fila, excepto como detención previa a la maniobra de estacionamiento."
+  },
+  "confidence": "high",
+  "notes": "Image: circled car in double row."
+ },
+ {
+  "id": "q0301",
+  "answer_index": 2,
+  "answer_text": "No, ya que la doble fila está permitida sólo como detención previa a la maniobra de estacionamiento.",
+  "source": {
+   "doc": "manual",
+   "page": 83,
+   "quote": "Doble fila, excepto como detención previa a la maniobra de estacionamiento."
+  },
+  "confidence": "high",
+  "notes": "Image: car in double row with a passenger getting out."
+ },
+ {
+  "id": "q0302",
+  "answer_index": 0,
+  "answer_text": "Detrás de la prolongación de la línea imaginaria de la ochava, de modo que la esquina quede libre, sin obstaculizar la visibilidad de los conductores.",
+  "source": {
+   "doc": "manual",
+   "page": 83,
+   "quote": "Doble fila, excepto como detención previa a la maniobra de estacionamiento. • Esquinas."
+  },
+  "confidence": "low",
+  "notes": "Manual prohibits stopping at \"Esquinas\" but does not define the ochava line; A is the only option consistent with that."
+ },
+ {
+  "id": "q0303",
+  "answer_index": 0,
+  "answer_text": "5 metros respecto de los rieles.",
+  "source": {
+   "doc": "manual",
+   "page": 83,
+   "quote": "En caso de que haya vías férreas sin barreras, la detención de un vehículo debe guardar una distancia mínima de 5 metros de los rieles"
+  },
+  "confidence": "high",
+  "notes": "Image: level crossing with Cruz de San Andrés, no barrier visible."
+ },
+ {
+  "id": "q0304",
+  "answer_index": 2,
+  "answer_text": "No, porque debería estar más alejado del cordón (a 20 cm de él).",
+  "source": {
+   "doc": "manual",
+   "page": 85,
+   "quote": "En paralelo al cordón, aproximadamente a 20 centímetros del mismo"
+  },
+  "confidence": "high",
+  "notes": "Image: tire pressed against the curb."
+ },
+ {
+  "id": "q0305",
+  "answer_index": 1,
+  "answer_text": "Orientar las ruedas hacia el centro de la calzada y dejar la marcha en primera o en posición de estacionamiento en el caso de tener caja automática.",
+  "source": {
+   "doc": "manual",
+   "page": 86,
+   "quote": "En pendientes ascendentes, orientar las ruedas hacia el centro de la calzada y dejar la marcha en primera"
+  },
+  "confidence": "high",
+  "notes": "Image: car parked facing uphill."
+ },
+ {
+  "id": "q0306",
+  "answer_index": 0,
+  "answer_text": "Orientar las ruedas hacia el cordón de la vereda y dejar la marcha hacia atrás o en posición de estacionamiento en el caso de tener caja automática.",
+  "source": {
+   "doc": "manual",
+   "page": 86,
+   "quote": "En pendientes descendentes, orientar las ruedas hacia el cordón de la vereda y dejar la marcha hacia atrás"
+  },
+  "confidence": "high",
+  "notes": "Image: car parked facing downhill."
+ },
+ {
+  "id": "q0307",
+  "answer_index": 1,
+  "answer_text": "No, está prohibido estacionar y detenerse por normativa.",
+  "source": {
+   "doc": "manual",
+   "page": 83,
+   "quote": "Ingreso, interior y egreso de: túneles, pasos bajo nivel y puentes."
+  },
+  "confidence": "high",
+  "notes": "Image: underpass below a railway bridge."
+ },
+ {
+  "id": "q0308",
+  "answer_index": 0,
+  "answer_text": "No, salvo que se realice para estacionar, entrar o salir de un garaje (cuando no exista otra posibilidad) o salvar algún obstáculo.",
+  "source": {
+   "doc": "manual",
+   "page": 86,
+   "quote": "La marcha atrás no está permitida en la Ciudad salvo que se realice para estacionar, entrar y salir de un garaje, o salvar algún obstáculo."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0309",
+  "answer_index": 2,
+  "answer_text": "El recorrido mínimo e indispensable, siempre que se trate de una maniobra de estacionamiento.",
+  "source": {
+   "doc": "manual",
+   "page": 86,
+   "quote": "la distancia que se puede retroceder es la mínima e indispensable para completar la maniobra"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0310",
+  "answer_index": 1,
+  "answer_text": "Que el vehículo próximamente ingresará a un garage o se detendrá.",
+  "source": {
+   "doc": "manual",
+   "page": 68,
+   "quote": "deben utilizarse para indicar que el vehículo se encuentra detenido o próximo a una maniobra de detención, estacionamiento, ingreso a garajes"
+  },
+  "confidence": "high",
+  "notes": "Image: both rear indicators (balizas) lit next to a parking-garage \"E\" sign."
+ },
+ {
+  "id": "q0311",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, la A y la B, son correctas.",
+  "source": {
+   "doc": "manual",
+   "page": 68,
+   "quote": "debe accionarse la luz del lado correspondiente al menos 5 segundos para advertir que se desea cambiar de carril"
+  },
+  "confidence": "high",
+  "notes": "Same figure: \"Balizas ... indicar que el vehículo se encuentra detenido o próximo a una maniobra de detención ... o en emergencia\". Image: both rear indicators circled."
+ },
+ {
+  "id": "q0312",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 86,
+   "quote": "Indicar al resto de las personas que se procederá a detener, estacionar o ingresar a un garaje accionando las balizas."
+  },
+  "confidence": "high",
+  "notes": "Image: both rear indicators (balizas) circled, garage sign ahead."
+ },
+ {
+  "id": "q0313",
+  "answer_index": 1,
+  "answer_text": "Falso.",
+  "source": {
+   "doc": "manual",
+   "page": 86,
+   "quote": "Indicar al resto de las personas que se procederá a detener, estacionar o ingresar a un garaje accionando las balizas."
+  },
+  "confidence": "high",
+  "notes": "Image: only the right rear light circled (single turn signal), not balizas."
+ },
+ {
+  "id": "q0314",
+  "answer_index": 2,
+  "answer_text": "Con las luces intermitentes (balizas).",
+  "source": {
+   "doc": "manual",
+   "page": 86,
+   "quote": "Indicar al resto de las personas que se procederá a detener, estacionar o ingresar a un garaje accionando las balizas."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0315",
+  "answer_index": 0,
+  "answer_text": "Como acompañamiento al uso de balizas y/o en caso de emergencia.",
+  "source": {
+   "doc": "manual",
+   "page": 86,
+   "quote": "Se puede acompañar y reforzar la maniobra a través de una seña manual, alzando la mano por fuera de la ventanilla."
+  },
+  "confidence": "high",
+  "notes": "Image: driver raising hand out of the window. \"y/o en caso de emergencia\" part relates to p.62 (agitando un pañuelo)."
+ },
+ {
+  "id": "q0316",
+  "answer_index": 2,
+  "answer_text": "30 metros antes de realizar la maniobra.",
+  "source": {
+   "doc": "manual",
+   "page": 75,
+   "quote": "Anticipar la maniobra 30 mts. antes con la luz de giro correspondiente."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0317",
+  "answer_index": 1,
+  "answer_text": "Utilizando la luz de giro del lado correspondiente, al menos 30 metros antes.",
+  "source": {
+   "doc": "manual",
+   "page": 75,
+   "quote": "Anticipar la maniobra 30 mts. antes con la luz de giro correspondiente."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0318",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 67,
+   "quote": "En zonas urbanas está prohibido circular con las luces altas encendidas."
+  },
+  "confidence": "high",
+  "notes": "OCR transcription of lights figure."
+ },
+ {
+  "id": "q0319",
+  "answer_index": 1,
+  "answer_text": "Falso.",
+  "source": {
+   "doc": "manual",
+   "page": 67,
+   "quote": "En condiciones de poca luminosidad (ya sea de noche o de día con lluvia, niebla, humo, nubes de polvo o nevada)."
+  },
+  "confidence": "high",
+  "notes": "Image: night street; circled oncoming car shows only dim (position) lights while others use low beams."
+ },
+ {
+  "id": "q0320",
+  "answer_index": 0,
+  "answer_text": "Las bajas.",
+  "source": {
+   "doc": "manual",
+   "page": 67,
+   "quote": "En condiciones de poca luminosidad (ya sea de noche o de día con lluvia, niebla, humo, nubes de polvo o nevada)."
+  },
+  "confidence": "high",
+  "notes": "Luces bajas; high beams prohibited in urban zones (same page)."
+ },
+ {
+  "id": "q0321",
+  "answer_index": 0,
+  "answer_text": "Que está circulando en mí mismo sentido.",
+  "source": {
+   "doc": "manual",
+   "page": 67,
+   "quote": "mientras que el color rojo indicará que lo hace en el mismo sentido"
+  },
+  "confidence": "high",
+  "notes": "Image: car seen from behind, red rear lights circled."
+ },
+ {
+  "id": "q0322",
+  "answer_index": 1,
+  "answer_text": "Para señalizar y advertir a los demás conductores que el vehículo se encuentra detenido o próximo a una maniobra de detención, estacionamiento o emergencia.",
+  "source": {
+   "doc": "manual",
+   "page": 68,
+   "quote": "deben utilizarse para indicar que el vehículo se encuentra detenido o próximo a una maniobra de detención, estacionamiento, ingreso a garajes, estaciones de servicio o en emergencia"
+  },
+  "confidence": "high",
+  "notes": "Image: both rear indicators circled."
+ },
+ {
+  "id": "q0323",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, la A y B, son correctas.",
+  "source": {
+   "doc": "manual",
+   "page": 67,
+   "quote": "En rutas, autopistas y en las siguientes vías rápidas de CABA: Av. Intendente Cantilo, Av. Leopoldo Lugones y Av. Gral. Paz, durante las 24 h"
+  },
+  "confidence": "high",
+  "notes": "OCR transcription of lights figure."
+ },
+ {
+  "id": "q0324",
+  "answer_index": 1,
+  "answer_text": "Luces reglamentarias y balizas.",
+  "source": {
+   "doc": "manual",
+   "page": 78,
+   "quote": "en cuyos casos se deberán encender las balizas del vehículo, colocar balizas portátiles"
+  },
+  "confidence": "high",
+  "notes": "Image: ruta with banquina. Luces bajas are mandatory on rutas 24 h (p.67), plus balizas."
+ },
+ {
+  "id": "q0325",
+  "answer_index": 0,
+  "answer_text": "Está permitido el agregado de dos faros rompeniebla y de hasta dos faros elevados con luces de freno.",
+  "source": {
+   "doc": "manual",
+   "page": 67,
+   "quote": "solo está contemplado el agregado de dos faros rompeniebla y hasta dos faros elevados con luces de freno"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0326",
+  "answer_index": 2,
+  "answer_text": "Indica el sentido de circulación. La luz blanca significa que el vehículo circula en sentido contrario al del vehículo rojo que está detrás de él.",
+  "source": {
+   "doc": "manual",
+   "page": 68,
+   "quote": "por su color, indica el sentido de la marcha y alerta que el vehículo está retrocediendo"
+  },
+  "confidence": "high",
+  "notes": "Image: white reverse lights circled on a car with a red car right behind it."
+ },
+ {
+  "id": "q0327",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 67,
+   "quote": "la de brindar información que permita una eficiente comunicación entre vehículos y peatones"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0328",
+  "answer_index": 1,
+  "answer_text": "A la pérdida de adherencia del neumático al piso a causa de la capa de agua acumulada en el pavimento, que es mayor a la cantidad que se puede expulsar a través de los dibujos de los neumáticos.",
+  "source": {
+   "doc": "manual",
+   "page": 80,
+   "quote": "Ocurre cuando una capa de agua se acumula en el pavimento y es mayor a la cantidad que los neumáticos pueden expulsar a través de sus dibujos."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0329",
+  "answer_index": 1,
+  "answer_text": "Debería adecuar la velocidad de acuerdo a las condiciones climáticas y de dicha vía de circulación.",
+  "source": {
+   "doc": "manual",
+   "page": 74,
+   "quote": "se debe circular siempre a una velocidad tal que tenga en cuenta: la salud de quien conduce, el estado del vehículo y su carga, la visibilidad, las condiciones de la arteria, el estado de la calzada, el clima"
+  },
+  "confidence": "high",
+  "notes": "Image: car driving through water in the rain."
+ },
+ {
+  "id": "q0330",
+  "answer_index": 0,
+  "answer_text": "Aquaplaning.",
+  "source": {
+   "doc": "manual",
+   "page": 80,
+   "quote": "Ocurre cuando una capa de agua se acumula en el pavimento"
+  },
+  "confidence": "high",
+  "notes": "Image: car splashing through standing water. Off-tracking (p.35) concerns large vehicles turning."
+ },
+ {
+  "id": "q0331",
+  "answer_index": 2,
+  "answer_text": "El aquaplaning.",
+  "source": {
+   "doc": "manual",
+   "page": 80,
+   "quote": "Cuando la lluvia es intensa, se puede producir el efecto aquaplanning."
+  },
+  "confidence": "low",
+  "notes": "Rain guidance says \"Disminuir la velocidad\" and describes aquaplaning, but the manual does not explicitly say speed reduction is to avoid aquaplaning. Other options are not in the manual."
+ },
+ {
+  "id": "q0332",
+  "answer_index": 1,
+  "answer_text": "Sí, porque al mojarse pueden no funcionar eficazmente.",
+  "source": {
+   "doc": "manual",
+   "page": 80,
+   "quote": "Pueden perder eficacia donde hay acumulación de agua (charcos)."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0333",
+  "answer_index": 0,
+  "answer_text": "Sí, siempre que está disminuida la visibilidad.",
+  "source": {
+   "doc": "manual",
+   "page": 67,
+   "quote": "En condiciones de poca luminosidad (ya sea de noche o de día con lluvia, niebla, humo, nubes de polvo o nevada)."
+  },
+  "confidence": "high",
+  "notes": "Image: wet, overcast day."
+ },
+ {
+  "id": "q0334",
+  "answer_index": 1,
+  "answer_text": "Es necesario descansar con más frecuencia, para evitar la fatiga.",
+  "source": {
+   "doc": "manual",
+   "page": 80,
+   "quote": "Descansar con más frecuencia."
+  },
+  "confidence": "high",
+  "notes": "Image: rain."
+ },
+ {
+  "id": "q0335",
+  "answer_index": 1,
+  "answer_text": "Sí, con lluvia la adherencia es menor.",
+  "source": {
+   "doc": "manual",
+   "page": 80,
+   "quote": "Tienen menor adherencia a la calzada, de modo que las frenadas son menos efectivas"
+  },
+  "confidence": "high",
+  "notes": "Same page: \"Aumentar la distancia entre vehículos\" and \"Disminuir la velocidad\"."
+ },
+ {
+  "id": "q0336",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 67,
+   "quote": "de noche se triplica el riesgo de sufrir un incidente"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0337",
+  "answer_index": 0,
+  "answer_text": "A 4 segundos.",
+  "source": {
+   "doc": "manual",
+   "page": 80,
+   "quote": "Aumentar la distancia de seguridad entre vehículos, de 2 seg. a 4 seg."
+  },
+  "confidence": "high",
+  "notes": "Image: rain at night."
+ },
+ {
+  "id": "q0338",
+  "answer_index": 2,
+  "answer_text": "Mayor que cuando la calzada se encuentra seca.",
+  "source": {
+   "doc": "manual",
+   "page": 80,
+   "quote": "se necesita mayor distancia para la detención del vehículo (distancia de frenado)"
+  },
+  "confidence": "high",
+  "notes": "Image: wet road."
+ },
+ {
+  "id": "q0339",
+  "answer_index": 0,
+  "answer_text": "Sí, porque este efecto se produce por cambios bruscos en la intensidad de la luz.",
+  "source": {
+   "doc": "manual",
+   "page": 67,
+   "quote": "Comprobar la correcta regulación de su altura, ya que al no hacerlo se podría provocar encandilamiento en las otras personas conductoras, fenómeno que consiste en bruscos cambios de intensidad de la luz"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0340",
+  "answer_index": 0,
+  "answer_text": "60 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 79,
+   "quote": "2 “V” invertidas, la velocidad máxima es de 60 km/h."
+  },
+  "confidence": "high",
+  "notes": "Image: fog; two inverted-V marks visible."
+ },
+ {
+  "id": "q0341",
+  "answer_index": 1,
+  "answer_text": "Conducir con ambas manos en el volante, reducir la velocidad, aumentar la distancia entre vehículos y utilizar las luces correspondientes del vehículo.",
+  "source": {
+   "doc": "manual",
+   "page": 79,
+   "quote": "Ambas manos al volante. • Reducir la velocidad. • Aumentar la distancia entre vehículos. • Utilizar las luces bajas."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0342",
+  "answer_index": 1,
+  "answer_text": "Las luces bajas y las rompeniebla (en el caso de tenerlas).",
+  "source": {
+   "doc": "manual",
+   "page": 79,
+   "quote": "Se deben encender las luces bajas y antiniebla. No manejar con balizas encendidas."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0343",
+  "answer_index": 2,
+  "answer_text": "En vías afectadas por niebla, en cualquier horario.",
+  "source": {
+   "doc": "manual",
+   "page": 67,
+   "quote": "cuando la visibilidad se encuentra disminuida a causa de lluvia intensa, nevada, niebla espesa"
+  },
+  "confidence": "high",
+  "notes": "Image: rompeniebla lights circled."
+ },
+ {
+  "id": "q0344",
+  "answer_index": 2,
+  "answer_text": "No. Si no hay posibilidad de circular, debe alejarse lo más posible de la calzada y de la banquina.",
+  "source": {
+   "doc": "manual",
+   "page": 79,
+   "quote": "hay que alejarse lo más posible de la calzada y de la banquina"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0345",
+  "answer_index": 0,
+  "answer_text": "El campo visual del conductor, su percepción del entorno, la capacidad lumínica del vehículo y la adherencia de las cubiertas.",
+  "source": {
+   "doc": "manual",
+   "page": 79,
+   "quote": "Interfiere en el campo visual y percepción del entorno • Afecta la capacidad lumínica del vehículo • Pierden adherencia las cubiertas"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0346",
+  "answer_index": 1,
+  "answer_text": "Falso.",
+  "source": {
+   "doc": "manual",
+   "page": 79,
+   "quote": "No manejar con balizas encendidas."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0347",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 81,
+   "quote": "con una diferencia de velocidad no muy elevada"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0348",
+  "answer_index": 2,
+  "answer_text": "Reducir la velocidad y si es necesario detenerse.",
+  "source": {
+   "doc": "manual",
+   "page": 74,
+   "quote": "lo adecuado es disminuir la velocidad, si es necesario detenerse"
+  },
+  "confidence": "high",
+  "notes": "Image: animals on a mountain road."
+ },
+ {
+  "id": "q0349",
+  "answer_index": 2,
+  "answer_text": "No, sólo un calzado sujeto al pie brinda seguridad en la conducción.",
+  "source": {
+   "doc": "manual",
+   "page": 82,
+   "quote": "No utilizar ojotas. El calzado debe quedar sujeto al pie."
+  },
+  "confidence": "high",
+  "notes": "Image: foot in flip-flop on pedal."
+ },
+ {
+  "id": "q0350",
+  "answer_index": 0,
+  "answer_text": "Sí, debiendo advertirlo encendiendo las balizas, empleando la bocina en forma intermitente y agitando un paño.",
+  "source": {
+   "doc": "manual",
+   "page": 62,
+   "quote": "la manera de comunicarlo es encendiendo las balizas, empleando la bocina en forma intermitente y agitando un pañuelo"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0351",
+  "answer_index": 1,
+  "answer_text": "Que se encuentra en emergencia, transportando a una persona en grave estado de salud.",
+  "source": {
+   "doc": "manual",
+   "page": 62,
+   "quote": "En caso de extrema necesidad, un vehículo puede realizar un servicio similar al que efectúan los de emergencia y la manera de comunicarlo es encendiendo las balizas, empleando la bocina en forma intermitente y agitando un pañuelo."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0352",
+  "answer_index": 1,
+  "answer_text": "Circular por el carril derecho y en la próxima salida abandonar la autopista para llamar al auxilio del vehículo.",
+  "source": {
+   "doc": "manual",
+   "page": 78,
+   "quote": "debe circular por el carril derecho y abandonar la autopista en la primera salida para llamar al auxilio del vehículo"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0353",
+  "answer_index": 2,
+  "answer_text": "Sólo los vehículos destinados a ese fin.",
+  "source": {
+   "doc": "manual",
+   "page": 78,
+   "quote": "únicamente puede hacerse utilizando un vehículo especialmente destinado para ello"
+  },
+  "confidence": "high",
+  "notes": "Image: city street. Also p.121: particular vehicles may not tow in CABA."
+ },
+ {
+  "id": "q0354",
+  "answer_index": 2,
+  "answer_text": "No, sólo pueden hacerlo los vehículos autorizados a tal fin.",
+  "source": {
+   "doc": "manual",
+   "page": 78,
+   "quote": "En autopistas, será la empresa de la autopista correspondiente quien lo haga"
+  },
+  "confidence": "high",
+  "notes": "Image: autopista. Only vehicles destined for towing."
+ },
+ {
+  "id": "q0355",
+  "answer_index": 1,
+  "answer_text": "A adoptar conductas cautelosas al conducir, que consideran la responsabilidad por los actos que se llevan a cabo y a anticipar la conducta de los demás.",
+  "source": {
+   "doc": "manual",
+   "page": 101,
+   "quote": "Conductas cautelosas que se adoptan al conducir y que contemplan la responsabilidad de los actos propios y ajenos"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0356",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 101,
+   "quote": "previendo que todas las personas pueden cometer errores a pesar de conocer la normativa y la concientización gubernamental"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0357",
+  "answer_index": 0,
+  "answer_text": "A una conducción que disminuya los riesgos de seguridad vial y logre un menor consumo de combustible.",
+  "source": {
+   "doc": "manual",
+   "page": 101,
+   "quote": "disminuir el consumo de combustible y aportar al cuidado del medio ambiente, a la vez que se reducen los riesgos y la gravedad de los siniestros"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0362",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, A y B, son correctas.",
+  "source": {
+   "doc": "manual",
+   "page": 105,
+   "quote": "no sólo para evitar desperfectos o disminuir su deterioro, sino también para prevenir siniestros"
+  },
+  "confidence": "high",
+  "notes": "Fuel aspect: p.102 lists \"Verificar el estado mecánico del vehículo\" among conducción eficiente measures (lower consumption)."
+ },
+ {
+  "id": "q0363",
+  "answer_index": 1,
+  "answer_text": "Incrementa la resistencia del viento y con ello, aumenta el consumo de combustible.",
+  "source": {
+   "doc": "manual",
+   "page": 102,
+   "quote": "Disminuir la resistencia aerodinámica: distribuir de manera uniforme el peso transportado en el vehículo y evitar sobrecargarlo"
+  },
+  "confidence": "high",
+  "notes": "Image: SUV with large load on the roof rack. Also p.119: roof load must not affect aerodynamics."
+ },
+ {
+  "id": "q0365",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 109,
+   "quote": "Su correcta orientación permite reducir las áreas comprometidas como puntos ciegos, sin embargo, éstas nunca logran reducirse a cero."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0366",
+  "answer_index": 2,
+  "answer_text": "Ambas respuestas, A y B, son correctas.",
+  "source": {
+   "doc": "manual",
+   "page": 110,
+   "quote": "mirar por los espejos realizando un pequeño movimiento corporal hacia adelante para ampliar el ángulo de visión"
+  },
+  "confidence": "high",
+  "notes": "Same list also has adjusting mirrors before moving and glancing over the shoulders (items 1 and 3)."
+ },
+ {
+  "id": "q0367",
+  "answer_index": 0,
+  "answer_text": "Al área de visión del entorno, a la que el conductor no tiene acceso ya sea de manera directa o porque los espejos retrovisores no la reflejan.",
+  "source": {
+   "doc": "manual",
+   "page": 109,
+   "quote": "Al área de visión del entorno, a la que la persona que conduce no tiene acceso ni de manera directa ni a través de los espejos retrovisores"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0368",
+  "answer_index": 0,
+  "answer_text": "Antes de iniciar la marcha.",
+  "source": {
+   "doc": "manual",
+   "page": 110,
+   "quote": "Acomodar correctamente los espejos retrovisores, justo antes de poner el vehículo en movimiento"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0369",
+  "answer_index": 0,
+  "answer_text": "Imagen A.",
+  "source": {
+   "doc": "manual",
+   "page": 110,
+   "quote": "Sólo debe reflejarse como máximo el 10% de la parte trasera del vehículo."
+  },
+  "confidence": "high",
+  "notes": "Image A: mirror shows the road with only a sliver of own car; B: own car fills about half the mirror."
+ },
+ {
+  "id": "q0370",
+  "answer_index": 1,
+  "answer_text": "Desde adentro hacia fuera y de afuera hacia adentro del vehículo.",
+  "source": {
+   "doc": "manual",
+   "page": 118,
+   "quote": "deben garantizar visibilidad en ambas direcciones, desde adentro hacia fuera y de afuera hacia adentro del vehículo"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0371",
+  "answer_index": 1,
+  "answer_text": "Se deben distinguir los ocupantes del vehículo a corta distancia.",
+  "source": {
+   "doc": "manual",
+   "page": 118,
+   "quote": "se deben distinguir a las personas que ocupan el vehículo a corta distancia"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0372",
+  "answer_index": 0,
+  "answer_text": "Al espacio a ser ocupado por el conductor y los pasajeros.",
+  "source": {
+   "doc": "manual",
+   "page": 117,
+   "quote": "El habitáculo es el espacio en el que viaja quien conduce y las personas acompañantes."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0373",
+  "answer_index": 0,
+  "answer_text": "Fríos.",
+  "source": {
+   "doc": "manual",
+   "page": 108,
+   "quote": "Para su medición es recomendable hacerlo con los neumáticos fríos"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0374",
+  "answer_index": 0,
+  "answer_text": "1,6 mm.",
+  "source": {
+   "doc": "manual",
+   "page": 108,
+   "quote": "el dibujo tiene una profundidad menor a 1,6 mm., deben ser reemplazados"
+  },
+  "confidence": "high",
+  "notes": "Image: tire."
+ },
+ {
+  "id": "q0375",
+  "answer_index": 1,
+  "answer_text": "La que indique el manual del usuario de ese automóvil.",
+  "source": {
+   "doc": "manual",
+   "page": 108,
+   "quote": "La presión adecuada está indicada en el manual del automóvil."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0376",
+  "answer_index": 2,
+  "answer_text": "Desacelerar lentamente y sujetar el volante.",
+  "source": {
+   "doc": "manual",
+   "page": 109,
+   "quote": "DESACELERAR LENTAMENTE y sujetar firmemente el volante."
+  },
+  "confidence": "high",
+  "notes": "Image: flat tire. OCR transcription of figure."
+ },
+ {
+  "id": "q0377",
+  "answer_index": 1,
+  "answer_text": "Sí, puede afectar al correcto control del vehículo.",
+  "source": {
+   "doc": "manual",
+   "page": 107,
+   "quote": "sin un funcionamiento adecuado es posible perder la estabilidad y el control del vehículo"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0378",
+  "answer_index": 1,
+  "answer_text": "Los elementos B, C y D.",
+  "source": {
+   "doc": "manual",
+   "page": 120,
+   "quote": "Es obligatorio llevar un chaleco de material reflectivo dentro del habitáculo del vehículo."
+  },
+  "confidence": "high",
+  "notes": "Image: A botiquín, B balizas triangulares, C chaleco, D matafuego, E barra de remolque. Balizas (p.119) and matafuego (p.120) are under \"Otros elementos de seguridad obligatorios\"; botiquín and cuarta de enganche are \"recomendables\" (p.121)."
+ },
+ {
+  "id": "q0379",
+  "answer_index": 1,
+  "answer_text": "Falso.",
+  "source": {
+   "doc": "manual",
+   "page": 120,
+   "quote": "Deberá ubicarse al alcance de la persona que conduce, dentro del habitáculo."
+  },
+  "confidence": "high",
+  "notes": "Image: extinguisher in the trunk."
+ },
+ {
+  "id": "q0380",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 120,
+   "quote": "Deberá ubicarse al alcance de la persona que conduce, dentro del habitáculo."
+  },
+  "confidence": "high",
+  "notes": "Image: extinguisher mounted at the front of the front seat, inside the cabin."
+ },
+ {
+  "id": "q0381",
+  "answer_index": 0,
+  "answer_text": "Sólo para advertir una situación potencialmente de peligro.",
+  "source": {
+   "doc": "manual",
+   "page": 110,
+   "quote": "Su uso corresponde sólo cuando se debe advertir de una situación potencialmente peligrosa a otras personas"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0382",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 117,
+   "quote": "Los objetos sueltos (como lentes, celular, llaves o similares) resultan muy peligrosos en caso de incidentes o maniobras bruscas"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0383",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 119,
+   "quote": "sin afectar la aerodinámica ni la visibilidad de quien conduce tapando alguna luz o sobresaliendo de los límites permitidos"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0384",
+  "answer_index": 0,
+  "answer_text": "Lo más pesado en el fondo del baúl, cerca del centro del auto. Eso ayuda a la estabilidad direccional y al comportamiento en las curvas.",
+  "source": {
+   "doc": "manual",
+   "page": 119,
+   "quote": "Es conveniente poner el equipaje más pesado en el fondo del baúl, cerca del centro del auto."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0385",
+  "answer_index": 2,
+  "answer_text": "Sí, es obligatorio y debe ser llevado dentro del habitáculo para poder utilizarlo en caso de necesitar descender a la calzada, frente a alguna causa de fuerza mayor.",
+  "source": {
+   "doc": "manual",
+   "page": 120,
+   "quote": "Es obligatorio llevar un chaleco de material reflectivo dentro del habitáculo del vehículo."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0386",
+  "answer_index": 2,
+  "answer_text": "El conductor.",
+  "source": {
+   "doc": "manual",
+   "page": 111,
+   "quote": "las personas conductoras son responsables de que todos los ocupantes lo utilicen"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0387",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 111,
+   "quote": "Minimizan las consecuencias de un siniestro una vez que éste ya ocurrió."
+  },
+  "confidence": "high",
+  "notes": "Image: AIRBAG label; airbag is listed among passive elements on the same page (OCR figure)."
+ },
+ {
+  "id": "q0388",
+  "answer_index": 1,
+  "answer_text": "Complementa el uso del cinturón de seguridad.",
+  "source": {
+   "doc": "manual",
+   "page": 114,
+   "quote": "Es complementario al cinturón de seguridad. No lo reemplaza"
+  },
+  "confidence": "high",
+  "notes": "Image: AIRBAG label."
+ },
+ {
+  "id": "q0389",
+  "answer_index": 2,
+  "answer_text": "Puede provocar lesiones graves.",
+  "source": {
+   "doc": "manual",
+   "page": 114,
+   "quote": "en el caso de no estar utilizando el cinturón de seguridad, el airbag puede provocar lesiones graves"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0390",
+  "answer_index": 0,
+  "answer_text": "Sí, ya que por su edad debe utilizarlo y las características del cinturón de seguridad (3 puntos) permite ajustarlo correctamente.",
+  "source": {
+   "doc": "manual",
+   "page": 116,
+   "quote": "Solamente puede ser utilizado en este asiento si cuenta con el cinturón abdominal y diagonal (3 puntos)"
+  },
+  "confidence": "high",
+  "notes": "Image: rear center seat has a 3-point belt. SRI mandatory up to 12 in CABA (p.114); national law 10 years does not apply."
+ },
+ {
+  "id": "q0391",
+  "answer_index": 2,
+  "answer_text": "12 años.",
+  "source": {
+   "doc": "manual",
+   "page": 114,
+   "quote": "la prohibición de viajar en los asientos delanteros desde el nacimiento hasta los 12 años"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0392",
+  "answer_index": 2,
+  "answer_text": "No, ya que estos dispositivos deben ir colocados en los asientos traseros.",
+  "source": {
+   "doc": "manual",
+   "page": 116,
+   "quote": "Nunca instalar en el asiento delantero."
+  },
+  "confidence": "high",
+  "notes": "Image: SRI installed on front passenger seat. OCR figure; also p.114 front-seat prohibition."
+ },
+ {
+  "id": "q0394",
+  "answer_index": 2,
+  "answer_text": "No, ya que la niña no utiliza el cinturón de seguridad del SRI.",
+  "source": {
+   "doc": "manual",
+   "page": 116,
+   "quote": "es fundamental chequear que se encuentre correctamente sujeto al arnés del SRI"
+  },
+  "confidence": "high",
+  "notes": "Image: girl sitting on a booster seat in the rear with no belt across her."
+ },
+ {
+  "id": "q0396",
+  "answer_index": 0,
+  "answer_text": "Sí. Lo establece la normativa para evitar lesiones graves en la zona cervical.",
+  "source": {
+   "doc": "manual",
+   "page": 113,
+   "quote": "La Ley establece que su uso es obligatorio para todas las personas ocupantes del vehículo."
+  },
+  "confidence": "high",
+  "notes": "Image: headrest circled."
+ },
+ {
+  "id": "q0397",
+  "answer_index": 1,
+  "answer_text": "Lesiones en la zona cervical.",
+  "source": {
+   "doc": "manual",
+   "page": 113,
+   "quote": "disminuye el “efecto látigo”, es decir, el movimiento entre la cabeza y el torso, evitando la contracción y extensión excesiva del cuello"
+  },
+  "confidence": "high",
+  "notes": "Image: headrest."
+ },
+ {
+  "id": "q0398",
+  "answer_index": 2,
+  "answer_text": "No, porque la obligación del uso del cinturón de seguridad es para todas las personas transportadas.",
+  "source": {
+   "doc": "manual",
+   "page": 111,
+   "quote": "Todas las personas deben utilizarlo, independientemente que estén en los asientos delanteros o traseros."
+  },
+  "confidence": "high",
+  "notes": "Image: front occupants belted, rear passenger without belt."
+ },
+ {
+  "id": "q0399",
+  "answer_index": 2,
+  "answer_text": "Sí, porque su uso es obligatorio para todos los ocupantes.",
+  "source": {
+   "doc": "manual",
+   "page": 111,
+   "quote": "Se debe usar siempre, incluso en trayectos cortos o a baja velocidad."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0400",
+  "answer_index": 1,
+  "answer_text": "Imagen B.",
+  "source": {
+   "doc": "manual",
+   "page": 112,
+   "quote": "Debe colocarse sobre los huesos de la cadera, siempre por debajo del abdomen."
+  },
+  "confidence": "high",
+  "notes": "Image A: lap belt crosses the belly; B: lap belt below the belly."
+ },
+ {
+  "id": "q0401",
+  "answer_index": 0,
+  "answer_text": "En cualquier asiento pero siempre con el cinturón de seguridad debidamente sujeto.",
+  "source": {
+   "doc": "manual",
+   "page": 114,
+   "quote": "Si supera la edad, estatura y peso puede circular en cualquier asiento del vehículo haciendo uso del cinturón de seguridad de tres puntos."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0402",
+  "answer_index": 0,
+  "answer_text": "No, porque pasa por el abdomen y debería hacerlo por los huesos de la cadera.",
+  "source": {
+   "doc": "manual",
+   "page": 112,
+   "quote": "Debe colocarse sobre los huesos de la cadera, siempre por debajo del abdomen."
+  },
+  "confidence": "high",
+  "notes": "Image: lap belt over the belly."
+ },
+ {
+  "id": "q0403",
+  "answer_index": 0,
+  "answer_text": "Opción A.",
+  "source": {
+   "doc": "manual",
+   "page": 112,
+   "quote": "Debe colocarse sobre los huesos de la cadera, siempre por debajo del abdomen."
+  },
+  "confidence": "high",
+  "notes": "Image A: lap belt low over hips; B: lap belt over the belly."
+ },
+ {
+  "id": "q0404",
+  "answer_index": 2,
+  "answer_text": "No, ya que las mascotas deben ser transportadas en los asientos traseros sujetos con arnés o sistema de retención correspondiente.",
+  "source": {
+   "doc": "manual",
+   "page": 118,
+   "quote": "Siempre atrás, con el arnés de sujeción correspondiente."
+  },
+  "confidence": "high",
+  "notes": "Image: dog loose on front passenger's lap."
+ },
+ {
+  "id": "q0405",
+  "answer_index": 1,
+  "answer_text": "Personas trabajando.",
+  "source": {
+   "doc": "manual",
+   "page": 193,
+   "quote": "[PERSONAS TRABAJANDO] PERSONAS TRABAJANDO"
+  },
+  "confidence": "high",
+  "notes": "Image: orange rhombus with two workers (transitoria). OCR label."
+ },
+ {
+  "id": "q0406",
+  "answer_index": 1,
+  "answer_text": "Vuelos a baja altura de aviones sobre la vía, por la proximidad de aeródromo o aeropuerto.",
+  "source": {
+   "doc": "manual",
+   "page": 188,
+   "quote": "ANIMALES SUELTOS (Ciervo) CORREDOR AÉREO"
+  },
+  "confidence": "high",
+  "notes": "Image: airplane on yellow rhombus = \"Corredor aéreo\" (preventive, riesgo eventual). Manual gives the name only; B is the only warning reading. OCR label."
+ },
+ {
+  "id": "q0408",
+  "answer_index": 0,
+  "answer_text": "Cruce de jinetes.",
+  "source": {
+   "doc": "manual",
+   "page": 188,
+   "quote": "CRUCE DE CICLISTAS JINETES"
+  },
+  "confidence": "high",
+  "notes": "Image: rider on horse = \"Jinetes\" (preventive). OCR label."
+ },
+ {
+  "id": "q0409",
+  "answer_index": 1,
+  "answer_text": "Camino sinuoso.",
+  "source": {
+   "doc": "manual",
+   "page": 187,
+   "quote": "CURVA (En \"S\") CAMINO SINUOSO"
+  },
+  "confidence": "high",
+  "notes": "Image: arrow with several bends, matches \"Camino sinuoso\" in PDF p.187. OCR label."
+ },
+ {
+  "id": "q0410",
+  "answer_index": 0,
+  "answer_text": "Aproximación a un puente levadizo, rotatorio o flotante.",
+  "source": {
+   "doc": "manual",
+   "page": 187,
+   "quote": "PUENTE ANGOSTO PUENTE MÓVIL"
+  },
+  "confidence": "high",
+  "notes": "Image: bridge halves lifting over water = \"Puente móvil\". OCR label."
+ },
+ {
+  "id": "q0411",
+  "answer_index": 2,
+  "answer_text": "Encrucijada (bifurcación).",
+  "source": {
+   "doc": "manual",
+   "page": 187,
+   "quote": "ENCRUCIJADA (Bifurcación)"
+  },
+  "confidence": "high",
+  "notes": "Image: Y shape, labeled Encrucijada (Bifurcación) in PDF p.187. OCR label."
+ },
+ {
+  "id": "q0412",
+  "answer_index": 1,
+  "answer_text": "Encrucijada (bifurcación).",
+  "source": {
+   "doc": "manual",
+   "page": 187,
+   "quote": "ENCRUCIJADA (Bifurcación)"
+  },
+  "confidence": "high",
+  "notes": "Image: T shape; the manual (PDF p.187) labels the T sign also as Encrucijada (Bifurcación). OCR label."
+ },
+ {
+  "id": "q0413",
+  "answer_index": 0,
+  "answer_text": "Túnel.",
+  "source": {
+   "doc": "manual",
+   "page": 187,
+   "quote": "DERRUMBES TÚNEL"
+  },
+  "confidence": "high",
+  "notes": "Image: tunnel with car = \"Túnel\" (PDF p.187). OCR label."
+ },
+ {
+  "id": "q0414",
+  "answer_index": 2,
+  "answer_text": "Incorporación de tránsito lateral.",
+  "source": {
+   "doc": "manual",
+   "page": 187,
+   "quote": "INCORPORACIÓN DE TRÁNSITO LATERAL"
+  },
+  "confidence": "high",
+  "notes": "Image: main arrow with lateral merging line. OCR label."
+ },
+ {
+  "id": "q0415",
+  "answer_index": 0,
+  "answer_text": "Inicio de doble circulación.",
+  "source": {
+   "doc": "manual",
+   "page": 187,
+   "quote": "INICIO DE DOBLE CIRCULACIÓN"
+  },
+  "confidence": "high",
+  "notes": "Image: two opposite arrows. OCR label."
+ },
+ {
+  "id": "q0416",
+  "answer_index": 0,
+  "answer_text": "Rotonda.",
+  "source": {
+   "doc": "manual",
+   "page": 187,
+   "quote": "CALZADA DIVIDIDA ROTONDA"
+  },
+  "confidence": "high",
+  "notes": "Image: circular arrows = \"Rotonda\". OCR label."
+ },
+ {
+  "id": "q0417",
+  "answer_index": 0,
+  "answer_text": "Indica que de la elevación próxima a la ruta, pueden desprenderse rocas o partes que ruedan sobre la calzada.",
+  "source": {
+   "doc": "manual",
+   "page": 187,
+   "quote": "PROYECCIÓN DE PIEDRAS DERRUMBES"
+  },
+  "confidence": "high",
+  "notes": "Image: car with rocks falling from a slope = \"Derrumbes\" pictogram (PDF p.187). Manual gives the label only; A is the only option describing a rockfall. OCR label."
+ },
+ {
+  "id": "q0418",
+  "answer_index": 1,
+  "answer_text": "Zona escolar.",
+  "source": {
+   "doc": "manual",
+   "page": 188,
+   "quote": "Posibilidad de riesgo eventual ESCOLARES"
+  },
+  "confidence": "high",
+  "notes": "Image: child carrying a school bag = \"Escolares\" pictogram (PDF p.188), distinct from \"Niños\" (child with ball). OCR label."
+ },
+ {
+  "id": "q0419",
+  "answer_index": 1,
+  "answer_text": "Calzada dividida.",
+  "source": {
+   "doc": "manual",
+   "page": 187,
+   "quote": "CALZADA DIVIDIDA"
+  },
+  "confidence": "high",
+  "notes": "Image matches \"Calzada dividida\" pictogram (PDF p.187). OCR label."
+ },
+ {
+  "id": "q0420",
+  "answer_index": 2,
+  "answer_text": "Estrechamiento (en las dos manos).",
+  "source": {
+   "doc": "manual",
+   "page": 187,
+   "quote": "ESTRECHAMIENTO (Ambas manos)"
+  },
+  "confidence": "high",
+  "notes": "Image: both edges converge = \"Estrechamiento (Ambas manos)\" (PDF p.187). OCR label."
+ },
+ {
+  "id": "q0421",
+  "answer_index": 0,
+  "answer_text": "Cruce de peatones (Peligro máximo).",
+  "source": {
+   "doc": "manual",
+   "page": 188,
+   "quote": "CURVA CERRADA CRUCE DE PEATONES"
+  },
+  "confidence": "high",
+  "notes": "Image: red-bordered triangle with pedestrian on crosswalk, under \"Advertencias de máximo peligro\". OCR label."
+ },
+ {
+  "id": "q0422",
+  "answer_index": 0,
+  "answer_text": "La señal A.",
+  "source": {
+   "doc": "manual",
+   "page": 188,
+   "quote": "CURVA CERRADA CRUCE DE PEATONES"
+  },
+  "confidence": "high",
+  "notes": "Image A: red triangle with pedestrian (máximo peligro). B is a regulatory circle, C is \"Escolares\". OCR label."
+ },
+ {
+  "id": "q0423",
+  "answer_index": 0,
+  "answer_text": "Cruce ferroviario.",
+  "source": {
+   "doc": "manual",
+   "page": 188,
+   "quote": "Advertencias de máximo peligro CRUCE FERROVIARIO"
+  },
+  "confidence": "high",
+  "notes": "Image: red triangle with locomotive. OCR label."
+ },
+ {
+  "id": "q0424",
+  "answer_index": 1,
+  "answer_text": "Se aproxima una curva cerrada.",
+  "source": {
+   "doc": "manual",
+   "page": 188,
+   "quote": "CRUZ DE SAN ANDRÉS (Mas de dos vías) CURVA CERRADA"
+  },
+  "confidence": "high",
+  "notes": "Image: red triangle with sharp-curve arrow = \"Curva cerrada\" (PDF p.188). OCR label."
+ },
+ {
+  "id": "q0425",
+  "answer_index": 0,
+  "answer_text": "Cruce Ferroviario (Más de dos vías).",
+  "source": {
+   "doc": "manual",
+   "page": 188,
+   "quote": "CRUZ DE SAN ANDRÉS (Mas de dos vías)"
+  },
+  "confidence": "high",
+  "notes": "Image: double St Andrew's cross = railway crossing with more than two tracks. OCR label."
+ },
+ {
+  "id": "q0426",
+  "answer_index": 0,
+  "answer_text": "Paneles de prevención.",
+  "source": {
+   "doc": "manual",
+   "page": 188,
+   "quote": "PANELES DE PREVENCIÓN (Aproximación)"
+  },
+  "confidence": "high",
+  "notes": "Image: three panels with 1, 2, 3 red stripes. OCR label."
+ },
+ {
+  "id": "q0427",
+  "answer_index": 0,
+  "answer_text": "Panel de Prevención (Objeto Rígido).",
+  "source": {
+   "doc": "manual",
+   "page": 188,
+   "quote": "PANELES DE PREVENCIÓN (Objeto rígido)"
+  },
+  "confidence": "high",
+  "notes": "Image: single panel with diagonal red/white stripes. OCR label."
+ },
+ {
+  "id": "q0428",
+  "answer_index": 2,
+  "answer_text": "Panel de Prevención (Curva).",
+  "source": {
+   "doc": "manual",
+   "page": 188,
+   "quote": "PANELES DE PREVENCIÓN (Curva / chevrón)"
+  },
+  "confidence": "high",
+  "notes": "Image: red chevron. OCR label."
+ },
+ {
+  "id": "q0431",
+  "answer_index": 1,
+  "answer_text": "Indica que la vía ante la cual se encuentra tiene sentido de circulación opuesto, y por lo tanto no se puede ingresar.",
+  "source": {
+   "doc": "manual",
+   "page": 185,
+   "quote": "NO AVANZAR CONTRAMANO"
+  },
+  "confidence": "high",
+  "notes": "Image: red disc with white horizontal bar = \"Contramano\" (PDF p.185). Manual gives label only. OCR label."
+ },
+ {
+  "id": "q0432",
+  "answer_index": 1,
+  "answer_text": "Que hay un giro obligatorio hacia la derecha.",
+  "source": {
+   "doc": "manual",
+   "page": 186,
+   "quote": "GIRO OBLIGATORIO (Derecha)"
+  },
+  "confidence": "high",
+  "notes": "Image matches \"Giro obligatorio (Derecha)\" (PDF p.186). OCR label."
+ },
+ {
+  "id": "q0433",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 186,
+   "quote": "GIRO OBLIGATORIO (Derecha)"
+  },
+  "confidence": "high",
+  "notes": "Image: same \"Giro obligatorio (Derecha)\" sign. OCR label."
+ },
+ {
+  "id": "q0436",
+  "answer_index": 1,
+  "answer_text": "Que es un carril de uso exclusivo para ciclistas.",
+  "source": {
+   "doc": "manual",
+   "page": 186,
+   "quote": "CIRCULACIÓN EXCLUSIVA (Bicicleta)"
+  },
+  "confidence": "high",
+  "notes": "Image: blue disc, red border, bicycle. OCR label."
+ },
+ {
+  "id": "q0437",
+  "answer_index": 1,
+  "answer_text": "Indica al ciclista que es obligatorio descender de la bicicleta a partir de donde se encuentra la señal.",
+  "source": {
+   "doc": "manual",
+   "page": 186,
+   "quote": "DESCIENDA DE LA BICICLETA"
+  },
+  "confidence": "high",
+  "notes": "Image: red-bordered circle with person walking a bicycle (PDF p.186 pictogram). OCR label."
+ },
+ {
+  "id": "q0440",
+  "answer_index": 1,
+  "answer_text": "Indica que el carril sobre el que se encuentra la señal, es de uso exclusivo para motocicletas y ciclomotores.",
+  "source": {
+   "doc": "manual",
+   "page": 186,
+   "quote": "CIRCULACIÓN EXCLUSIVA (Moto)"
+  },
+  "confidence": "high",
+  "notes": "Image: blue disc, red border, motorcycle. OCR label."
+ },
+ {
+  "id": "q0441",
+  "answer_index": 0,
+  "answer_text": "Que no se puede circular a una velocidad inferior a 35 km/h en esa vía.",
+  "source": {
+   "doc": "manual",
+   "page": 186,
+   "quote": "[35] LÍMITE DE VELOCIDAD MÍNIMA"
+  },
+  "confidence": "high",
+  "notes": "Image: 35 on blue disc with red border. OCR label."
+ },
+ {
+  "id": "q0442",
+  "answer_index": 1,
+  "answer_text": "Prohibición de Cambiar de Carril.",
+  "source": {
+   "doc": "manual",
+   "page": 185,
+   "quote": "NO CAMBIAR DE CARRIL"
+  },
+  "confidence": "high",
+  "notes": "Image matches \"No cambiar de carril\" pictogram (PDF p.185). OCR label."
+ },
+ {
+  "id": "q0443",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 189,
+   "quote": "CAMINO O CALLE SIN SALIDA"
+  },
+  "confidence": "high",
+  "notes": "Image: blue square with red bar over white stem (PDF p.189 pictogram). OCR label."
+ },
+ {
+  "id": "q0444",
+  "answer_index": 1,
+  "answer_text": "Dirección permitida en ambos sentidos.",
+  "source": {
+   "doc": "manual",
+   "page": 189,
+   "quote": "DIRECCIONES PERMITIDAS (Ambas direcciones)"
+  },
+  "confidence": "high",
+  "notes": "Image: blue disc with two diverging diagonal arrows = \"Direcciones permitidas (Ambas direcciones)\" (PDF p.189). OCR label."
+ },
+ {
+  "id": "q0445",
+  "answer_index": 0,
+  "answer_text": "Desvío por cambio de sentido de circulación.",
+  "source": {
+   "doc": "manual",
+   "page": 189,
+   "quote": "DESVÍO POR CAMBIO DE SENTIDO DE CIRCULACIÓN"
+  },
+  "confidence": "high",
+  "notes": "Image: \"ATENCIÓN\" diagram sign. OCR label."
+ },
+ {
+  "id": "q0446",
+  "answer_index": 0,
+  "answer_text": "Comienzo de autopista.",
+  "source": {
+   "doc": "manual",
+   "page": 189,
+   "quote": "COMIENZO DE AUTOPISTA"
+  },
+  "confidence": "high",
+  "notes": "OCR label."
+ },
+ {
+  "id": "q0447",
+  "answer_index": 2,
+  "answer_text": "Fin de autopista.",
+  "source": {
+   "doc": "manual",
+   "page": 189,
+   "quote": "FIN DE AUTOPISTA"
+  },
+  "confidence": "high",
+  "notes": "Image: autopista sign crossed by a red bar. OCR label."
+ },
+ {
+  "id": "q0448",
+  "answer_index": 2,
+  "answer_text": "Dirección permitida hacia la izquierda.",
+  "source": {
+   "doc": "manual",
+   "page": 189,
+   "quote": "DIRECCIONES PERMITIDAS (Izquierda)"
+  },
+  "confidence": "high",
+  "notes": "Image: blue disc with straight left arrow = \"Direcciones permitidas (Izquierda)\" (PDF p.189); \"Permitido girar\" uses a bent arrow. OCR label."
+ },
+ {
+  "id": "q0449",
+  "answer_index": 0,
+  "answer_text": "Verdadero.",
+  "source": {
+   "doc": "manual",
+   "page": 192,
+   "quote": "Una señal de Estrella Amarilla significa que, en el lugar en donde está instalada, hubo una víctima fatal por un incidente de tránsito"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q0450",
+  "answer_index": 1,
+  "answer_text": "La existencia de un puesto sanitario o de socorro.",
+  "source": {
+   "doc": "manual",
+   "page": 191,
+   "quote": "[PUESTO SANITARIO] PUESTO SANITARIO"
+  },
+  "confidence": "high",
+  "notes": "Image: red cross on blue/white service sign. OCR label."
+ },
+ {
+  "id": "q0451",
+  "answer_index": 1,
+  "answer_text": "Gomería.",
+  "source": {
+   "doc": "manual",
+   "page": 191,
+   "quote": "[GOMERÍA] GOMERÍA"
+  },
+  "confidence": "high",
+  "notes": "Image: tire pictogram service sign. OCR label."
+ },
+ {
+  "id": "q0452",
+  "answer_index": 0,
+  "answer_text": "Existencia de un teatro, en las inmediaciones.",
+  "source": {
+   "doc": "manual",
+   "page": 191,
+   "quote": "[TEATRO] TEATRO"
+  },
+  "confidence": "high",
+  "notes": "Informative tourist/service sign. OCR label."
+ },
+ {
+  "id": "q0453",
+  "answer_index": 1,
+  "answer_text": "Existencia de terminal de ómnibus, en las inmediaciones.",
+  "source": {
+   "doc": "manual",
+   "page": 191,
+   "quote": "[TERMINAL DE ÓMNIBUS] TERMINAL DE ÓMNIBUS"
+  },
+  "confidence": "high",
+  "notes": "Informative service sign. OCR label."
+ },
+ {
+  "id": "q0454",
+  "answer_index": 2,
+  "answer_text": "Existencia de una plaza, en las inmediaciones.",
+  "source": {
+   "doc": "manual",
+   "page": 191,
+   "quote": "[PUNTO PANORÁMICO] PUNTO PANORÁMICO [PLAZA] PLAZA"
+  },
+  "confidence": "high",
+  "notes": "Informative service sign. OCR label."
+ },
+ {
+  "id": "q0455",
+  "answer_index": 1,
+  "answer_text": "Existencia de un estacionamiento vehicular, en las inmediaciones.",
+  "source": {
+   "doc": "manual",
+   "page": 191,
+   "quote": "[E / ESTACIONAMIENTO] ESTACIONAMIENTO"
+  },
+  "confidence": "high",
+  "notes": "Image: \"E ESTACIONAMIENTO\" sign listed under \"Información turística y de servicios\" (not the round \"Estacionamiento permitido\"). OCR label."
+ },
+ {
+  "id": "q0456",
+  "answer_index": 2,
+  "answer_text": "La señal C.",
+  "source": {
+   "doc": "manual",
+   "page": 190,
+   "quote": "[4] RUTA PROVINCIAL"
+  },
+  "confidence": "high",
+  "notes": "Image C: rectangle with 4 = provincial (PDF p.190). A = Panamericana, B = nacional. OCR label."
+ },
+ {
+  "id": "q0457",
+  "answer_index": 1,
+  "answer_text": "Ruta Provincial N°5.",
+  "source": {
+   "doc": "manual",
+   "page": 190,
+   "quote": "[4] RUTA PROVINCIAL"
+  },
+  "confidence": "low",
+  "notes": "Image: small rectangular black-bordered \"5\" plate on a post, matches the provincial-route shape (nacional is a shield). Small/blurred image; could be mistaken for a kilometer marker."
+ },
+ {
+  "id": "q0458",
+  "answer_index": 0,
+  "answer_text": "Ruta Nacional N°3.",
+  "source": {
+   "doc": "manual",
+   "page": 190,
+   "quote": "[2] RUTA NACIONAL"
+  },
+  "confidence": "high",
+  "notes": "Image: shield-shaped sign with 3 = ruta nacional shape (PDF p.190). OCR label."
+ },
+ {
+  "id": "q1001",
+  "answer_index": 0,
+  "answer_text": "Con más de 0,5 gramos de alcohol por litro de sangre.",
+  "source": {
+   "doc": "manual",
+   "page": 91,
+   "quote": "Está prohibido conducir cualquier tipo de vehículo con más de 0,5 gramos de alcohol por litro de sangre."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1002",
+  "answer_index": 0,
+  "answer_text": "0,0 g/l durante los dos años en que mantiene la condición de principiante.",
+  "source": {
+   "doc": "manual",
+   "page": 47,
+   "quote": "No podrán circular con más de 0,0 gramos de alcohol por litro de sangre durante los dos años en que mantienen la condición de principiante."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1003",
+  "answer_index": 0,
+  "answer_text": "70 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 47,
+   "quote": "Durante los primeros 6 meses, no podrán circular por arterias donde se permitan velocidades superiores a 70 km/h"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1004",
+  "answer_index": 0,
+  "answer_text": "En la parte inferior del parabrisas y en la luneta.",
+  "source": {
+   "doc": "manual",
+   "page": 47,
+   "quote": "se lo deberá exhibir en la parte inferior del parabrisas y en la luneta"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1005",
+  "answer_index": 0,
+  "answer_text": "0,00 g/l.",
+  "source": {
+   "doc": "manual",
+   "page": 91,
+   "quote": "PROFESIONAL: 0.00 g/l"
+  },
+  "confidence": "high",
+  "notes": "OCR transcription of alcohol limits figure."
+ },
+ {
+  "id": "q1006",
+  "answer_index": 0,
+  "answer_text": "Responsabilidad contravencional.",
+  "source": {
+   "doc": "manual",
+   "page": 45,
+   "quote": "conducir un vehículo con un nivel de alcohol en sangre igual o superior a un (1.0) gramo de alcohol por litro de sangre"
+  },
+  "confidence": "high",
+  "notes": "Listed under \"Responsabilidad contravencional\"."
+ },
+ {
+  "id": "q1007",
+  "answer_index": 0,
+  "answer_text": "40 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 72,
+   "quote": "Calles y colectoras de vías rápidas: 40"
+  },
+  "confidence": "high",
+  "notes": "OCR of speed figure."
+ },
+ {
+  "id": "q1008",
+  "answer_index": 0,
+  "answer_text": "60 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 72,
+   "quote": "Calles y colectoras de vías rápidas: 40 Avenidas: 60"
+  },
+  "confidence": "high",
+  "notes": "OCR of speed figure."
+ },
+ {
+  "id": "q1009",
+  "answer_index": 0,
+  "answer_text": "100 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 72,
+   "quote": "Autopistas CABA: 100"
+  },
+  "confidence": "high",
+  "notes": "OCR of speed figure."
+ },
+ {
+  "id": "q1010",
+  "answer_index": 0,
+  "answer_text": "20 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 72,
+   "quote": "Pasajes y calles de convivencia: 20"
+  },
+  "confidence": "high",
+  "notes": "OCR of speed figure."
+ },
+ {
+  "id": "q1011",
+  "answer_index": 0,
+  "answer_text": "40 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 72,
+   "quote": "40: Av. Corrientes Entre las calles Junín y Libertad"
+  },
+  "confidence": "high",
+  "notes": "OCR of speed figure."
+ },
+ {
+  "id": "q1012",
+  "answer_index": 0,
+  "answer_text": "70 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 72,
+   "quote": "Av. Brig. Gral Juan Facundo Quiroga Av. Costanera Rafael Obligado"
+  },
+  "confidence": "high",
+  "notes": "Listed under 70 in the OCR of the speed figure."
+ },
+ {
+  "id": "q1013",
+  "answer_index": 0,
+  "answer_text": "100 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 72,
+   "quote": "100: Av. Intendente Cantilo Av. Leopoldo Lugones"
+  },
+  "confidence": "high",
+  "notes": "OCR of speed figure."
+ },
+ {
+  "id": "q1014",
+  "answer_index": 0,
+  "answer_text": "80 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 72,
+   "quote": "80: Av. Gral Paz Entre Au Ingeniero Pascual Palazzo (Acceso Norte) y Av. 27 de Febrero41"
+  },
+  "confidence": "high",
+  "notes": "Footnote 41: \"En su calzada central\". OCR of speed figure."
+ },
+ {
+  "id": "q1015",
+  "answer_index": 0,
+  "answer_text": "A la mitad de los límites máximos fijados para cada tipo de arteria.",
+  "source": {
+   "doc": "manual",
+   "page": 73,
+   "quote": "Los límites mínimos de velocidad se establecen a la mitad de los límites máximos fijados para cada tipo de arteria."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1016",
+  "answer_index": 0,
+  "answer_text": "Aproximadamente 1 segundo.",
+  "source": {
+   "doc": "manual",
+   "page": 70,
+   "quote": "siendo el promedio de 1 segundo aproximadamente"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1017",
+  "answer_index": 0,
+  "answer_text": "La suma de la distancia de reacción más la distancia de frenado.",
+  "source": {
+   "doc": "manual",
+   "page": 71,
+   "quote": "Distancia de detención: es la suma de la distancia de reacción más la distancia de frenado."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1018",
+  "answer_index": 0,
+  "answer_text": "34 m.",
+  "source": {
+   "doc": "manual",
+   "page": 70,
+   "quote": "50 km/h, asfalto mojado: 14 + 20 = 34 m"
+  },
+  "confidence": "high",
+  "notes": "OCR transcription of chart."
+ },
+ {
+  "id": "q1019",
+  "answer_index": 0,
+  "answer_text": "Aumentarla de 2 segundos a 4 segundos.",
+  "source": {
+   "doc": "manual",
+   "page": 79,
+   "quote": "Aumentar la distancia de seguridad entre vehículos, de 2 seg. a 4 seg."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1020",
+  "answer_index": 0,
+  "answer_text": "60 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 79,
+   "quote": "2 “V” invertidas, la velocidad máxima es de 60 km/h."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1021",
+  "answer_index": 0,
+  "answer_text": "30 metros antes.",
+  "source": {
+   "doc": "manual",
+   "page": 75,
+   "quote": "Anticipar la maniobra 30 mts. antes con la luz de giro correspondiente."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1022",
+  "answer_index": 0,
+  "answer_text": "Al menos 5 segundos.",
+  "source": {
+   "doc": "manual",
+   "page": 68,
+   "quote": "debe accionarse la luz del lado correspondiente al menos 5 segundos para advertir que se desea cambiar de carril"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1023",
+  "answer_index": 0,
+  "answer_text": "Av. Intendente Cantilo, Av. Leopoldo Lugones y Av. Gral. Paz.",
+  "source": {
+   "doc": "manual",
+   "page": 67,
+   "quote": "Av. Intendente Cantilo, Av. Leopoldo Lugones y Av. Gral. Paz, durante las 24 h"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1024",
+  "answer_index": 0,
+  "answer_text": "Entre 4 y 7 segundos.",
+  "source": {
+   "doc": "manual",
+   "page": 67,
+   "quote": "una ceguera temporaria de entre 4 y 7 segundos"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1025",
+  "answer_index": 0,
+  "answer_text": "1,5 metros.",
+  "source": {
+   "doc": "manual",
+   "page": 35,
+   "quote": "en el caso de querer sobrepasarla, se debe dejar una distancia lateral de 1.5 mts."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1026",
+  "answer_index": 0,
+  "answer_text": "Sólo quienes tengan menos de 12 años, a la menor velocidad posible y respetando la prioridad peatonal.",
+  "source": {
+   "doc": "manual",
+   "page": 33,
+   "quote": "En veredas: sólo podrán circular quienes tengan menos de 12 años, a la menor velocidad posible y respetando la prioridad de paso peatonal."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1027",
+  "answer_index": 0,
+  "answer_text": "25 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 33,
+   "quote": "La velocidad máxima permitida para circular es de 25 km/h."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1028",
+  "answer_index": 0,
+  "answer_text": "16 años.",
+  "source": {
+   "doc": "manual",
+   "page": 38,
+   "quote": "Edad mínima para su conducción: 16 años."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1029",
+  "answer_index": 0,
+  "answer_text": "Por las veredas, autopistas y otras vías rápidas, la Av. 9 de Julio y las arterias peatonales.",
+  "source": {
+   "doc": "manual",
+   "page": 38,
+   "quote": "Circular por las veredas, autopistas y otras vías rápidas, Av. 9 de Julio y arterias peatonales."
+  },
+  "confidence": "high",
+  "notes": "Listed under \"Prohibiciones\"."
+ },
+ {
+  "id": "q1030",
+  "answer_index": 0,
+  "answer_text": "A partir del cuarto año de antigüedad cumplido o a los 60.000 km (con tolerancia de 4.000 km), lo que suceda primero.",
+  "source": {
+   "doc": "manual",
+   "page": 49,
+   "quote": "realizan obligatoriamente su primera revisión a partir del cuarto año de antigüedad cumplido"
+  },
+  "confidence": "high",
+  "notes": "Same sentence: \"o a los 60.000 kilómetros, con una tolerancia de hasta 4.000 kilómetros, lo que suceda primero\"."
+ },
+ {
+  "id": "q1031",
+  "answer_index": 0,
+  "answer_text": "2 años.",
+  "source": {
+   "doc": "manual",
+   "page": 49,
+   "quote": "la VTV tiene una vigencia de 2 años hasta el octavo año de antigüedad o hasta los 80.000 km recorridos"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1032",
+  "answer_index": 0,
+  "answer_text": "60 días hábiles.",
+  "source": {
+   "doc": "manual",
+   "page": 50,
+   "quote": "Se cuenta con un plazo de 60 días hábiles para resolver el inconveniente y volver a verificar sin cargo"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1033",
+  "answer_index": 0,
+  "answer_text": "No, el vehículo no está en condiciones de circular.",
+  "source": {
+   "doc": "manual",
+   "page": 50,
+   "quote": "El vehículo no está en condiciones de circular"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1034",
+  "answer_index": 0,
+  "answer_text": "Dentro de los 30 días de patentamiento.",
+  "source": {
+   "doc": "manual",
+   "page": 50,
+   "quote": "está obligado a grabar sus autopartes dentro de los 30 días de patentamiento"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1035",
+  "answer_index": 0,
+  "answer_text": "Si el vencimiento no superó el año; después se tramita como un otorgamiento.",
+  "source": {
+   "doc": "manual",
+   "page": 46,
+   "quote": "se puede realizar la renovación si el vencimiento no superó el año. Si supera ese plazo, se debe volver a tramitar como si se tratase de un otorgamiento."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1036",
+  "answer_index": 0,
+  "answer_text": "17 años.",
+  "source": {
+   "doc": "manual",
+   "page": 46,
+   "quote": "Edad mínima: 16 años para ciclomotores y 17 años para las restantes categorías"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1037",
+  "answer_index": 0,
+  "answer_text": "No; por eso puede requerirse el DNI para verificar que coincida con los datos de la licencia.",
+  "source": {
+   "doc": "manual",
+   "page": 46,
+   "quote": "Puede ser requerido para verificar que coincida con los datos de la licencia de conducir, ya que ésta no sirve como documento que acredite identidad."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1038",
+  "answer_index": 0,
+  "answer_text": "20 puntos.",
+  "source": {
+   "doc": "manual",
+   "page": 55,
+   "quote": "(20 puntos al obtenerla por primera vez)"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1039",
+  "answer_index": 0,
+  "answer_text": "A los tres años desde la última infracción.",
+  "source": {
+   "doc": "manual",
+   "page": 55,
+   "quote": "Si la persona no ha perdido todos sus puntos en el lapso de tres años desde la última infracción, los descuentos quedarán sin efecto."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1040",
+  "answer_index": 0,
+  "answer_text": "3 días hábiles.",
+  "source": {
+   "doc": "manual",
+   "page": 55,
+   "quote": "que la habilitará a conducir sólo por un plazo máximo de 3 días hábiles"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1041",
+  "answer_index": 0,
+  "answer_text": "A partir de los 16 años.",
+  "source": {
+   "doc": "manual",
+   "page": 45,
+   "quote": "A partir de los 16 años cualquier persona es responsable penal de sus actos"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1042",
+  "answer_index": 0,
+  "answer_text": "A 30 y 60 metros del vehículo.",
+  "source": {
+   "doc": "manual",
+   "page": 51,
+   "quote": "En ciudad, lo recomendable es ubicar las balizas portátiles a una distancia de 30 y 60 metros respecto del vehículo."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1043",
+  "answer_index": 0,
+  "answer_text": "Proteger, alertar, socorrer.",
+  "source": {
+   "doc": "manual",
+   "page": 51,
+   "quote": "Destacamos brevemente los tres pasos a seguir: Proteger-Alertar-Socorrer."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1044",
+  "answer_index": 0,
+  "answer_text": "*287.",
+  "source": {
+   "doc": "manual",
+   "page": 51,
+   "quote": "(para AUSA llamar al *287 y para AUSOL al 140)"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1045",
+  "answer_index": 0,
+  "answer_text": "Inmediatamente al servicio de Emergencias Médicas 107 y luego al 911.",
+  "source": {
+   "doc": "manual",
+   "page": 52,
+   "quote": "llamar inmediatamente al servicio de Emergencias Médicas 107 y luego al 911"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1046",
+  "answer_index": 0,
+  "answer_text": "No retirarlo, a menos que haya vómito o asfixia.",
+  "source": {
+   "doc": "manual",
+   "page": 53,
+   "quote": "Si tiene casco, no retirarlo, a menos que haya vómito o asfixia."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1047",
+  "answer_index": 0,
+  "answer_text": "Dentro de las 72 horas.",
+  "source": {
+   "doc": "guia",
+   "page": 7,
+   "quote": "Llamá a tu compañía aseguradora para informar sobre el siniestro (dentro de las 72 hs)."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1048",
+  "answer_index": 0,
+  "answer_text": "3 años desde el siniestro.",
+  "source": {
+   "doc": "guia",
+   "page": 14,
+   "quote": "Existe un plazo de 3 años desde el momento del siniestro para presentar el reclamo ante la compañía de seguros del tercero involucrado"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1049",
+  "answer_index": 0,
+  "answer_text": "2 minutos.",
+  "source": {
+   "doc": "manual",
+   "page": 7,
+   "quote": "toda inmovilización de un vehículo cuya duración no exceda de 2 minutos, y sin que lo abandone su conductor/a"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1050",
+  "answer_index": 0,
+  "answer_text": "A 20 centímetros.",
+  "source": {
+   "doc": "manual",
+   "page": 85,
+   "quote": "En paralelo al cordón, aproximadamente a 20 centímetros del mismo"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1051",
+  "answer_index": 0,
+  "answer_text": "A menos de 50 metros a cada lado.",
+  "source": {
+   "doc": "manual",
+   "page": 85,
+   "quote": "A menos de 50 metros a cada lado de los pasos ferroviarios a nivel."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1052",
+  "answer_index": 0,
+  "answer_text": "5 metros.",
+  "source": {
+   "doc": "manual",
+   "page": 83,
+   "quote": "la detención de un vehículo debe guardar una distancia mínima de 5 metros de los rieles"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1053",
+  "answer_index": 0,
+  "answer_text": "Los días hábiles, entre las 7 y las 21 horas.",
+  "source": {
+   "doc": "manual",
+   "page": 84,
+   "quote": "En avenidas, junto a ambas aceras los días hábiles* entre las 7 y las 21 horas."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1054",
+  "answer_index": 0,
+  "answer_text": "En los pasajes cuyo ancho de calzada no supere los 4,5 metros.",
+  "source": {
+   "doc": "manual",
+   "page": 84,
+   "quote": "En los pasajes cuyo ancho de calzada no supere los cuatro metros y medio (4,5m)."
+  },
+  "confidence": "high",
+  "notes": "Note: the same page's infographic (OCR) says \"PASAJES: Prohibido las 24 horas\" without width; option A matches the norma general text."
+ },
+ {
+  "id": "q1055",
+  "answer_index": 0,
+  "answer_text": "No: son espacios exclusivos para carga y descarga.",
+  "source": {
+   "doc": "manual",
+   "page": 87,
+   "quote": "Los particulares no pueden estacionar en los cajones azules."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1056",
+  "answer_index": 0,
+  "answer_text": "Ruedas orientadas hacia el centro de la calzada y la marcha en primera.",
+  "source": {
+   "doc": "manual",
+   "page": 86,
+   "quote": "En pendientes ascendentes, orientar las ruedas hacia el centro de la calzada y dejar la marcha en primera"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1057",
+  "answer_index": 0,
+  "answer_text": "Ruedas orientadas hacia el cordón de la vereda y la marcha atrás colocada.",
+  "source": {
+   "doc": "manual",
+   "page": 86,
+   "quote": "En pendientes descendentes, orientar las ruedas hacia el cordón de la vereda y dejar la marcha hacia atrás"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1058",
+  "answer_index": 0,
+  "answer_text": "La prohibición de estacionar durante las 24 horas.",
+  "source": {
+   "doc": "manual",
+   "page": 60,
+   "quote": "Color amarillo: indican la prohibición de estacionar durante las 24 horas."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1059",
+  "answer_index": 0,
+  "answer_text": "Aproximadamente 8 horas.",
+  "source": {
+   "doc": "manual",
+   "page": 94,
+   "quote": "Al emprender un viaje largo dormir aproximadamente 8 horas la noche anterior."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1060",
+  "answer_index": 0,
+  "answer_text": "Cada 200 kilómetros o cada dos horas.",
+  "source": {
+   "doc": "manual",
+   "page": 94,
+   "quote": "Interrumpir el viaje cada 200 kilometros o cada dos horas"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1061",
+  "answer_index": 0,
+  "answer_text": "El mismo nivel de reacción que una persona con más alcohol en sangre que el permitido por ley.",
+  "source": {
+   "doc": "manual",
+   "page": 94,
+   "quote": "Estar 17 horas despierto/a provoca tener el mismo nivel de reacción que una persona con un nivel de alcohol en sangre mayor al permitido por ley"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1062",
+  "answer_index": 0,
+  "answer_text": "Cuando el dibujo tiene una profundidad menor a 1,6 mm.",
+  "source": {
+   "doc": "manual",
+   "page": 108,
+   "quote": "el dibujo tiene una profundidad menor a 1,6 mm., deben ser reemplazados"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1063",
+  "answer_index": 0,
+  "answer_text": "Más de 5 años.",
+  "source": {
+   "doc": "manual",
+   "page": 108,
+   "quote": "No es recomendable utilizar neumáticos con más de 5 años desde la fecha de fabricación"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1064",
+  "answer_index": 0,
+  "answer_text": "Hasta los 12 años, con estatura inferior a 1,50 m o peso menor de 36 kg.",
+  "source": {
+   "doc": "manual",
+   "page": 114,
+   "quote": "la prohibición de viajar en los asientos delanteros desde el nacimiento hasta los 12 años, con estatura inferior a 1,50 metros o que pesen menos de 36kg"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1065",
+  "answer_index": 0,
+  "answer_text": "Hasta tener un año de edad y pesar 10 kg.",
+  "source": {
+   "doc": "manual",
+   "page": 116,
+   "quote": "Deberá viajar en un SRI mirando hacia atrás, aproximadamente, hasta tener un año de edad y pesar 10 kg."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1066",
+  "answer_index": 0,
+  "answer_text": "Uno de 1 kg del tipo ABC, al alcance de quien conduce, dentro del habitáculo.",
+  "source": {
+   "doc": "manual",
+   "page": 120,
+   "quote": "Es obligatorio llevar un matafuego de 1 kg. del tipo ABC"
+  },
+  "confidence": "high",
+  "notes": "Same page: \"Deberá ubicarse al alcance de la persona que conduce, dentro del habitáculo.\""
+ },
+ {
+  "id": "q1067",
+  "answer_index": 0,
+  "answer_text": "Cuando se desciende del vehículo, por fuerza mayor, en autopistas u otras vías rápidas.",
+  "source": {
+   "doc": "manual",
+   "page": 120,
+   "quote": "Su uso sólo es obligatorio cuando se descienda, por situaciones de fuerza mayor, en autopistas u otras vías rápidas."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1068",
+  "answer_index": 0,
+  "answer_text": "No, en CABA está prohibido que un vehículo particular remolque a otro.",
+  "source": {
+   "doc": "manual",
+   "page": 121,
+   "quote": "No puede ser utilizado dentro de CABA ya que está prohibido que un vehículo particular remolque a otro."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1069",
+  "answer_index": 0,
+  "answer_text": "No, el airbag no es obligatorio y complementa al cinturón de seguridad.",
+  "source": {
+   "doc": "manual",
+   "page": 114,
+   "quote": "No es obligatorio. Es complementario al cinturón de seguridad."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1070",
+  "answer_index": 0,
+  "answer_text": "25 centímetros.",
+  "source": {
+   "doc": "manual",
+   "page": 112,
+   "quote": "logrando una separación mínima entre el abdomen o el tórax y el volante de 25 centímetros"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1071",
+  "answer_index": 0,
+  "answer_text": "Con la parte más elevada a la altura superior de la cabeza y la parte central a la altura de los ojos.",
+  "source": {
+   "doc": "manual",
+   "page": 113,
+   "quote": "la parte más elevada a la altura superior de la cabeza y la parte central a la altura de la línea de los ojos"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1072",
+  "answer_index": 0,
+  "answer_text": "Como máximo el 10%.",
+  "source": {
+   "doc": "manual",
+   "page": 110,
+   "quote": "Sólo debe reflejarse como máximo el 10% de la parte trasera del vehículo."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1073",
+  "answer_index": 0,
+  "answer_text": "Si se va a permanecer más de 3 minutos parado.",
+  "source": {
+   "doc": "manual",
+   "page": 102,
+   "quote": "es recomendable apagar el motor del auto si se va a permanecer más de 3 minutos parado"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1074",
+  "answer_index": 0,
+  "answer_text": "Hasta los 80 km/h.",
+  "source": {
+   "doc": "manual",
+   "page": 101,
+   "quote": "con velocidades hasta los 80 km/h es recomendable mantener fresco el habitáculo bajando las ventanillas"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1075",
+  "answer_index": 0,
+  "answer_text": "\"Anticiparse a todo, esperar todo, suponer todo\".",
+  "source": {
+   "doc": "manual",
+   "page": 101,
+   "quote": "“anticiparse a todo, esperar todo, suponer todo”"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1076",
+  "answer_index": 0,
+  "answer_text": "El que quiere salir, porque ya circula dentro de la calzada circular.",
+  "source": {
+   "doc": "manual",
+   "page": 64,
+   "quote": "entre un vehículo que pretende ingresar y uno que desea salir, la prioridad será del que quiera salir por encontrarse ya circulando en ella"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1077",
+  "answer_index": 0,
+  "answer_text": "No: está en servicio pero no en emergencia.",
+  "source": {
+   "doc": "manual",
+   "page": 62,
+   "quote": "Si sólo tiene encendidas las balizas, ésto representa que está en servicio pero no en emergencia, razón por la cual no tiene prioridad de paso."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1078",
+  "answer_index": 0,
+  "answer_text": "El vehículo que asciende.",
+  "source": {
+   "doc": "manual",
+   "page": 66,
+   "quote": "tendrá prioridad de paso el vehículo que asciende por sobre el que desciende"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1079",
+  "answer_index": 0,
+  "answer_text": "El que circula por la vía pavimentada.",
+  "source": {
+   "doc": "manual",
+   "page": 66,
+   "quote": "Entre una vía de tierra y una pavimentada, tendrá prioridad de paso el que circule por la vía pavimentada."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1080",
+  "answer_index": 0,
+  "answer_text": "Naranja.",
+  "source": {
+   "doc": "manual",
+   "page": 59,
+   "quote": "Su color predominante es el naranja."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1081",
+  "answer_index": 0,
+  "answer_text": "Las señales u órdenes de la autoridad de control (agentes de tránsito, policía, etc.).",
+  "source": {
+   "doc": "manual",
+   "page": 58,
+   "quote": "Sus indicaciones u órdenes se encuentran por encima de cualquier norma o señalización."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1082",
+  "answer_index": 0,
+  "answer_text": "10 metros.",
+  "source": {
+   "doc": "manual",
+   "page": 27,
+   "quote": "refuerza la prohibición de estacionamiento a menos de 10 metros a cada lado de entrada de instituciones educativas en horario escolar"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1083",
+  "answer_index": 0,
+  "answer_text": "Es equiparable a conducir en estado de alcoholización.",
+  "source": {
+   "doc": "manual",
+   "page": 93,
+   "quote": "conducir con resaca es equiparable a conducir en estado de alcoholización"
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1084",
+  "answer_index": 0,
+  "answer_text": "Por lo menos dos, en un lugar accesible.",
+  "source": {
+   "doc": "manual",
+   "page": 119,
+   "quote": "Deben ser por lo menos dos y hay que llevarlas en un lugar accesible."
+  },
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "q1085",
+  "answer_index": 0,
+  "answer_text": "Con la denuncia policial y el título de propiedad, sólo durante los 15 días posteriores al hecho.",
+  "source": {
+   "doc": "manual",
+   "page": 47,
+   "quote": "la cédula puede ser reemplazada por la denuncia policial correspondiente y el título de propiedad solo durante los 15 días posteriores al hecho"
+  },
+  "confidence": "high",
+  "notes": ""
+ }
+]
