@@ -62,10 +62,11 @@ async function seedRandom(page: Page, seed: number) {
   }, seed);
 }
 
-test('fixture bank excludes disputed questions', () => {
+test('fixture bank excludes disputed and low-confidence questions', () => {
   expect(bank.fixture).toBe(true);
   expect(bank.questions.map((q) => q.id)).not.toContain('fx-11');
   expect(bank.questions.map((q) => q.id)).not.toContain('fx-12');
+  expect(bank.questions.map((q) => q.id)).not.toContain('fx-16');
   expect(bank.questions).toHaveLength(13);
 });
 

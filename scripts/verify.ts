@@ -100,8 +100,10 @@ mkdirSync(dirname(reportPath), { recursive: true });
 writeFileSync(reportPath, renderReport({ version, result, staleCount, fatal }));
 
 if (result) {
-  const approved = result.bank.questions.length;
-  console.log(`verify: ${approved}/${result.total} approved, ${result.total - approved} disputed. Report: ${reportPath}`);
+  const count = (s: string) => result!.evaluations.filter((e) => e.status === s).length;
+  console.log(
+    `verify: ${count('approved')}/${result.total} approved, ${count('disputed')} disputed, ${count('low-confidence')} low confidence. Report: ${reportPath}`,
+  );
 }
 if (fatal) {
   rmSync(outDir, { recursive: true, force: true });

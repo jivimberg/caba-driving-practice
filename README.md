@@ -33,8 +33,9 @@ Correctness is enforced by a gate, [`scripts/verify.ts`](scripts/verify.ts). The
 - The key quote and both validator quotes appear verbatim on the cited page of `content/source/<doc>.pages.json`. Only whitespace and quote style (“ ” « » ‘ ’) are normalized; accents, case and punctuation must match. Page ±1 and quotes crossing into the next page are accepted and listed under "Page drift". Quotes shorter than 15 characters are rejected.
 - It has 2 or 3 non-empty, distinct options (text or image), and every referenced image exists.
 - Ids are unique across questions, keys and validator files.
+- Both Claude and GPT report `confidence: "high"`. A `low` (or missing or unexpected) confidence from either validator keeps the question out, even when everything else agrees. These are listed with each validator's note under "Low confidence (not shipped)" in the report.
 
-Approved questions that cite an OCR page, are marked `trap`, or have any `low` validator confidence still ship but are listed under "Needs extra check" in `content/validation/report.md`. The report also lists every disputed question with its reasons and the number of excluded official questions in `content/bank/stale_or_unsupported.md` (one per list item or table row).
+Approved questions that cite an OCR page or are marked `trap` still ship but are listed under "Needs extra check" in `content/validation/report.md`. The report also lists every disputed question with its reasons and the number of excluded official questions in `content/bank/stale_or_unsupported.md` (one per list item or table row).
 
 `npm run build` runs the gate first and fails if content is missing, a file is malformed, or zero questions are approved. A failed run deletes any previous bank so a stale one can never ship. The Vite build itself also refuses a bank that was not produced by the gate or that is the test fixture.
 
@@ -74,7 +75,7 @@ npm run e2e          # fixture build + Playwright: offline, answering, mistakes,
 npm run icons        # re-render PNG icons from app/public/icon.svg
 ```
 
-The fixture in [`app/tests/fixtures/content`](app/tests/fixtures/content) is fake sample data (15 questions, 2 deliberately disputed) used by `dev` and the e2e tests. It can never be deployed.
+The fixture in [`app/tests/fixtures/content`](app/tests/fixtures/content) is fake sample data (16 questions: 2 deliberately disputed, 1 low confidence) used by `dev` and the e2e tests. It can never be deployed.
 
 ## Deploy
 

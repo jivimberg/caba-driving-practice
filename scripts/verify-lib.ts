@@ -129,10 +129,16 @@ export interface VerifyInputs {
   imageExists: (relativePath: string) => boolean;
 }
 
+export type EvaluationStatus = 'approved' | 'disputed' | 'low-confidence';
+
 export interface Evaluation {
   id: string;
   approved: boolean;
+  /** disputed: some rule failed. low-confidence: every rule passed but a validator is not confident. */
+  status: EvaluationStatus;
   reasons: string[];
+  /** One entry per validator whose confidence is not "high", with its note. */
+  lowConfidence: string[];
   extraCheck: string[];
   drift: string[];
 }
@@ -140,6 +146,8 @@ export interface Evaluation {
 export interface VerifyResult {
   bank: BankFile;
   evaluations: Evaluation[];
+  /** Origin of every question in the bank, approved or not, for reporting. */
+  originById: Map<string, string>;
   warnings: string[];
   images: string[];
   total: number;
@@ -172,7 +180,9 @@ export function verify(inputs: VerifyInputs, opts: { version: string; fixture: b
   const evaluations: Evaluation[] = [];
   const approved: BankQuestion[] = [];
   const images = new Set<string>();
+  const originById = new Map<string, string>();
   for (const [id, q] of questions.map) {
+    originById.set(id, String(get(q, 'origin') ?? '?'));
     const duplicated = [questions, keys, validators.claude, validators.gpt]
       .filter((idx) => idx?.duplicates.has(id))
       .map((idx) => idx!.label);
@@ -194,6 +204,7 @@ export function verify(inputs: VerifyInputs, opts: { version: string; fixture: b
       questions: approved,
     },
     evaluations,
+    originById,
     warnings,
     images: [...images].sort(),
     total: questions.map.size,
@@ -210,6 +221,7 @@ function evaluateQuestion(
 ): { evaluation: Evaluation; question?: BankQuestion; images: string[] } {
   const reasons: string[] = [];
   const extraCheck: string[] = [];
+  const lowConfidence: string[] = [];
   const drift: string[] = [];
   const images: string[] = [];
   for (const label of duplicated) reasons.push(`duplicate id in ${label}`);
@@ -315,9 +327,12 @@ function evaluateQuestion(
     if (answer === null || answer !== keyAnswer) agree = false;
     checkAnswerText(entry, name, answer);
     matches.push([name, matchQuote(inputs.pages, get(entry, 'source'), name)]);
-    if (get(entry, 'confidence') !== 'high') {
+    // Fail closed: anything other than an explicit "high" (low, missing, a typo) blocks the question.
+    const confidence = get(entry, 'confidence');
+    if (confidence !== 'high') {
       const notes = str(get(entry, 'notes'));
-      extraCheck.push(`${name} confidence ${String(get(entry, 'confidence') ?? 'missing')}${notes ? `: ${notes}` : ''}`);
+      const label = confidence === 'low' ? 'low' : `confidence ${confidence === undefined ? 'missing' : JSON.stringify(confidence)}`;
+      lowConfidence.push(`${name} (${label})${notes ? `: ${notes}` : ''}`);
     }
   }
   if (!agree && answers.length === VALIDATORS.length + 1) reasons.push(`answers disagree (${answers.join(', ')})`);
@@ -335,8 +350,9 @@ function evaluateQuestion(
   for (const [where, who] of ocrPages) extraCheck.push(`OCR page cited: ${where} (${who.join(', ')})`);
   if (trap) extraCheck.push('trap question');
 
-  const approved = reasons.length === 0;
-  const evaluation: Evaluation = { id, approved, reasons, extraCheck: approved ? extraCheck : [], drift };
+  const status: EvaluationStatus = reasons.length > 0 ? 'disputed' : lowConfidence.length > 0 ? 'low-confidence' : 'approved';
+  const approved = status === 'approved';
+  const evaluation: Evaluation = { id, approved, status, reasons, lowConfidence, extraCheck: approved ? extraCheck : [], drift };
   if (!approved || !keyMatch?.ok || keyAnswer === null) return { evaluation, images: [] };
   const officialId = get(q, 'official_id');
   return {
@@ -372,12 +388,18 @@ export function renderReport({ version, result, staleCount, fatal }: ReportInput
   const out: string[] = ['# Verification report', '', `Content version: \`${version}\``, ''];
   if (fatal) out.push(`**FAILED:** ${fatal}. Nothing can ship.`, '');
   if (!result) return out.join('\n');
-  const approved = result.evaluations.filter((e) => e.approved);
-  const disputed = result.evaluations.filter((e) => !e.approved);
+  const approved = result.evaluations.filter((e) => e.status === 'approved');
+  const disputed = result.evaluations.filter((e) => e.status === 'disputed');
+  const lowConf = result.evaluations.filter((e) => e.status === 'low-confidence');
   const extra = approved.filter((e) => e.extraCheck.length > 0);
   const driftList = result.evaluations.filter((e) => e.drift.length > 0);
   const byOrigin = new Map<string, number>();
   for (const q of result.bank.questions) byOrigin.set(q.origin, (byOrigin.get(q.origin) ?? 0) + 1);
+  const lowByOrigin = new Map<string, number>();
+  for (const e of lowConf) {
+    const o = result.originById.get(e.id) ?? '?';
+    lowByOrigin.set(o, (lowByOrigin.get(o) ?? 0) + 1);
+  }
   if (!fatal) {
     out.push(approved.length === 0 ? '**FAILED:** zero questions approved. Nothing can ship.' : `**PASSED:** ${approved.length} questions approved.`, '');
   }
@@ -387,6 +409,7 @@ export function renderReport({ version, result, staleCount, fatal }: ReportInput
     `| Questions in bank | ${result.total} |`,
     `| Approved (shipped) | ${approved.length} |`,
     `| Disputed (not shipped) | ${disputed.length} |`,
+    `| Low confidence (not shipped) | ${lowConf.length} |`,
     `| Approved, needs extra check | ${extra.length} |`,
     `| Official questions excluded as stale or unsupported (stale_or_unsupported.md) | ${staleCount ?? 'file missing'} |`,
     '',
@@ -398,10 +421,25 @@ export function renderReport({ version, result, staleCount, fatal }: ReportInput
   if (disputed.length === 0) out.push('None.', '');
   else {
     out.push('| id | reasons |', '|---|---|');
-    for (const e of disputed) out.push(`| ${cell(e.id)} | ${cell(e.reasons.join('; '))} |`);
+    for (const e of disputed) {
+      const low = e.lowConfidence.map((l) => l.split(':')[0]!);
+      out.push(`| ${cell(e.id)} | ${cell([...e.reasons, ...(low.length ? [`also not confident: ${low.join(', ')}`] : [])].join('; '))} |`);
+    }
     out.push('');
   }
-  out.push('## Needs extra check (shipped, check by hand)', '', 'Approved questions citing an OCR page, marked as trap, or with low validator confidence.', '');
+  out.push(
+    '## Low confidence (not shipped)',
+    '',
+    'Key, Claude and GPT agree and every quote checks out, but at least one validator was not confident. These never ship.',
+    '',
+  );
+  if (lowConf.length === 0) out.push('None.', '');
+  else {
+    out.push(`By origin: ${ORIGINS.map((o) => `${o} ${lowByOrigin.get(o) ?? 0}`).join(', ')}.`, '', '| id | validator notes |', '|---|---|');
+    for (const e of lowConf) out.push(`| ${cell(e.id)} | ${cell(e.lowConfidence.join(' / '))} |`);
+    out.push('');
+  }
+  out.push('## Needs extra check (shipped, check by hand)', '', 'Approved questions citing an OCR page or marked as trap.', '');
   if (extra.length === 0) out.push('None.', '');
   else {
     out.push('| id | why |', '|---|---|');

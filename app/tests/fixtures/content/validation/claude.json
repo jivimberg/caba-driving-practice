@@ -164,5 +164,17 @@
     },
     "confidence": "high",
     "notes": "fixture"
+  },
+  {
+    "id": "fx-16",
+    "answer_index": 0,
+    "answer_text": "Los peatones.",
+    "source": {
+      "doc": "manual",
+      "page": 3,
+      "quote": "Los peatones tienen prioridad de paso en la senda peatonal"
+    },
+    "confidence": "high",
+    "notes": "fixture"
   }
 ]
