@@ -168,5 +168,18 @@
     },
     "trap": false,
     "official_key_index": 2
+  },
+  {
+    "id": "fx-16",
+    "answer_index": 0,
+    "answer_text": "Los peatones.",
+    "explanation": "En la senda peatonal pasa primero el peatón.",
+    "source": {
+      "doc": "manual",
+      "page": 3,
+      "quote": "Los peatones tienen prioridad de paso en la senda peatonal"
+    },
+    "trap": false,
+    "official_key_index": 0
   }
 ]

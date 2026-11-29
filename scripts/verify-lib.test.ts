@@ -171,16 +171,44 @@ describe('verify', () => {
     expect(missing.bank.questions).toHaveLength(0);
   });
 
-  it('flags OCR pages, traps and low confidence for an extra check but still approves', () => {
+  it('flags OCR pages and traps for an extra check but still approves', () => {
     const i = inputs();
     const key = (i.keys as Record<string, unknown>[])[0]!;
     key.trap = true;
     key.source = src('En calles la velocidad máxima es de 40 km/h', 14);
-    (i.validators.gpt as Record<string, unknown>[])[0]!.confidence = 'low';
     const r = run(i);
-    expect(r.evaluations[0]!.approved).toBe(true);
-    expect(r.evaluations[0]!.extraCheck).toEqual(['gpt confidence low: g', 'OCR page cited: manual p.14 (key)', 'trap question']);
+    expect(r.evaluations[0]).toMatchObject({ approved: true, status: 'approved', lowConfidence: [] });
+    expect(r.evaluations[0]!.extraCheck).toEqual(['OCR page cited: manual p.14 (key)', 'trap question']);
     expect(r.bank.questions[0]!.extraCheck).toBe(true);
+  });
+
+  it.each(['claude', 'gpt'] as const)('does not ship a question when %s has low confidence, even if all answers agree', (name) => {
+    const i = inputs();
+    (i.validators[name] as Record<string, unknown>[])[0]!.confidence = 'low';
+    const r = run(i);
+    expect(r.evaluations[0]).toMatchObject({ approved: false, status: 'low-confidence', reasons: [] });
+    expect(r.evaluations[0]!.lowConfidence).toEqual([`${name} (low): ${name[0]}`]);
+    expect(r.bank.questions).toHaveLength(0);
+  });
+
+  it('treats a missing or unexpected confidence value as not confident', () => {
+    const i = inputs();
+    delete (i.validators.claude as Record<string, unknown>[])[0]!.confidence;
+    (i.validators.gpt as Record<string, unknown>[])[0]!.confidence = 'High';
+    const r = run(i);
+    expect(r.evaluations[0]!.status).toBe('low-confidence');
+    expect(r.evaluations[0]!.lowConfidence).toEqual(['claude (confidence missing): c', 'gpt (confidence "High"): g']);
+    expect(r.bank.questions).toHaveLength(0);
+  });
+
+  it('keeps a question that also fails another rule under disputed', () => {
+    const i = inputs();
+    (i.validators.gpt as Record<string, unknown>[])[0]!.confidence = 'low';
+    (i.validators.gpt as Record<string, unknown>[])[0]!.answer_index = 2;
+    const r = run(i);
+    expect(r.evaluations[0]!.status).toBe('disputed');
+    expect(r.evaluations[0]!.reasons).toEqual(['answers disagree (key=1, claude=1, gpt=2)']);
+    expect(r.evaluations[0]!.lowConfidence).toEqual(['gpt (low): g']);
   });
 
   it('disputes duplicated ids', () => {
@@ -239,6 +267,23 @@ describe('renderReport', () => {
     expect(md).toContain('| Disputed (not shipped) | 1 |');
     expect(md).toContain('stale_or_unsupported.md) | 3 |');
     expect(md).toMatch(/\| q2 \| answer key is missing; claude validation is missing; gpt validation is missing \|/);
+  });
+  it('lists low-confidence questions with each validator note in their own section', () => {
+    const q1 = { id: 'q1', topic: 'vel', question: '¿?', options: ['40', '60', '80'], origin: 'official' };
+    const i = inputs({ questions: [q1, { ...q1, id: 'q3' }] });
+    const key = (i.keys as Record<string, unknown>[])[0]!;
+    (i.keys as unknown[]).push({ ...key, id: 'q3' });
+    for (const name of ['claude', 'gpt'] as const) {
+      const v = (i.validators[name] as Record<string, unknown>[])[0]!;
+      (i.validators[name] as unknown[]).push({ ...v, id: 'q3', confidence: 'low', notes: `${name} | unsure about the 2019 rule` });
+    }
+    const md = renderReport({ version: 'v1', result: run(i), staleCount: 0, fatal: null });
+    expect(md).toContain('| Approved (shipped) | 1 |');
+    expect(md).toContain('| Disputed (not shipped) | 0 |');
+    expect(md).toContain('| Low confidence (not shipped) | 1 |');
+    expect(md).toContain('## Low confidence (not shipped)');
+    expect(md).toContain('By origin: official 1, reported 0, manual 0.');
+    expect(md).toContain('| q3 | claude (low): claude &#124; unsure about the 2019 rule / gpt (low): gpt &#124; unsure about the 2019 rule |');
   });
   it('marks zero approved as failed', () => {
     const md = renderReport({ version: 'v1', result: run(inputs({ validators: { claude: null, gpt: null } })), staleCount: null, fatal: null });

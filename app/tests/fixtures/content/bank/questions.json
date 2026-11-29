@@ -186,5 +186,18 @@
     "image": null,
     "origin": "official",
     "official_id": 108
+  },
+  {
+    "id": "fx-16",
+    "topic": "prioridad",
+    "question": "PREGUNTA DE BAJA CONFIANZA: en la senda peatonal, ¿quién tiene prioridad?",
+    "options": [
+      "Los peatones.",
+      "Los vehículos que doblan.",
+      "El que llega primero."
+    ],
+    "image": null,
+    "origin": "official",
+    "official_id": 109
   }
 ]
