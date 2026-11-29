@@ -173,5 +173,18 @@
     ],
     "image": null,
     "origin": "reported"
+  },
+  {
+    "id": "fx-15",
+    "topic": "documentacion",
+    "question": "¿Qué documentación hay que portar para conducir?",
+    "options": [
+      "La licencia de conducir vigente.",
+      "La cédula de identificación del vehículo.",
+      "Ambas respuestas, A y B, son correctas."
+    ],
+    "image": null,
+    "origin": "official",
+    "official_id": 108
   }
 ]

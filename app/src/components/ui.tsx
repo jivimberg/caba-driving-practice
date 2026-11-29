@@ -1,23 +1,27 @@
 import { DOC_LABELS, MASTERY_STREAK, ORIGIN_LABELS } from '../config';
 import type { BankQuestion } from '../lib/bank-types';
+import { identityOrder, type OptionOrder } from '../lib/shuffle';
 import { assetUrl } from '../lib/storage';
 
 const LETTERS = ['A', 'B', 'C'];
 
 interface CardProps {
   q: BankQuestion;
+  /** Display position -> original option index. Selection and grading always use the original index. */
+  order?: OptionOrder;
   selected: number | null;
   reveal: boolean;
   onSelect?: (i: number) => void;
 }
 
-export function QuestionCard({ q, selected, reveal, onSelect }: CardProps) {
+export function QuestionCard({ q, order = identityOrder(q.options.length), selected, reveal, onSelect }: CardProps) {
   return (
     <section class="card question" data-qid={q.id}>
       <p class="question-text">{q.question}</p>
       {q.image && <img class="question-image" src={assetUrl(q.image)} alt="Imagen de la pregunta" />}
       <div class="options" role="radiogroup">
-        {q.options.map((text, i) => {
+        {order.map((i, pos) => {
+          const text = q.options[i] ?? '';
           const img = q.optionImages?.[i] ?? null;
           let state = '';
           if (reveal) state = i === q.answerIndex ? 'correct' : i === selected ? 'wrong' : 'dim';
@@ -25,17 +29,18 @@ export function QuestionCard({ q, selected, reveal, onSelect }: CardProps) {
           return (
             <button
               type="button"
+              key={i}
               role="radio"
               aria-checked={i === selected}
-              aria-label={text || `Opción ${LETTERS[i]}`}
+              aria-label={text || `Opción ${LETTERS[pos]}`}
               class={`option ${state}`}
               data-index={i}
               disabled={reveal || !onSelect}
               onClick={() => onSelect?.(i)}
             >
-              <span class="letter">{reveal && i === q.answerIndex ? '✓' : reveal && i === selected ? '✗' : LETTERS[i]}</span>
+              <span class="letter">{reveal && i === q.answerIndex ? '✓' : reveal && i === selected ? '✗' : LETTERS[pos]}</span>
               <span class="option-body">
-                {img && <img class="option-image" src={assetUrl(img)} alt={`Opción ${LETTERS[i]}`} />}
+                {img && <img class="option-image" src={assetUrl(img)} alt={`Opción ${LETTERS[pos]}`} />}
                 {text && <span>{text}</span>}
               </span>
             </button>
@@ -46,17 +51,19 @@ export function QuestionCard({ q, selected, reveal, onSelect }: CardProps) {
   );
 }
 
-export function answerLabel(q: BankQuestion, i: number): string {
-  return `${LETTERS[i]}) ${q.options[i] || (q.optionImages?.[i] ? 'imagen' : '')}`;
+/** "B) text", lettered by where option i was displayed. */
+export function answerLabel(q: BankQuestion, i: number, order: OptionOrder = identityOrder(q.options.length)): string {
+  const pos = order.indexOf(i);
+  return `${LETTERS[pos < 0 ? i : pos]}) ${q.options[i] || (q.optionImages?.[i] ? 'imagen' : '')}`;
 }
 
-export function Explanation({ q, showAnswer = false }: { q: BankQuestion; showAnswer?: boolean }) {
+export function Explanation({ q, order, showAnswer = false }: { q: BankQuestion; order?: OptionOrder; showAnswer?: boolean }) {
   const { doc, page, pageEnd, quote } = q.source;
   return (
     <div class="explain">
       {showAnswer && (
         <p class="answer">
-          Respuesta correcta: <strong>{answerLabel(q, q.answerIndex)}</strong>
+          Respuesta correcta: <strong>{answerLabel(q, q.answerIndex, order)}</strong>
           {q.optionImages?.[q.answerIndex] && <img class="answer-image" src={assetUrl(q.optionImages[q.answerIndex]!)} alt="" />}
         </p>
       )}

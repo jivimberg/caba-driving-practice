@@ -36,6 +36,8 @@ export interface ActiveSim {
   answers: (number | null)[];
   /** When each answer was last chosen, so it is credited to the right day. */
   answeredAt?: (number | null)[];
+  /** Display order of each question's options, fixed for the whole simulacro. */
+  orders?: number[][];
   index: number;
   startedAt: number;
   durationMs: number;

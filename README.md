@@ -20,6 +20,8 @@ When new questions are published, the app shows "Hay una versión nueva…" with
 
 A question is **mastered** after 3 correct answers in a row on 3 different calendar days. Any miss resets it. After every answer you see the correct option, the explanation, the verbatim quote from the manual with its page, and where the question comes from: "Pregunta oficial GCBA", "Reportada en el examen" or "Del manual".
 
+Options are shown in a new random order every time a question appears (a simulacro keeps its order until the end), so answers can't be learned by position. The content files keep their order and grading always uses `answer_index`. These keep their original order: Verdadero/Falso, image-only options, and questions whose options point at other options or at lettered labels ("Ninguna de las anteriores", "Ambas respuestas, A y B…", "Opción A.", "Los vehículos A y C."). The detection lives in [`app/src/lib/shuffle.ts`](app/src/lib/shuffle.ts).
+
 Gamification: countdown to the exam (Dec 9, 2026), exam-readiness meter (40% mastery, 60% average of the last 3 simulacros), daily goal (default 30, editable in Ajustes), daily-goal streak, mastery per topic, combos and stars per round.
 
 ## How questions are verified
@@ -72,7 +74,7 @@ npm run e2e          # fixture build + Playwright: offline, answering, mistakes,
 npm run icons        # re-render PNG icons from app/public/icon.svg
 ```
 
-The fixture in [`app/tests/fixtures/content`](app/tests/fixtures/content) is fake sample data (14 questions, 2 deliberately disputed) used by `dev` and the e2e tests. It can never be deployed.
+The fixture in [`app/tests/fixtures/content`](app/tests/fixtures/content) is fake sample data (15 questions, 2 deliberately disputed) used by `dev` and the e2e tests. It can never be deployed.
 
 ## Deploy
 

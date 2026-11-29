@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import { SIMULACRO } from '../config';
 import type { BankQuestion } from '../lib/bank-types';
+import { resolveOrder, type OptionOrder } from '../lib/shuffle';
 import { assetUrl, type ActiveSim } from '../lib/storage';
 import { Explanation, QuestionCard, answerLabel } from '../components/ui';
 
@@ -32,6 +33,7 @@ export function SimulacroExam({ sim, byId, onChange, onFinish, onExit }: ExamPro
   }, [timeUp]);
 
   const q = byId.get(sim.ids[sim.index]!)!;
+  const order = resolveOrder(q, sim.orders?.[sim.index]);
   const answered = sim.answers.filter((a) => a !== null).length;
   const isLast = sim.index === sim.ids.length - 1;
   const go = (index: number) => {
@@ -78,7 +80,7 @@ export function SimulacroExam({ sim, byId, onChange, onFinish, onExit }: ExamPro
       <p class="muted small center-text">
         {answered} de {sim.ids.length} respondidas · el tiempo corre aunque salgas
       </p>
-      <QuestionCard q={q} selected={sim.answers[sim.index] ?? null} reveal={false} onSelect={select} />
+      <QuestionCard q={q} order={order} selected={sim.answers[sim.index] ?? null} reveal={false} onSelect={select} />
       {confirming && (
         <section class="card center" data-testid="confirm-finish">
           <p>
@@ -128,6 +130,8 @@ export interface SimResult {
   passed: boolean;
   timedOut: boolean;
   usedMs: number;
+  /** Option order each question was shown in, so the review letters match. */
+  orders?: OptionOrder[];
 }
 
 interface ResultProps {
@@ -139,8 +143,11 @@ interface ResultProps {
 
 export function SimulacroResult({ result, byId, onHome, onReview }: ResultProps) {
   const items = result.ids
-    .map((id, i) => ({ q: byId.get(id), answer: result.answers[i] ?? null, n: i + 1 }))
-    .filter((x): x is { q: BankQuestion; answer: number | null; n: number } => !!x.q);
+    .map((id, i) => {
+      const q = byId.get(id);
+      return q && { q, answer: result.answers[i] ?? null, n: i + 1, order: resolveOrder(q, result.orders?.[i]) };
+    })
+    .filter((x) => !!x);
   const wrong = items.filter((x) => x.answer !== x.q.answerIndex);
   const right = items.filter((x) => x.answer === x.q.answerIndex);
   return (
@@ -175,23 +182,23 @@ export function SimulacroResult({ result, byId, onHome, onReview }: ResultProps)
         </div>
       </section>
       {wrong.length > 0 && <h2 class="section-title">Para repasar ({wrong.length})</h2>}
-      {wrong.map(({ q, answer, n }) => (
+      {wrong.map(({ q, answer, n, order }) => (
         <section class="card review-item ko" data-qid={q.id}>
           <p class="muted small">Pregunta {n}</p>
           <p class="question-text">{q.question}</p>
           {q.image && <img class="question-image" src={assetUrl(q.image)} alt="Imagen de la pregunta" />}
-          <p class="your-answer">Tu respuesta: {answer === null ? 'sin responder' : answerLabel(q, answer)}</p>
-          <Explanation q={q} showAnswer />
+          <p class="your-answer">Tu respuesta: {answer === null ? 'sin responder' : answerLabel(q, answer, order)}</p>
+          <Explanation q={q} order={order} showAnswer />
         </section>
       ))}
       {right.length > 0 && <h2 class="section-title">Correctas ({right.length})</h2>}
-      {right.map(({ q, n }) => (
+      {right.map(({ q, n, order }) => (
         <details class="card review-item ok" data-qid={q.id}>
           <summary>
             {n}. {q.question}
           </summary>
           {q.image && <img class="question-image" src={assetUrl(q.image)} alt="Imagen de la pregunta" />}
-          <Explanation q={q} showAnswer />
+          <Explanation q={q} order={order} showAnswer />
         </details>
       ))}
     </main>
