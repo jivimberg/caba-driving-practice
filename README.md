@@ -20,6 +20,8 @@ When new questions are published, the app shows "Hay una versión nueva…" with
 
 A question is **mastered** after 3 correct answers in a row on 3 different calendar days. Any miss resets it. After every answer you see the correct option, the explanation, the verbatim quote from the manual with its page, and where the question comes from: "Pregunta oficial GCBA", "Reportada en el examen" or "Del manual".
 
+Pages are shown as printed in the document ("pág. 86" in the manual, "pág. XIV" in the guía), not as the PDF page index. The gate reads each page's printed number from the first line of `content/source/<doc>.pages.json` and only trusts it when a neighbouring page has the same offset. A page without a printed number is shown as "pág. N del PDF". The gate still matches quotes by PDF page.
+
 Options are shown in a new random order every time a question appears (a simulacro keeps its order until the end), so answers can't be learned by position. The content files keep their order and grading always uses `answer_index`. These keep their original order: Verdadero/Falso, image-only options, and questions whose options point at other options or at lettered labels ("Ninguna de las anteriores", "Ambas respuestas, A y B…", "Opción A.", "Los vehículos A y C."). The detection lives in [`app/src/lib/shuffle.ts`](app/src/lib/shuffle.ts).
 
 Gamification: countdown to the exam (Dec 9, 2026), exam-readiness meter (40% mastery, 60% average of the last 3 simulacros), daily goal (default 30, editable in Ajustes), daily-goal streak, mastery per topic, combos and stars per round.

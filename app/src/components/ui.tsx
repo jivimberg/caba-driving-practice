@@ -1,5 +1,6 @@
 import { DOC_LABELS, MASTERY_STREAK, ORIGIN_LABELS } from '../config';
 import type { BankQuestion } from '../lib/bank-types';
+import { pageLabel } from '../lib/pages';
 import { identityOrder, type OptionOrder } from '../lib/shuffle';
 import { assetUrl } from '../lib/storage';
 
@@ -58,7 +59,7 @@ export function answerLabel(q: BankQuestion, i: number, order: OptionOrder = ide
 }
 
 export function Explanation({ q, order, showAnswer = false }: { q: BankQuestion; order?: OptionOrder; showAnswer?: boolean }) {
-  const { doc, page, pageEnd, quote } = q.source;
+  const { doc, quote } = q.source;
   return (
     <div class="explain">
       {showAnswer && (
@@ -71,7 +72,7 @@ export function Explanation({ q, order, showAnswer = false }: { q: BankQuestion;
       <blockquote class="quote">
         <p>«{quote}»</p>
         <footer>
-          {DOC_LABELS[doc]}, {pageEnd ? `págs. ${page}-${pageEnd}` : `pág. ${page}`}
+          {DOC_LABELS[doc]}, {pageLabel(q.source)}
         </footer>
       </blockquote>
       <span class={`tag tag-${q.origin}`}>

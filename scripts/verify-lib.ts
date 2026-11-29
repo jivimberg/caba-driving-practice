@@ -25,12 +25,35 @@ export function normalizeForMatch(text: string): string {
 export interface PageText {
   text: string;
   ocr: boolean;
+  /** Number printed on the page itself ("86", "XIV"), or null when absent or not corroborated. Display only. */
+  printed: string | null;
 }
 export type PagesByDoc = Partial<Record<SourceDoc, Map<number, PageText>>>;
+
+const ROMAN = /^(?=[IVXLC])C{0,3}(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})$/;
+const romanValue = (s: string) => {
+  const v: Record<string, number> = { I: 1, V: 5, X: 10, L: 50, C: 100 };
+  let n = 0;
+  for (let i = 0; i < s.length; i++) n += v[s[i]!]! < (v[s[i + 1] ?? ''] ?? 0) ? -v[s[i]!]! : v[s[i]!]!;
+  return n;
+};
+
+/** The page's own number: its first non-empty line, when that line is only an Arabic or Roman number. */
+export function leadingPageNumber(rawText: string): { label: string; value: number } | null {
+  const first = rawText
+    .split(/\r?\n/)
+    .map((l) => l.trim())
+    .find((l) => l.length > 0);
+  if (!first) return null;
+  if (/^\d{1,4}$/.test(first)) return { label: String(Number(first)), value: Number(first) };
+  if (ROMAN.test(first)) return { label: first, value: romanValue(first) };
+  return null;
+}
 
 export function indexPages(raw: unknown, label: string): Map<number, PageText> {
   if (!Array.isArray(raw)) throw new Error(`${label} must be a JSON array`);
   const pages = new Map<number, PageText>();
+  const numbered: { page: number; label: string; offset: number }[] = [];
   for (const entry of raw) {
     const page = toInt(get(entry, 'page'));
     const text = get(entry, 'text');
@@ -38,8 +61,16 @@ export function indexPages(raw: unknown, label: string): Map<number, PageText> {
     if (pages.has(page)) throw new Error(`${label}: duplicate page ${page}`);
     // Anything other than an explicit false/absent counts as OCR, so a typo can't skip the extra check.
     const ocr = get(entry, 'ocr');
-    pages.set(page, { text: normalizeForMatch(text), ocr: ocr !== undefined && ocr !== null && ocr !== false });
+    pages.set(page, { text: normalizeForMatch(text), ocr: ocr !== undefined && ocr !== null && ocr !== false, printed: null });
+    const lead = leadingPageNumber(text);
+    if (lead) numbered.push({ page, label: lead.label, offset: lead.value - page });
   }
+  // Trust a printed number only when the nearest numbered page before or after it has the same
+  // printed-minus-PDF offset, so a stray number at the top of a page can't mislabel it.
+  numbered.sort((a, b) => a.page - b.page);
+  numbered.forEach((n, i) => {
+    if (numbered[i - 1]?.offset === n.offset || numbered[i + 1]?.offset === n.offset) pages.get(n.page)!.printed = n.label;
+  });
   return pages;
 }
 
@@ -369,7 +400,14 @@ function evaluateQuestion(
       officialId: officialId === undefined || officialId === null ? null : String(officialId),
       answerIndex: keyAnswer,
       explanation,
-      source: { doc: keyMatch.doc, page: keyMatch.page, pageEnd: keyMatch.pageEnd, quote: keyMatch.quote },
+      source: {
+        doc: keyMatch.doc,
+        page: keyMatch.page,
+        pageEnd: keyMatch.pageEnd,
+        printedPage: inputs.pages[keyMatch.doc]?.get(keyMatch.page)?.printed ?? null,
+        printedPageEnd: keyMatch.pageEnd === null ? null : (inputs.pages[keyMatch.doc]?.get(keyMatch.pageEnd)?.printed ?? null),
+        quote: keyMatch.quote,
+      },
       trap,
       extraCheck: extraCheck.length > 0,
     },
