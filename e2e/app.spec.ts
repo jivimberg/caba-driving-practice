@@ -2,6 +2,7 @@ import { expect, test, type Page } from '@playwright/test';
 import { mkdirSync, readFileSync } from 'node:fs';
 import type { BankFile } from '../app/src/lib/bank-types';
 import { canShuffle } from '../app/src/lib/shuffle';
+import { pageLabel } from '../app/src/lib/pages';
 
 // Runs against `npm run build:fixture` (dist/ built from app/tests/fixtures/content).
 const bank = JSON.parse(readFileSync('dist/data/bank.json', 'utf8')) as BankFile;
@@ -68,6 +69,10 @@ test('fixture bank excludes disputed and low-confidence questions', () => {
   expect(bank.questions.map((q) => q.id)).not.toContain('fx-12');
   expect(bank.questions.map((q) => q.id)).not.toContain('fx-16');
   expect(bank.questions).toHaveLength(13);
+  // Display labels: printed manual numbers (PDF page − 1), guía and the unnumbered cover fall back to the PDF page.
+  expect(pageLabel(byId.get('fx-02')!.source)).toBe('pág. 1');
+  expect(pageLabel(byId.get('fx-01')!.source)).toBe('pág. 1 del PDF');
+  expect(pageLabel(byId.get('fx-09')!.source)).toBe('pág. 1 del PDF');
 });
 
 test('options are shuffled per presentation; grading and feedback follow the displayed order', async ({ page }) => {
@@ -152,7 +157,8 @@ test('practice shows the answer with explanation, verbatim quote, page and origi
   const feedback = page.getByTestId('feedback');
   await expect(feedback).toContainText(q.explanation);
   await expect(feedback.locator('.quote')).toContainText(q.source.quote);
-  await expect(feedback.locator('.quote footer')).toContainText(`pág. ${q.source.page}`);
+  await expect(feedback.locator('.quote footer')).toContainText(pageLabel(q.source));
+  expect(pageLabel(q.source)).toMatch(q.source.doc === 'manual' && q.source.page > 1 ? /^págs?\. \d+(-\d+)?$/ : / del PDF$/);
   await expect(feedback.locator('.tag')).toHaveText(/Pregunta oficial GCBA|Reportada en el examen|Del manual/);
   await expect(page.locator(`.option[data-index="${q.answerIndex}"]`)).toHaveClass(/correct/);
   await page.getByRole('button', { name: /Siguiente/ }).click();

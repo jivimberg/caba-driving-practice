@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   countStaleEntries,
   indexPages,
+  leadingPageNumber,
   matchQuote,
   normalizeForMatch,
   normalizeImagePath,
@@ -244,6 +245,62 @@ describe('countStaleEntries', () => {
   it('counts list items and table data rows', () => {
     const md = ['# Excluded', '', '- 12: old speed limit', '- 40: removed sign', '  - nested note', '', '| id | why |', '|---|---|', '| 7 | stale |', '| 9 | stale |'].join('\n');
     expect(countStaleEntries(md)).toBe(4);
+  });
+});
+
+describe('printed page numbers', () => {
+  it('reads an Arabic or Roman number on the first non-empty line only', () => {
+    expect(leadingPageNumber('86\nFranquicia para personas con discapacidad')).toEqual({ label: '86', value: 86 });
+    expect(leadingPageNumber('\n  XIV \nEl reclamo')).toEqual({ label: 'XIV', value: 14 });
+    expect(leadingPageNumber('Introducción\n4')).toBeNull();
+    expect(leadingPageNumber('2023 en números')).toBeNull();
+    expect(leadingPageNumber('IIII\n')).toBeNull();
+    expect(leadingPageNumber('')).toBeNull();
+  });
+
+  it('keeps printed numbers that agree with a neighbouring page and drops stray ones', () => {
+    const manual = indexPages(
+      [
+        { page: 1, text: '' },
+        { page: 2, text: '1\nPresentación' },
+        { page: 3, text: '2\nÍndice' },
+        { page: 4, text: '40\nkm/h es el límite' },
+        { page: 5, text: '4\nGlosario' },
+        { page: 6, text: '5\nGlosario' },
+      ],
+      'manual',
+    );
+    expect([...manual.values()].map((p) => p.printed)).toEqual([null, '1', '2', null, '4', '5']);
+    const guia = indexPages(
+      [
+        { page: 1, text: 'Secretaría de Transporte' },
+        { page: 2, text: 'II\nÍndice' },
+        { page: 3, text: 'III\nAutoridades' },
+        { page: 4, text: 'Introducción' },
+        { page: 5, text: 'V\nIntroducción' },
+      ],
+      'guia',
+    );
+    expect([...guia.values()].map((p) => p.printed)).toEqual([null, 'II', 'III', null, 'V']);
+  });
+
+  it('puts the printed numbers of the matched pages in the shipped source', () => {
+    const numbered = {
+      manual: indexPages(
+        [
+          { page: 11, text: '10\nIntroducción.' },
+          { page: 12, text: `11\n${P12}` },
+          { page: 13, text: `12\n${P13}` },
+        ],
+        'manual',
+      ),
+    };
+    const single = run(inputs({ pages: numbered }));
+    expect(single.bank.questions[0]!.source).toMatchObject({ page: 13, pageEnd: null, printedPage: '12', printedPageEnd: null });
+    const range = inputs({ pages: numbered });
+    (range.keys as Record<string, unknown>[])[0]!.source = src('línea de frenado. 12 La velocidad máxima', 12);
+    expect(run(range).bank.questions[0]!.source).toMatchObject({ page: 12, pageEnd: 13, printedPage: '11', printedPageEnd: '12' });
+    expect(run(inputs()).bank.questions[0]!.source).toMatchObject({ page: 13, printedPage: null });
   });
 });
 
